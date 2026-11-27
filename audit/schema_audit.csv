@@ -1,0 +1,12 @@
+﻿column_name,pandas_dtype,row_count,missing_count,missing_percent,unique_nonmissing_count,unique_including_missing_count,whitespace_only_count,literal_NA_count,in_data_dictionary
+Unique Key,str,588662,0,0.0,588662,588662,0,0,True
+Agency Acronym,str,588662,1,0.00017,19,20,0,0,True
+Agency Name,str,588662,101,0.017158,20,21,0,0,True
+Complaint Type,str,588662,0,0.0,226,226,0,0,True
+Descriptor,str,588662,19321,3.282189,824,825,0,0,True
+Borough,str,588662,9904,1.68246,5,6,0,0,True
+Resolution Description,str,588662,2012,0.341792,755,756,0,23,True
+Survey Year,int64,588662,0,0.0,5,5,0,0,True
+Survey Month,int64,588662,0,0.0,12,12,0,0,True
+Satisfaction Response,str,588662,0,0.0,5,5,0,0,True
+Dissatisfaction Reason,str,588662,222948,37.873686,8,9,0,0,True

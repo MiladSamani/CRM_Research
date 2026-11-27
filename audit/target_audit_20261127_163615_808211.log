@@ -1,0 +1,25 @@
+2026-11-27 16:36:15,808 | INFO | STAGE 0 - STEP 3: TARGET AUDIT
+2026-11-27 16:36:15,808 | INFO | openpyxl=3.1.5
+2026-11-27 16:36:16,040 | INFO | Step 1 and Step 2 prerequisites: PASS
+2026-11-27 16:36:17,948 | INFO | Row count, Step 2 frequencies and crosstab margins: PASS
+2026-11-27 16:36:18,170 | INFO | Source hashes unchanged after scan: PASS
+2026-11-27 16:36:18,171 | INFO | Satisfaction Response | raw_value='Agree' | count=53405 | percent_all=9.072269 | percent_nonmissing=9.072269
+2026-11-27 16:36:18,171 | INFO | Satisfaction Response | raw_value='Disagree' | count=44729 | percent_all=7.598418 | percent_nonmissing=7.598418
+2026-11-27 16:36:18,201 | INFO | Satisfaction Response | raw_value='Neutral' | count=27081 | percent_all=4.600433 | percent_nonmissing=4.600433
+2026-11-27 16:36:18,201 | INFO | Satisfaction Response | raw_value='Strongly Agree' | count=141829 | percent_all=24.093453 | percent_nonmissing=24.093453
+2026-11-27 16:36:18,201 | INFO | Satisfaction Response | raw_value='Strongly Disagree' | count=321618 | percent_all=54.635427 | percent_nonmissing=54.635427
+2026-11-27 16:36:18,201 | INFO | Satisfaction Response | raw_value='' | count=0 | percent_all=0.0 | percent_nonmissing=
+2026-11-27 16:36:18,202 | INFO | Dissatisfaction Reason | raw_value='Other' | count=122113 | percent_all=20.744162 | percent_nonmissing=33.3903
+2026-11-27 16:36:18,202 | INFO | Dissatisfaction Reason | raw_value='Status updates were unhelpful, inaccurate, incomplete, and/or confusing.' | count=24799 | percent_all=4.212774 | percent_nonmissing=6.780982
+2026-11-27 16:36:18,202 | INFO | Dissatisfaction Reason | raw_value='The Agency corrected the issue, but the work they did was unsatisfactory.' | count=3033 | percent_all=0.515236 | percent_nonmissing=0.829337
+2026-11-27 16:36:18,203 | INFO | Dissatisfaction Reason | raw_value='The Agency corrected the issue, but they took too long to respond.' | count=6314 | percent_all=1.072602 | percent_nonmissing=1.726486
+2026-11-27 16:36:18,203 | INFO | Dissatisfaction Reason | raw_value='The Agency did not correct the issue and this Service Request should be reopened.' | count=62568 | percent_all=10.62885 | percent_nonmissing=17.108451
+2026-11-27 16:36:18,203 | INFO | Dissatisfaction Reason | raw_value='The Agency did not correct the issue.' | count=138065 | percent_all=23.454036 | percent_nonmissing=37.752178
+2026-11-27 16:36:18,203 | INFO | Dissatisfaction Reason | raw_value='The Agency did not provide enough status updates.' | count=3860 | percent_all=0.655724 | percent_nonmissing=1.05547
+2026-11-27 16:36:18,203 | INFO | Dissatisfaction Reason | raw_value='The Agency said I did not provide complete or accurate information, but I did.' | count=4962 | percent_all=0.842929 | percent_nonmissing=1.356798
+2026-11-27 16:36:18,203 | INFO | Dissatisfaction Reason | raw_value='' | count=222948 | percent_all=37.873686 | percent_nonmissing=
+2026-11-27 16:36:18,205 | INFO | Created: E:\Programming\CRM_Research\audit\target_audit.csv
+2026-11-27 16:36:18,205 | INFO | Created: E:\Programming\CRM_Research\audit\reason_counts.csv
+2026-11-27 16:36:18,205 | INFO | Created: E:\Programming\CRM_Research\audit\reason_crosstab.csv
+2026-11-27 16:36:18,205 | INFO | Created: E:\Programming\CRM_Research\audit\target_audit_notes.md
+2026-11-27 16:36:18,205 | INFO | STEP 3: REVIEW: descriptive audit complete; no observed undocumented target labels or missingness stop. Minimum sufficient class frequency is undefined in the protocol; supervisor approval is required before Step 4.

@@ -1,0 +1,10 @@
+raw_value,is_missing,count,percent_of_all,percent_of_nonmissing
+Other,False,122113,20.744162,33.3903
+"Status updates were unhelpful, inaccurate, incomplete, and/or confusing.",False,24799,4.212774,6.780982
+"The Agency corrected the issue, but the work they did was unsatisfactory.",False,3033,0.515236,0.829337
+"The Agency corrected the issue, but they took too long to respond.",False,6314,1.072602,1.726486
+The Agency did not correct the issue and this Service Request should be reopened.,False,62568,10.62885,17.108451
+The Agency did not correct the issue.,False,138065,23.454036,37.752178
+The Agency did not provide enough status updates.,False,3860,0.655724,1.05547
+"The Agency said I did not provide complete or accurate information, but I did.",False,4962,0.842929,1.356798
+,True,222948,37.873686,

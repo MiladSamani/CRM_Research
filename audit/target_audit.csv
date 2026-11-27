@@ -1,0 +1,7 @@
+raw_value,is_missing,count,percent_of_all,percent_of_nonmissing,documented_category
+Agree,False,53405,9.072269,9.072269,True
+Disagree,False,44729,7.598418,7.598418,True
+Neutral,False,27081,4.600433,4.600433,True
+Strongly Agree,False,141829,24.093453,24.093453,True
+Strongly Disagree,False,321618,54.635427,54.635427,True
+,True,0,0.0,,

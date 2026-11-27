@@ -1,0 +1,24 @@
+2026-11-27 16:31:19,820 | INFO | STAGE 0 - STEP 2: SCHEMA AUDIT
+2026-11-27 16:31:19,820 | INFO | pandas=3.1.1 | openpyxl=3.1.5
+2026-11-27 16:31:20,039 | INFO | Snapshot integrity and raw read-only status: PASS
+2026-11-27 16:31:22,459 | INFO | CSV rows: 588662 | CSV columns: 11 | Dictionary columns: 11
+2026-11-27 16:31:23,738 | INFO | Source hashes unchanged after audit: PASS
+2026-11-27 16:31:23,742 | INFO | 
+           column_name pandas_dtype  row_count  missing_count  missing_percent  unique_nonmissing_count  unique_including_missing_count  whitespace_only_count  literal_NA_count  in_data_dictionary
+            Unique Key          str     588662              0         0.000000                   588662                          588662                      0                 0                True
+        Agency Acronym          str     588662              1         0.000170                       19                              20                      0                 0                True
+           Agency Name          str     588662            101         0.017158                       20                              21                      0                 0                True
+        Complaint Type          str     588662              0         0.000000                      226                             226                      0                 0                True
+            Descriptor          str     588662          19321         3.282189                      824                             825                      0                 0                True
+               Borough          str     588662           9904         1.682460                        5                               6                      0                 0                True
+Resolution Description          str     588662           2012         0.341792                      755                             756                      0                23                True
+           Survey Year        int64     588662              0         0.000000                        5                               5                      0                 0                True
+          Survey Month        int64     588662              0         0.000000                       12                              12                      0                 0                True
+ Satisfaction Response          str     588662              0         0.000000                        5                               5                      0                 0                True
+Dissatisfaction Reason          str     588662         222948        37.873686                        8                               9                      0                 0                True
+2026-11-27 16:31:23,771 | INFO | In dictionary but not CSV: []
+2026-11-27 16:31:23,772 | INFO | In CSV but not dictionary: []
+2026-11-27 16:31:23,772 | INFO | Exact column order match: True
+2026-11-27 16:31:23,772 | INFO | Created: E:\Programming\CRM_Research\audit\schema_audit.csv
+2026-11-27 16:31:23,772 | INFO | Created: E:\Programming\CRM_Research\audit\schema_discrepancies.md
+2026-11-27 16:31:23,772 | INFO | STEP 2: PASS: exact column-name match and required fields present.
