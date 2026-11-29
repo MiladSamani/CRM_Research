@@ -1,0 +1,20 @@
+2026-11-27 20:51:36,518 | INFO | STAGE 0 - STEP 5: DATA QUALITY AUDIT
+2026-11-27 20:51:36,719 | INFO | Frozen input hashes, read-only status and Step 4 gates: PASS
+2026-11-27 20:51:47,132 | INFO | Step 2/3/4 frequencies, duplicate margins and group totals: PASS
+2026-11-27 20:51:47,382 | INFO | Created: E:\Programming\CRM_Research\audit\quality_duplicates.csv
+2026-11-27 20:51:47,385 | INFO | Created: E:\Programming\CRM_Research\audit\quality_missingness.csv
+2026-11-27 20:51:47,387 | INFO | Created: E:\Programming\CRM_Research\audit\quality_rare_categories.csv
+2026-11-27 20:51:47,392 | INFO | Created: E:\Programming\CRM_Research\audit\quality_category_checks.csv
+2026-11-27 20:51:47,393 | INFO | Created: E:\Programming\CRM_Research\audit\quality_scale_by_year.csv
+2026-11-27 20:51:47,396 | INFO | Created: E:\Programming\CRM_Research\audit\quality_resolution_descriptions.csv
+2026-11-27 20:51:47,397 | INFO | Created: E:\Programming\CRM_Research\audit\quality_resolution_candidates.csv
+2026-11-27 20:51:47,587 | INFO | Source and earlier report hashes unchanged: PASS
+2026-11-27 20:51:47,589 | INFO | Created: E:\Programming\CRM_Research\audit\quality_audit.md
+2026-11-27 20:51:47,589 | INFO | Duplicates | scope=all | comparison=all_columns | rows=588662 | excess=0 (0.0%) | members=0 (0.0%)
+2026-11-27 20:51:47,590 | INFO | Duplicates | scope=all | comparison=excluding_Unique_Key | rows=588662 | excess=323787 (55.00389%) | members=401779 (68.252919%)
+2026-11-27 20:51:47,590 | INFO | Duplicates | scope=full DEP | comparison=all_columns | rows=41508 | excess=0 (0.0%) | members=0 (0.0%)
+2026-11-27 20:51:47,590 | INFO | Duplicates | scope=full DEP | comparison=excluding_Unique_Key | rows=41508 | excess=13200 (31.801099%) | members=19380 (46.689795%)
+2026-11-27 20:51:47,590 | INFO | Duplicates | scope=water/wastewater | comparison=all_columns | rows=26700 | excess=0 (0.0%) | members=0 (0.0%)
+2026-11-27 20:51:47,590 | INFO | Duplicates | scope=water/wastewater | comparison=excluding_Unique_Key | rows=26700 | excess=8725 (32.677903%) | members=12615 (47.247191%)
+2026-11-27 20:51:47,590 | INFO | Observed annual label-set changes: 0 | documentation-set alerts: 0
+2026-11-27 20:51:47,590 | INFO | STEP 5: STOP: full DEP duplicate excess exceeds 20% under at least one required comparison.

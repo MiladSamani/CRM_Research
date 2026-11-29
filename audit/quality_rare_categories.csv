@@ -1,0 +1,1004 @@
+scope,column,raw_value,count,documentation_status
+all,Agency Acronym,DFTA,27,no_exhaustive_rule_in_dictionary
+all,Agency Acronym,DORIS,8,no_exhaustive_rule_in_dictionary
+all,Agency Acronym,NYCEM,1,no_exhaustive_rule_in_dictionary
+all,Agency Name,Department for the Aging,27,no_exhaustive_rule_in_dictionary
+all,Agency Name,Department of Records and Information Services,8,no_exhaustive_rule_in_dictionary
+all,Agency Name,NYC Emergency Management,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Adult Establishment,6,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Animal Facility - No Permit,12,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Awning/Canopy/Marquee,25,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Bench,24,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Building Drinking Water Tank,9,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Building Sprinkler System,13,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Case Management Agency Complaint,5,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Cooling Tower,4,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Crane,11,no_exhaustive_rule_in_dictionary
+all,Complaint Type,DEP Highway Condition,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,DEP Literature Request,13,no_exhaustive_rule_in_dictionary
+all,Complaint Type,DEP Sidewalk Condition,2,no_exhaustive_rule_in_dictionary
+all,Complaint Type,DEP Street Condition,5,no_exhaustive_rule_in_dictionary
+all,Complaint Type,DORIS Literature Request,8,no_exhaustive_rule_in_dictionary
+all,Complaint Type,DPR Internal,2,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Deck Safety,5,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Disorderly Youth,22,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Dry Weather Discharge,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,For Hire Vehicle Report,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Found Property,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Harboring Bees/Wasps,7,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Highway Sign - Damaged,18,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Highway Sign - Dangling,3,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Highway Sign - Missing,14,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Home Delivered Meal - Missed Delivery,19,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Illegal Animal Sold,13,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Incorrect Data,16,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Institution Disposal Complaint,9,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Landmark Building,17,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Legal Services Provider Complaint,3,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Lifeguard,13,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Mobile Food Vendor,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Municipal Parking Facility,22,no_exhaustive_rule_in_dictionary
+all,Complaint Type,OEM Literature Request,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Oil or Gas Spill,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Pet Sale,10,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Pet Shop,7,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Plumbing Work in Progress,22,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Poison Ivy,6,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Public Payphone Complaint,2,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Public Toilet,10,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Radioactive Material,2,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Single Occupancy Bathroom,3,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Single Room Occupancy,27,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Smoking or Vaping,11,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Snow,3,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Special Natural Area District,6,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Squeegee,2,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Taxi Licensee Complaint,3,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Taxi Report,4,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Tunnel Condition,1,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Unsanitary Animal Facility,7,no_exhaustive_rule_in_dictionary
+all,Complaint Type,Wayfinding,3,no_exhaustive_rule_in_dictionary
+all,Complaint Type,X-Ray Machine/Equipment,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,6 or Fewer Floors,26,no_exhaustive_rule_in_dictionary
+all,Descriptor,Absent,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Air Conditioning Problem,23,no_exhaustive_rule_in_dictionary
+all,Descriptor,Airline,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Allergy Information,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Allowed in Smoke Free Area,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Animal Odor,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Animals Sold From Residence,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Announcements,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Appliances,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Arcade,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Auction House or Auctioneer,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Auction House/Auctioneer,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Automated Employment Decision Tool Use,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Bail Bond Agent,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Basement,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Beach/Pool Water,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Beach/Pool/Sauna Unpermitted,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Bees/Wasps - Not a beekeper,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Bent/Loose,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Bike Lane,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Bikes in Buildings,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Biking/Rollerblading off Path,25,no_exhaustive_rule_in_dictionary
+all,Descriptor,Bird Bath,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Blocked - ATM,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Blocking Sidewalk,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Boiler,29,no_exhaustive_rule_in_dictionary
+all,Descriptor,Book/Stationery,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Booting Company,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Broken Fence,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Broken Water Fountain,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Broken Window,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Broken or Defective,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Broken/Cracked/Damaged Glass,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Broken/Defective,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Building Foundation,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Cable Billing,22,no_exhaustive_rule_in_dictionary
+all,Descriptor,Cable TV Installation Request,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Cable TV Video Service,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Canopy Complaint,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Car Rental,28,no_exhaustive_rule_in_dictionary
+all,Descriptor,Card - Charged Twice,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Carpet and Flooring Business,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Cellar Door Defective,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Cellar Door Open/Unprotected,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Chemical Safety,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Chemical Safety/Storage,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Cleanliness,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Clear With Insects/Worms,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Coin-Operated Ride,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Collection Days,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Color,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial 421G Exemption,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial CEP or CRP Exemption,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial DAMP Exemption,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial Government Exemption,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial J51 Exemption,25,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial Other Exemption,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial UDAAP Exemption,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Commercial Used as Residence,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Complaint about Park Employee,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Concrete Barrier,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Condo or Co-op Abatement,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Construction Debris,25,no_exhaustive_rule_in_dictionary
+all,Descriptor,Construction Labor Provider,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Container - Under 5 Gallons,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Contamination Risk,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Credit Card Stuck in Meter,29,no_exhaustive_rule_in_dictionary
+all,Descriptor,Curb Violation,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Damaged Bench,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Damaged Leg or Pole Bent,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Damaged Telephone,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Damaged Toilet/Sink,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Damaged or Missing Ad Box,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Damaged/Defective,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dealer in Products for the Disabled,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Debt Collection Agency,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Decorative Necklace Lighting,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Defective Manhole Cover,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Defective Sampling Station,8,no_exhaustive_rule_in_dictionary
+all,Descriptor,Delays,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Department Store or Megastore,26,no_exhaustive_rule_in_dictionary
+all,Descriptor,Detour,8,no_exhaustive_rule_in_dictionary
+all,Descriptor,"Dirt, Debris, Litter Complaint",26,no_exhaustive_rule_in_dictionary
+all,Descriptor,"Dirt, Litter, Debris - Lot",7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dirty/Graffiti/Stickers,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Disabled Device Dealer,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dishwashing/Utensils,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Disruptive Passenger,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Do Not Block the Box,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dog Sold,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dogs or Cats Not Sold,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dogs or Cats Sold,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Domestic Employee,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Donation Collection Bin,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Door to Door Sales,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Door to Dumbwaiter,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Drinking Water Information,25,no_exhaustive_rule_in_dictionary
+all,Descriptor,Driver Complaint,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Driver Report - Non Passenger,13,no_exhaustive_rule_in_dictionary
+all,Descriptor,Driver Report - Passenger,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dry Cleaner Odor,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Dry Cleaning Vapors (PERC),7,no_exhaustive_rule_in_dictionary
+all,Descriptor,E-Cigarette Sales,13,no_exhaustive_rule_in_dictionary
+all,Descriptor,Electronic Screen Bad/Wrong Info,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Electronic Sign - Overhead,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Electronics,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Electronics Repair Store,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Electronics or Appliance Repair,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Emergency Personnel Report,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Employment Agency,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Equipment Complaint,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Exit/Route,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Facility Construction,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Facility Maintenance,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Fallen Debris from Bridge,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Farm Animal,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Fence,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Ferret,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Fire Hydrant Lock Removal,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Fire Hydrant Open Request,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Flavored Tobacco,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Flexible Fabric,13,no_exhaustive_rule_in_dictionary
+all,Descriptor,Flooding on Highway,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Flower Planters,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Flyer or Handbill,19,no_exhaustive_rule_in_dictionary
+all,Descriptor,Foam,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Foam Use,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Food Preparation Location,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Food Protection,13,no_exhaustive_rule_in_dictionary
+all,Descriptor,Food Temperature,27,no_exhaustive_rule_in_dictionary
+all,Descriptor,Food Worker Activity,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Food Worker Hygiene,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Food Worker Illness,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,For-Profit College or University,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,For-profit College,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Fountain - Over 5 Gallons,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,From Outfall,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Funeral Home,21,no_exhaustive_rule_in_dictionary
+all,Descriptor,Games of Chance,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Garbage,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Gas Station,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Gas Station Convenience Store,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Gas Station Pumps,22,no_exhaustive_rule_in_dictionary
+all,Descriptor,Gasoline Spill,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,General Complaint,26,no_exhaustive_rule_in_dictionary
+all,Descriptor,General Inquiry,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,General Maintenance,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,General Vendor,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,"Gift, Novelty, or Souvenir Store",14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Graffiti,13,no_exhaustive_rule_in_dictionary
+all,Descriptor,Graffiti - Bridge,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Graffiti/Dirty Condition,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Grease,25,no_exhaustive_rule_in_dictionary
+all,Descriptor,Grease/Oil,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Guard Rail - Bridge,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Guard Rail - Highway,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Gutter/Leader,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Handwashing,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Hardware Store,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Heating Problem,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,High Water Pressure,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Highway Fence,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Hitting Power/Phone Lines,23,no_exhaustive_rule_in_dictionary
+all,Descriptor,Home Appliance Store,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Home Heating Oil Company,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Homeless Issue,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Honorary,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Horse Drawn Carriage,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Hose,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Hotel,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Illegal Animal Sold,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Illegal Conversion,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Illegal Work,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Immigration Services,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Immigration Services Provider,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Improper,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,In Car,25,no_exhaustive_rule_in_dictionary
+all,Descriptor,In Danger of Falling,24,no_exhaustive_rule_in_dictionary
+all,Descriptor,Inadequate Care,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Inattentive,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Industrial Space,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Installation/Removal,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Jewelry,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Jewelry Store,8,no_exhaustive_rule_in_dictionary
+all,Descriptor,Kitchen/Food Prep Area,19,no_exhaustive_rule_in_dictionary
+all,Descriptor,Laundry,23,no_exhaustive_rule_in_dictionary
+all,Descriptor,Leaky Roof,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Leaves,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,List of Outstanding Tickets,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Locksmith,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Loft Building,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Loose Plate,13,no_exhaustive_rule_in_dictionary
+all,Descriptor,MCI Abatement,8,no_exhaustive_rule_in_dictionary
+all,Descriptor,Mail Order,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Marshal - Not Reflected,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Material Storage Unsafe,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Micromobility Device Store,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Microwave,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Miscellaneous,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Missing,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Missing/Improper Sign,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Missing/Stump,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,More Than 6 Floors,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Movie Theater,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Moving Company,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Musical Instrument,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,New Automatic Public Toilet Request,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,News Gathering,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Newspaper Box Complaint,27,no_exhaustive_rule_in_dictionary
+all,Descriptor,Newsstand,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,No Idling,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,No Penalty Inspection,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,No Permit,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,No Smoking Sign Missing,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Not Certified,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Nuisance/Truant,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Office Supply or Stationery Store,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Oil Spill Small,17,no_exhaustive_rule_in_dictionary
+all,Descriptor,Online or Mail Order,21,no_exhaustive_rule_in_dictionary
+all,Descriptor,Organics,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Overcrowded,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Owner/Broker/Agent Complaint,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Parking Card Stuck in Meter,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Parking Corral Not Maintained,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Pawnbroker,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Payment Misapplied,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Permit/License/Certificate,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Personal Veteran Exemption,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Pesticide,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Pet Store,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Photographic Services,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Pigeon Odor,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Place of Assembly,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Planting or Green Regulations,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Plastic Stirrers or Splash Sticks,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Plastic Straws,15,no_exhaustive_rule_in_dictionary
+all,Descriptor,Plate Condition - Anti-Skid,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Plate Condition - Open,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Playing in Unsuitable Place,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Plumbing Problem,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Ponding,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Porch/Balcony,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Poster,22,no_exhaustive_rule_in_dictionary
+all,Descriptor,Pothole,24,no_exhaustive_rule_in_dictionary
+all,Descriptor,Pregnancy Services Center,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Private Carter Decal Not Posted,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Process Server,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Product Concerns,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Property,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Publishing Company,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Puddle on Driveway,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Puddle on Roof,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Recycling Posters Not Posted,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Relocation of Bus Stop Shelter,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Relocation of Parking Meter,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Removing Flowers/Plants,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Removing Wildlife,26,no_exhaustive_rule_in_dictionary
+all,Descriptor,Replow Street,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Residential,19,no_exhaustive_rule_in_dictionary
+all,Descriptor,Residential Rental Agency,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Restrooms,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Rodent Bite - PCS Only,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Roof Door/Hatch,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Roof Gutters,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Roof Tank,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,Rooster,23,no_exhaustive_rule_in_dictionary
+all,Descriptor,Rough Pavement,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Safety Equipment/Signs,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sales to Minors Under 21,21,no_exhaustive_rule_in_dictionary
+all,Descriptor,Scale Dealer or Repairer,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Scale Dealer/Repairer,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Scrap Metal Processor,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sewer,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sewer or Drain,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Shipping Company,26,no_exhaustive_rule_in_dictionary
+all,Descriptor,Shisha,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sidewalk Grating - Missing,15,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sidewalk Staircase,24,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sign Blocked by Tree,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sign Defect - Garage,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sign Missing or Defective,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Skylight,14,no_exhaustive_rule_in_dictionary
+all,Descriptor,"Smoking, Cigar, or Vape Store",7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Snake,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Snow Removal,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Snow on Overpass,8,no_exhaustive_rule_in_dictionary
+all,Descriptor,Snow or Ice on Sidewalk,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Snow/Ice,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sodium Warning,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sports Equipment,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Stoop Line,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Storage Warehouse,25,no_exhaustive_rule_in_dictionary
+all,Descriptor,Street Con Game,3,no_exhaustive_rule_in_dictionary
+all,Descriptor,Structural Stability Compromised,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sunken Pavement,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Support/Shoring Inadequate,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Suspicious Activity,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Sweet Odor From Unknown Source,21,no_exhaustive_rule_in_dictionary
+all,Descriptor,Swimming Pool Cover,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Tax Preparation Services,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Tax Preparer,5,no_exhaustive_rule_in_dictionary
+all,Descriptor,Technician Unlicensed,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Third-Party Food Delivery Service,23,no_exhaustive_rule_in_dictionary
+all,Descriptor,Ticket Broker,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Ticket Scalping,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Ticket Seller,18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Timer Defect - Fast/Fail,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Tires,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Too Close to a House of Worship,8,no_exhaustive_rule_in_dictionary
+all,Descriptor,Too Close to a School,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Too Few on Duty,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Tour Bus,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Tour Company,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Tour Guide,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Trash Mixed with Recycling,6,no_exhaustive_rule_in_dictionary
+all,Descriptor,Travel Agency,13,no_exhaustive_rule_in_dictionary
+all,Descriptor,Turtle Under 4 inches Long,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Unauthorized Climbing,8,no_exhaustive_rule_in_dictionary
+all,Descriptor,Unauthorized Film Shoot,4,no_exhaustive_rule_in_dictionary
+all,Descriptor,Unauthorized Posting of Signs,12,no_exhaustive_rule_in_dictionary
+all,Descriptor,Unclean Condition,19,no_exhaustive_rule_in_dictionary
+all,Descriptor,Uncovered,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Unsafe Mold Cleanup,22,no_exhaustive_rule_in_dictionary
+all,Descriptor,Unsafe Worksite,16,no_exhaustive_rule_in_dictionary
+all,Descriptor,Unsanitary Condition,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Use of Newly Seeded Lawn,7,no_exhaustive_rule_in_dictionary
+all,Descriptor,Used Goods Dealer,10,no_exhaustive_rule_in_dictionary
+all,Descriptor,Used as Business,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,"Utensils, Condiments, Napkins, or Extra Containers",18,no_exhaustive_rule_in_dictionary
+all,Descriptor,Vacate Order,20,no_exhaustive_rule_in_dictionary
+all,Descriptor,Vehicle,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Vehicle Exhaust Smoke,26,no_exhaustive_rule_in_dictionary
+all,Descriptor,Water,2,no_exhaustive_rule_in_dictionary
+all,Descriptor,Water Meter Missing/Stolen,11,no_exhaustive_rule_in_dictionary
+all,Descriptor,Wholesale Food Market,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,WiFi/Internet Not Working/Slow,9,no_exhaustive_rule_in_dictionary
+all,Descriptor,Worker Smoking,1,no_exhaustive_rule_in_dictionary
+all,Descriptor,Yield,24,no_exhaustive_rule_in_dictionary
+all,Descriptor,Zoning Violation,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,A DOB violation was issued for failing to comply with an existing Stop Work Order.,11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,A Department of Transportation field crew met the customer at the problem meter and returned the credit card to the customer.,10,no_exhaustive_rule_in_dictionary
+all,Resolution Description,A Park Enforcement Patrol officer or Park Ranger has been notified and dispatched to address the condition.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,A refund check was previously mailed and cashed.,23,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"A refund check was previously mailed to a different address. If the check is not cashed in the next 60 days, it will be reissued and sent to the new address.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,A refund was not issued because the funds were applied to a ticket with an outstanding balance that was issued to the same owner.,16,no_exhaustive_rule_in_dictionary
+all,Resolution Description,An attempt was made to investigate the condition you reported but the inspector could not gain access to the site.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,An inspection is currently in progress to determine whether the reported condition requires further action.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"An inspection of this property was conducted and violations were identified. The owner is correcting the condition. If the condition persists, please submit another complaint to 311.",8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"An investigation was performed on this property and the property owner was provided with information and guidance on eliminating rodents or rodent conditions on their property. If the condition persists, please submit another complaint to 311.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,Cable service was not installed because access to the premises was not granted.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,DOHMH investigated the complaint.  A Notice of Violation was not issued.  An advisory was provided for the management.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,N/A,23,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC DEP investigated and determined that the catch basin connection required flushing to alleviate the condition which was completed at the time of the inspection.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"NYC DEP investigated and determined the infrastructure required cleaning, which was completed at the time of the inspection.",6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC DEP investigated and determined the seepage basin was functioning properly and no further action required.  Seepage  basin typically drain within 72 hours.,17,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC DEP investigated and determined the sewer was overtaxed due to heavy rain and no further action is required.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC DEP investigated and determined the sewer was temporarily overtaxed due to heavy rain and no further action is required.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC DEP investigated the damaged basin and completed the necessary repair.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"NYC Parks created a work order for the tree condition and expects to address the issue within 120 days from the date of the tree assessment, barring any weather-related requests. NYC Parks work priority categories range from Category A through D, with A being the most critical and time-sensitive. We will complete all work in Category A first and address work in lower priority categories in accordance with available resources. For more information about the Tree Risk Management Program, visit the NYC Urban Forest page on the NYC Parks website at nyc.gov/parks/trees.",7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"NYC Parks created a work order for the tree condition and expects to address the issue within 7 days from the date of the tree assessment, barring any weather-related requests. NYC Parks work priority categories range from Category A through D, with A being the most critical and time-sensitive. We will complete all work in Category A first and address work in lower priority categories in accordance with available resources. For more information about the Tree Risk Management Program, visit the NYC Urban Forest page on the NYC Parks website at nyc.gov/parks/trees.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that the condition you reported is an emergency and notified the New York City Police Department (NYPD).,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that the requested location cannot receive a new tree due to temporary site circumstances or obstructions. Please submit a new Service Request after the temporary condition has been cleared.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please contact the Metropolitan Transportation Authority for assistance at www.mta.info.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please contact the New York Police Department for assistance.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Buildings.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Citywide Administrative Services.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Design and Construction.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Environmental Protection.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Health and Mental Hygiene.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Transportation.,20,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Fire Department of New York.,9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the New York City Housing Authority.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks has determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Transportation.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks informed the responsible public utility who will correct the condition.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks inspected the tree bed. They took action to address rats and the conditions that attract them.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"NYC Parks reviewed this request and will visit the location to investigate the condition.Under NYC Parks Tree Risk Management Program, all trees under the agency's jurisdiction are assessed for risk, and work is prioritized to address the conditions with the highest risk first.For more information about the Tree Risk Management Program, visit the NYC Urban Forest page on the NYC Parks website at nyc.gov/parks/trees. To learn more about the trees in your neighborhood, visit the NYC Tree Map at nyc.gov/parks/treemap.",12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,NYC Parks reviewed your complaint and determined that the issue needs to be handled by the Department of Sanitation (DSNY). Please report it to DSNY by contacting 311.,18,no_exhaustive_rule_in_dictionary
+all,Resolution Description,No phone found at location specified. Please confirm location and submit a new service request if the problem has not been resolved.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,Please submit the following document(s) so that we can finish processing your application:,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Property owners are responsible for maintaining, repairing, and installing sidewalks adjoining their properties. To obtain property owner information, visit the Department of Finance's Automated City Register Information at www.nyc.gov/acris.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,SNOW removal is no longer a valid request.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Thank you for submitting your service request. The NYC Department of Homeless Services (DHS) couldn't respond because they didn't have enough information.DHS counts on New Yorkers like you to keep our city safe and livable. If the problem still exists, please file a new request. Add more details and your contact information so DHS can reach you if needed.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Bicycle was found to be affixed to private property and therefore not eligible for removal by the City.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The DOHMH has investigated the complaint and cited violations. The agency will continue to monitor.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The DOHMH has investigated the complaint and issued a Notice of Violation. The agency will continue to monitor the observed conditions.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The DOHMH has investigated the complaint and issued a Notice of Violation. The agency will continue to monitor.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The DOHMH has investigated the complaint and issued a Notice of Violation. The establishment compied with the orders to correct the condition.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department for the Aging attempted to contact you by phone. This was the third and final attempt.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department for the Aging contacted you and provided the assistance requested. No further updates will be available through 311. If further assistance is needed, please open a new Service Request.",19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department for the Aging contacted you and provided the assistance requested.? No further updates will be available through 311. If further assistance is needed, please open a new Service Request.",6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department for the Aging reviewed the Service Request. Although there will be no action taken at this time, the request will be used for planning purposes.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings attempted to investigate this complaint but could not gain access to the location. Please schedule an appointment for a follow up inspection by contacting the appropriate unit at Department of Buildings. You can find contact information at https://www1.nyc.gov/site/buildings/about/contact-us.page.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings attempted to investigate this complaint but could not gain access to the location. Please schedule an appointment for a follow up inspection by contacting the appropriate unit at Department of Buildings. You can find contact information at https://www1.nyc.gov/site/buildings/dob/contact-us.page,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Buildings attempted to investigate this complaint but the address was invalid. If the problem still exists, please call 311 and file a new complaint with the correct address. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has accepted this complaint and will refer to the Padlock Unit for investigation and Enforcement Action.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has inspected this location and found a compliance deficiency resulting in a Full Stop Work Order.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has investigated this complaint and found evidence of conditions that present an imminent danger duing occupancy of the entire property. A full vacate order has been issued.,13,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has investigated this complaint and found evidence that the standing vacate order is not being complied with. A failure to comply with the Vacate order summons has been issued.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has investigated this complaint and found that previous conditions that presented an imminent danger during occupancy of the property have been corrected. A full vacate order rescission has been granted.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has made an attempt execute an access warrant at this property and was denied access. Another attempt will be made.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has made an attempt execute an access warrant at this property that resulted in no access. Another attempt will be made.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has performed an inspection of this property and verified correction of the conditions identified.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings has reviewed this complaint and determnined that it would be best addressed by the Department of Citywide Administrative Services (DCAS).,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings investigated this complaint and filed an Unsafe Building notice.,11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings investigated this complaint and issued a stop work order for after-hours work only.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings investigated this complaint and issued a violation.,23,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings investigated this complaint and issued an Office of Administrative Trials and Hearings (OATH) summons and Department of Buildings violation.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings investigated this complaint and prepared a violation but were unable to issue it.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings investigated this complaint and prepared a violation to be issued in person. The first attempt to issue the violation was not successful; additional attempts will be made.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings reviewed this complaint and referred it to the Department of Health and Mental Hygiene for further action.,10,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings reviewed this complaint and referred it to the Department of Parks and Recreation for further action.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings reviewed this complaint and referred it to the Department of Real Property for further action.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings reviewed this complaint and referred it to the Department of Sanitation for further action.,28,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings reviewed this complaint and referred it to the Fire Department of New York for further action.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Buildings reviewed this complaint and referred it to the New York Police Department for further action.,14,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Better Business Bureau. Free assistance is available online at www.newyork.bbb.org or by writing BBB, 257 Park Avenue South, New York, NY 10010. You can also call (212) 533-6200.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Commission on Human Rights. 311 can help you file a complaint or contact the agency for further assistance.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Department of Buildings. 311 can help you file a complaint or contact the agency for further assistance.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Department of Environmental Protection. 311 can help you file a complaint or contact the agency for further assistance.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Department of Finance. 311 can help you file a complaint or give you contact information for the agency for further assistance.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Department of Health and Mental Hygiene. 311 can help you file a complaint or contact the agency for further assistance.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Department of Motor Vehicles. You can call (518) 486-9786.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Department of Sanitation. 311 can help you file a complaint or contact the agency for further assistance.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Federal Communications Commission. You can call (888) 225-5322.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Human Resources Administration. 311 can help you file a complaint or contact the agency for further assistance.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the Lottery Department. You can call (518) 388-3300.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the New York Police Department. 311 can help you file a complaint or contact the agency for further assistance.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the New York State Department of Transportation. You can call (518) 457-6195.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the New York State Dept. of Agriculture & Markets. You can call (800) 554-4501.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue is not within its jurisdiction and should be referred to the New York State Liquor Authority. You can call (518) 474-3114.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue should be referred to the Court System. The customer may choose to pursue the complaint in court.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue should be referred to the Internal Revenue Service. Customers can call toll-free (800) 829-1040.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue should be referred to the New York State Education Department's Office of the Professions. Customers can call (800) 442-8106.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer Affairs has determined that this issue should be referred to the New York State Office of the Attorney General. Customers may call (800) 771-7755 for more information.,9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Consumer Affairs is scheduling an inspection which will take place within 35 days. Please do not file duplicate complaints or call to check results during this time. After 35 days, call 311 with your Service Request Number and ask for Service Request Status - DCA.",20,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction. You should contact the New York State Education Department's Bureau of Proprietary School Supervision. Call (212) 643-4760 or visit acces.nysed.gov/bpss.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction. You should contact the New York State Education Department's Office of the Professions. Call (800) 442-8106 or visit op.nysed.gov.,29,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Better Business Bureau. Call (212) 533-6200 or visit newyork.bbb.org.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Commission on Human Rights (CCHR). NYC311 can help you file a complaint or contact the agency for further assistance.,13,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Department of Buildings (DOB). NYC311 can help you file a complaint or contact the agency for further assistance.,25,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Department of Environmental Protection (DEP). NYC311 can help you file a complaint or contact the agency for further assistance.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Department of Finance (DOF). NYC311 can help you file a complaint or contact the agency for further assistance.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Department of Health and Mental Hygiene (DOHMH). NYC311 can help you file a complaint or contact the agency for further assistance.,26,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Department of Motor Vehicles. Call (800) 698-2931 or (518) 486-9786. You can also visit dmv.ny.gov.,25,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Department of Transportation (DOT). NYC311 can help you file a complaint or contact the agency for further assistance.,24,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Federal Communications Commission. Call (888) 225-5322 or visit fcc.gov.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Federal Trade Commission. Call (202) 326-2222 or visit ftc.gov.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Human Resources Administration (HRA). NYC311 can help you file a complaint or contact the agency for further assistance.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Nassau County Department of Consumer Affairs. Call (516) 571-2600 or visit nassaucountyny.gov/consumers.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Department of Agriculture and Markets. Call (800) 554-4501 or visit agriculture.ny.gov.,16,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Department of Environmental Conservation. Call (518) 402-8044 or email contact@dec.ny.gov.,9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Department of Financial Services. Call (800) 342-3736 or visit dfs.ny.gov.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Department of Public Service. Call (800) 342-3377 or visit dps.ny.gov.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Department of State. Call (800) 697-1220 or visit dos.ny.gov.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Department of Transportation. Call (518) 457-6195 or visit dot.ny.gov.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Gaming Commission. Call (518) 388-3300 or visit gaming.ny.gov.,10,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the New York State Liquor Authority. Call (518) 474-3114 or visit sla.ny.gov.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Suffolk County Department of Labor, Licensing and Consumer Affairs. Call (631) 853-4600.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Taxi and Limousine Commission (TLC). NYC311 can help you file a complaint or contact the agency for further assistance.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the U.S. Department of Labor Wage and Hour Division. Call (866) 487-9243 or visit dol.gov/whd.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the U.S. Department of Transportation Office of Aviation Consumer Protection. Call (202) 366-2220 or visit transportation.gov and click ""Aviation"" to file an airline consumer complaint.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Consumer and Worker Protection (DCWP) determined this issue isn't within its jurisdiction.You should contact the Westchester County Department of Consumer Protection. Call (914) 995-2155 or visit consumer.westchestergov.com.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Consumer and Worker Protection (DCWP) sent you a complaint form.To help you, DCWP must get the completed form and any requested documents within 30 days.You can send requested information by email, fax, or mail. Contact information is on the complaint form.You may also be able to submit requested information at nyc.gov/dcwp. You must enter your NYC311 Service Request number.If you didn't receive the complaint form within 15 days from the date you filed your Service Request, call DCWP Consumer Services at (212) 487-4110. You must provide your NYC311 Service Request number.DCWP will contact you about 30 days after getting your completed form and documents.",5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Education determined that this complaint concerns a charter school and forwarded it to the Office of Charter Schools. The Office of Charter Schools will contact you, or you may follow up with them directly.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Education determined that this complaint is not within its jurisdiction because it concerns a private school. Please contact the private school directly.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Education determined that this issue is not within its jurisdiction. It has been referred to the Department of Parks and Recreation.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Education determined that this issue is not within its jurisdiction. It has been referred to the Department of Transportation.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Education determined that this issue is not within its jurisdiction. Your complaint has been referred.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Education inspected the site and was not able to locate the reported condition. If the condition persists please file a new service request with more details.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Education reviewed the complaint and determined that there is insufficient information to act on. If the condition persists please file a new service request with more details.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection (DEP) closed your Service Request because animal abuse or neglect must be reported to the NYPD. Call 911 to report animal abuse in progress. To report past or chronic abuse or neglect, please call 311 or visit nyc.gov/311 and search for ""animal abuse.""",8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection (DEP) closed your Service Request because it didn't include your full name and address. DEP needs this information to respond to the complaint. If the dog noise continues, please file a new Service Request and include your full name and address.",22,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection (DEP) closed your Service Request because it didn't include your full name and address. DEP needs this information to respond to the complaint.If the excessive dog barking continues, please file a new Service Request and include your full name and address.",16,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection (DEP) found asbestos during the inspection. DEP issued a violation.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection (DEP) has investigated this complaint. This is an active asbestos abatement project that has been filed with DEP. The work is in compliance with all of DEP's rules and regulations and therefore no violation was issued.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection (DEP) investigated this complaint. There is an active asbestos abatement project on file at the location. Because the work is in compliance with all of DEP's rules and regulations, no summons was issued.",15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection attempted to inspect this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection attempted to investigate this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",14,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection attempted to investigate this complaint but the address was incorrect. If the problem still exists, please call 311 and file a new complaint with the correct address. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection cannot take action on this complaint because it is incomplete. If the problem still exists, please call 311 and file a new complaint with complete information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection checked all plant processes to ensure all equipment is running normally.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection closed all wastewater treatment plant doors, windows and hatches to prevent plant odors from escaping.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection conducted an inspection and determined that ""No Horn Honking"" or ""No Idling"" signs are not warranted. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection conducted an inspection and determined that ""No Horn Honking"" or ""No Idling"" signs are warranted. A request will be sent to the Department of Transportation to have the sign(s) installed.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection determined that an inspection is not warranted to investigate this complaint at this time and sent a letter to the complainant and/or respondent.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection determined that sludge thickener tanks were being dumped by wastewater treatment plant personnel at the time of the complaint.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection determined that there was a mechanical equipment failure at the wastewater treatment plant. Repairs have been scheduled or completed.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection determined that this complaint is not under its jurisdiction and referred it to the New York Police Department for further action.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection has inspected your complaint and determined that further investigation is required. More information will be available once the condition is resolved. Please visit nyc.gov/311 or call 311 at a later time to check the status of your complaint.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection has investigated this complaint and determined that a health order investigation is required.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed and is attributed to a defective sewer.,13,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed, due to either a pump station malfunction, high tides, water main break, or another issue.",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection has investigated this complaint. The repair was referred to a contractor for further action.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection inspected the condition and determined that it is outside its jurisdiction.,13,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection inspected your complaint and determined that the catch basin is now functioning properly. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint.",7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection inspected your complaint and repaired the problem. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint.",13,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated the complaint and determined that the condition is the responsibility of the home or business owner.,22,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated the complaint and sent a letter of potability and/or a water quality report.,25,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated the issue and found that the water source mentioned was not City water and therefore not under City jurisdiction.,20,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and cleaned the culvert.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and completed a search of the catch basin.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and determined that no repair is needed.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and determined that the information provided by the complainant was incomplete or incorrect.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and found groundwater flooding.,20,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and found no violation.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and found that a spray cap was in use while the hydrant was running.,24,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and found that no asbestos was disturbed.,28,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and found the repairs completed.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a leak and waste notice.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a violation for failure to comply.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a violation for failure to maintain.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a warning notice.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and locked the hydrant.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to Con Edison for further action.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to other agencies for further action.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Bureau of Water and Sewer Operations for further action.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Design and Construction for further action.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Environmental Conservation for further action.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Sanitation for further action.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Transportation for further action.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and replaced the damaged or missing catch basin.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by cleaning.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by degreasing.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by flushing.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the highway flooding.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the issue during a field inspection. The agency flushed the sewer in front of the complainant's address as a courtesy.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the issue with the sewer manhole cover.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the manhole overflow.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and restored the water main to service.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and sent it to the Bureau of Environmental Compliance for further action.,9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and sent it to the Industrial Waste Division for further action.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint and unlocked the hydrant.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection investigated this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint. Asbestos was found and a clean-up was ordered.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint. Asbestos was found and a violation was issued.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint. Asbestos was found and the complaint was referred to the Department of Health and Mental Hygiene for further action.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection investigated this complaint. No violation was found or issued.,11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection only received one complaint for this location.  However, we did keep the area under observation for possible reoccurrence of air or noise pollution infractions.",15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection performed an odor survey and found odors.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection performed an odor survey. Readings were recorded.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection received a letter or phone call from the alleged dog owner in response to a letter or inspection.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection requires an appointment to inspect this complaint type.  Complainant information was not provided and an appointment could not be scheduled.  The complaint has been closed. If the problem still exists, please call 311 and file a new complaint including your contact information.",9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection requires an appointment to inspect this complaint type. Complainant information was not provided and an appointment could not be scheduled. The complaint has been closed. If the problem still exists, please call 311 and file a new complaint including your contact information.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection requires contact with the complainant to investigate this complaint. A letter was sent after phone messages received no response.,22,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection requires contact with the complainant to investigate this complaint. There was no answer at the phone number provided.,11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental Protection spoke to the complainant via telephone and was able to resolve the complaint without inspection.,23,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Environmental Protection took primary, secondary and/or final tanks out of service for routine maintenance or repair.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Environmental protection referred this complaint to the Department of Health and Mental Hygiene for further action.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Finance adjusted the amount due for the summons. However, at the time of the adjustment, a balance is still outstanding. You are responsible for paying that balance.",22,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Finance determined that you are not eligible for this exemption.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Finance determined that you are not eligible for this reduction.,20,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Finance did not receive an application for this exemption. They mailed you a blank application to complete and return.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Finance did not receive an application for this reduction. They mailed you a blank application to complete and return.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Finance issued a registration clearance document.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Finance received the request and is researching the issue.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Finance updated its records with the information provided.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene (DOHMH) actioned and closed your service request. No further updates will be available.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene could not access the site to complete an investigation. Call 311 and file another service request to provide additional access information.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene could not conduct an inspection at the property you reported because dangerous conditions at that site make it unsafe for inspectors to attempt access.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Health and Mental Hygiene could not locate the address provided. Please go online to nyc.gov/311 or call 311 and file another request and provide the complete street address of the builiding. If your complaint was about a vacant lot, abandoned building ,street, or in a sewer, provide the nearest street address or intersection.",16,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene determined that this issue is not within its jurisdiction. It has been referred to the Department of Buildings.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene determined that this issue is not within its jurisdiction. It has been referred to the Department of Parks and Recreation.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene determined that this issue is not within its jurisdiction. The Service Request has been referred to another agency.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene determined that this issue is not within its jurisdiction. The Service Request has been referred to the Department of Buildings.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene determined that this issue is not within its jurisdiction. The Service Request has been referred to the Department of Environmental Protection.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene determined that this issue is not within its jurisdiction. Your complaint has been referred.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has contacted you and is acting on the information provided.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has determined that this issue is not within its jurisdiction; it cannot be determined if another agency would regulate the issue reported. This Service Request has been closed.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the Service Request and no violations were cited.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the complaint and issued a Notice of Violation. The agency will continue to monitor the situation.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the complaint and issued a violation. The agency will continue to monitor.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the complaint and there were minor violation of rules and regulations. A Notice Of Violation was not issued and a Reinspection is not required.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the complaint.  Owner/manager ordered to eliminate condition.  Violations were issued and fines may be levied as appropriate.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the complaint. No violations were cited and no further action will be taken.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the complaint. Violations of rules and regulations were observed resulting in the closure of the establishment.  The establishment will be re-opened when the violations are corrected.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene has investigated the complaint.Violations of rules and regulations issued resulting in the closure of the of the establishment by DOHMH. The establishment will be re-opened if the violations are corrected.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Health and Mental Hygiene has reviewed the complaint and has referred it to another Office/Bureau/Agency. If you would like more information, you may call (646) 632-6104.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Health and Mental Hygiene has sent official written notification to the Owner/Landlord warning them of potential violations and instructing them to correct the situation. If the situation persists 21 days after your initial complaint, please make a new complaint.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene inspector did not observe any standing water with conditions necessary for mosquito breeding.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene investigated the complaint and did not find any Health Code violations or health hazards. No further action is necessary.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene investigated the complaint and found no violations on the property at the time of the inspection.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene investigated the complaint but did not issue a violation.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene needs more information to respond to this complaint. You can provide contact information by filing another complaint by calling 311 or going online to www.nyc.gov/311. This service request has been closed.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Health and Mental Hygiene regulates restaurants and other establishments that mostly sell food which is prepared on the premises. This establishment is outside of our jurisdiction so the request was referred to the New York State Agriculture and Markets. New York State Agriculture and Markets regulates those establishments that mostly sell pre-packaged food, including supermarkets, bodegas, green markets, fish and meat markets, and delis.",11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Health and Mental Hygiene tried to inspect the property you reported but could not complete the inspection. The department will attempt to conduct another inspection within 21 days.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Health and Mental Hygiene will send official written documentation to the Owner or Landlord warning them of potential violations and instructing them to correct the situation. If the situation persists 21 days after the initial complaint, please submit a new Service Request.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Homeless Services (DHS) has reviewed your service request and determined that the issue is not within DHS jurisdiction. If the location is private property, please contact the New York City Police Department. If the location is outside the five boroughs, please contact your local police department. Your service request has been closed.",8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Homeless Services (DHS) referred your service request to an outside homeless outreach provider. The provider will offer services (housing, mental health, etc.) to the homeless individuals at the location. Your service request has been closed.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Homeless Services has referred your Service Request to an outside homeless outreach provider.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Homeless Services has sent a mobile outreach response team to the location.,18,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Parks and Recreation has completed the requested work order and corrected the problem.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Parks and Recreation has informed the responsible public utility who will correct the condition.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Parks and Recreation performed the work necessary to correct the condition.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Parks and Recreation visited the site and inspected the condition. No work is necessary at this time.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) cleaned the lot.,28,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) closed your Service Request. After tagging the vehicle, DSNY found that the vehicle had license plates. DSNY doesn't have jurisdiction over vehicles with license plates on them. DSNY will refer your request to the NYPD for further action.",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) closed your Service Request. DSNY referred the vehicle for removal. If it still meets the criteria for removal at the next inspection, DSNY will remove it.",7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) closed your Service Request. The condition doesn't meet their criteria for a complaint or Service Request.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) closed your Service Request. They didn't have enough information to investigate the complaint. If the condition still exists, please file a new request. Make sure to include more details and a full address.",5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) closed your Service Request. They didn't see a violation during their inspection.,10,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) closed your Service Request. They didn't see the problem you reported.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) collected the items.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) couldn't clean the lot because of dangerous conditions at the site.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) didn't see a violation of their rules or a condition they could resolve. DSNY will refer your complaint to another agency.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) didn't see a violation of their rules or a condition they could resolve. DSNY will refer your complaint to another agency.This Service Request has been closed.,26,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) didn't see litter in the area you reported.If the location is still dirty, please file a new request. Before you refile, make sure to confirm the exact area on the highway you see the litter.",25,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) found an open Service Request already exists for the same location.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) found an open Service Request already exists for the same location. DSNY's system can't accept more than one complaint per location at a time. This Service Request has been closed. DSNY will address the request filed previously.If you filed that request, you can get the status with your Service Request number at nyc.gov/311 or by calling 311.If you didn't file it, you can get the status by calling DSNY at (212) 291-1220.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) found an open Service Request already exists for the same location.DSNY's system can't accept more than one complaint per address at a time. Your Service Request has been closed. DSNY will address the original request.If you filed the original request, you can get the status with your Service Request number at nyc.gov/311 or by calling 311.If you didn't file it, you can get the status by calling DSNY at (212) 291-1220.",12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) found an open Service Request already exists for the same vehicle. DSNY doesn't open more than one complaint per vehicle at a time. Your request has been closed. DSNY is addressing the request that was filed previously. In response to that SR, DSNY tagged the vehicle and will continue to investigate. No further status will be available for your request.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) found that the lot is part of NYC Parks' GreenThumb Program. DSNY has referred your complaint to the agency. For future requests, please contact the program directly.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) found that the lot isn't eligible for cleaning. A non-City government agency is using the property. DSNY will notify the agency to correct the condition.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) inspected and partially cleaned the lot. Due to multiple issues with who owns and is responsible for the lot, DSNY could not clean it.",5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) inspected the lot. Due to multiple issues with who owns and is responsible for the lot, DSNY could only do a partial cleaning.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) investigated and addressed the issue. If the problem still exists, please call 311 to file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) issued a violation to the business.,10,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) removed the items.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) reviewed your complaint. Before taking the next steps, the agency needs to find out who owns the property.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) visited the location and didn't see any violations.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation (DSNY) will help the business understand and comply with sanitation rules.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Sanitation (DSNY) will only remove abandoned motor vehicles (no boats) without license plates from private property.? If a motor vehicle is left abandoned on your property, you may ask the DSNY to remove it. Vehicles owned by the property owner are not eligible for this service. The property owner must complete a waiver and email it to customerservice@dsny.nyc.gov.? Access to the property is required and there will be a fee for removal.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation Investigated and found that the vehicle was on private property.,11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation has investigated your request and tagged the vehicle for removal. The Department must wait 6 hours after tagging to ensure the vehicle is abandoned. If the vehicle remains unclaimed it will be scheduled for removal.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation has noted this as a location of concern.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation has sent this complaint to the appropriate district garage or bureau for further action.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation inspected the location and had it cleaned.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Sanitation investigated this complaint and sanded the area.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) closed this request.  The issue you reported is outside New York City's jurisdiction.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) closed your service request. The City does not handle this type of complaint.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) completed the request or corrected the condition.,17,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) contacted the customer and resolved the service request or provided the information requested.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation (DOT) could not find the problem you reported. Please check the location. If the problem still exists, please file a new request.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) does not handle this type of complaint. Please file a new request with the Department of Health and Mental Hygiene (DOHMH).,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) does not handle this type of complaint. Please file a new request with the Department of Sanitation (DSNY).,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) does not handle this type of complaint. Please file a new request with the New York City Police Department (NYPD).,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) does not handle this type of complaint.Please report the problem to another City agency. Seethe Notes to Customer for details.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) found that the issue you reported is a Department of Parks and Recreation (DPR) issue.  Please file a new service request with the DPR.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) found that the issue you reported is a Department of Sanitation (DSNY) issue.  Please file a new service request with the DSNY.,18,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) found that the issue you reported is a New York City Police Department (NYPD) issue.  Please file a new service request with the NYPD.,15,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) found that the issue you reported is another City agency.  Please file a new service request with the other City agency referenced in the Notes to Customer field.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) has completed the request or corrected the condition.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation (DOT) inspectors could not find the address you reported. If the condition still exists, please check the address and submit a new Service Request.",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation (DOT) inspectors could not find the condition you reported.  If the condition still exists, please submit a new Service Request by calling 311.",10,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation (DOT) issued the restaurant a Corrective Action Repair (CAR) notice. The restaurant has 30 days to fix the problem. If the condition still exists, DOT will issue a summons.",8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation (DOT) repaired the bench described in your request.,18,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation (DOT) reviewed the condition you reported. You can find additional information in the ""Notes to Customer"" field.",23,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation contacted the customer and resolved the Service Request or provided the information requested.,13,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation determined that the establishment is operating without authorization, and it was notified to register in the Open Restaurant Program.",9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation determined that this issue is not within its jurisdiction. It was referred to the Department of Buildings.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation determined that this issue is not within its jurisdiction. It was referred to the Department of Consumer Affairs.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation determined that this issue is not within its jurisdiction. It was referred to the New York City Police Department.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation found a sidewalk violation on your property. It will be added to this year's Annual Borough Sidewalk Contract for repair. It should be repaired between April and November. You may contact your Community Board or www.nyc.gov/dot for more schedule details.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation found that the bike was not deemed abandoned.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation found the lost item. If you have not been contacted, please contact the Staten Island Ferry Office at (212) 839-3061.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation found the lost item. If you have not been contacted, please contact the Staten Island Ferry Office at (718) 876-8441.",27,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation has approved the sidewalk re-inspection request. The property owner will be notified by mail within 120 days with the date and time of re-inspection.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation has denied the request to dismiss the Sidewalk violation because there is no record of City repair.,14,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation has determined that this issue is not within its jurisdiction. It has been referred to the Department of Design and Construction.,2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation has inspected the location and notified the property owner of any defective sidewalk conditions. The property owner is responsible for maintaining, repairing and installing sidewalks adjoining their property, according to Section 19-152 of the New York City Administrative Code.",13,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation has removed the items.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation inspected the condition and approved your request. Street markings will be painted during this current work season (April - November).,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation inspected the condition and determined it was in compliance with Department of Transportation standards, not hazardous, or a valid permit exists.",5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation inspected the condition and issued a notice to the responsible party to correct the condition.,21,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation inspected the condition and temporary repairs were made to make the area safe.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation inspected the condition you reported and found that the bicycle rack is privately owned. You must contact the building owner or representative to correct this condition. Call 311 or go to www.nyc.gov/311 to get property ownership information,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation inspected the condition you reported and found that the condition meets DOT standards and/or there is a valid permit to conduct work.,21,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation inspected the condition you reported and issued a summons to the responsible party. A re-inspection will be done within 10 days. If the condition still exists, a second summons will be issued. In some cases, the Department of Transportation will make the repairs and charge the responsible party for the costs.",12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation inspected the condition. Street markings will be painted in future markings seasons or when contracts are awarded.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation recently inspected this site and found it to be in-compliance or took necessary action.,21,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation removed the abandoned bike.,19,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation removes all snow from sidewalks on overpasses and bridges. Response time to all bridges and overpasses varies depending on location and other priority factors. All snow will be removed based on the priority schedule.,9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation requires 30 days to respond to this type of complaint. Please note your Service Request number for future reference.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation will inspect the condition and determine if the location will be added to this season's curb contract (April - November). For specific scheduling information regarding this curb, contact the local Community Board. Information is also available online at www.NYC.gov/dot.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Department of Transportation will inspect the condition and will determine the next action.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation will notify the Community Board, schedule a site evaluation and determine technical engineering needs. Once a final determination is made, the local Community Board will be notified of the results. The entire process can take a year or more.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Department of Transportation's inspectors could not find the address you reported. If you would like to pursue the complaint, please check the address and submit a new Service Request.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The NYC Health Department (DOHMH) Office of Public Health Engineering received your complaint. To learn more, call them at (718) 786-6004. This service request has been closed. No further updates will be available.",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The NYC Health Department (DOHMH) closed your service request. They referred your complaint to the Department of Environmental Protection (DEP). DEP's Air Resources Program will address the issue. To learn more, contact DEP at nyc.gov/dep.",7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The NYC Health Department (DOHMH) closed your service request. They referred your complaint to the Metropolitan Transportation Authority (MTA). To learn more, contact MTA at 511 or mta.info/contact-us.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The NYC Health Department (DOHMH) closed your service request. They referred your complaint to the Port Authority of New York and New Jersey. To learn more, contact the Port Authority at (212) 435-7000 or panynj.gov.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The NYC Health Department has responded to your service request. For inspection results, please call (212) 676-1600 or email infobfscs@health.nyc.gov to request an inspection report. This service request has been closed.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The New York City Economic Development Corporation determined that the helicopter tour company may not have been in compliance with the New York City Helicopter Sightseeing Plan. Your complaint has been referred for further detailed review and action.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The New York City Economic Development Corporation received your complaint. You did not provide enough information for the agency to be able to act on your request. In the future if you could note the date, time and place of the sighting and the direction the helicopter was travelling, as well as whether it was hovering or not, it would help in our review. We can then associate your complaint with a specific flight track from Port Authority or FAA records.",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The New York City Police Department responded to the complaint and requested a tow truck to remove the noted vehicle. Thank you for attention to this matter. We count on New Yorkers like yourself to maintain a safe City, so please let us know if you see other conditions that require our attention.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The New York City Police Department responded to the complaint and their investigation determined that a tow request was not necessary. If the problem persists, please contact 311 to create another complaint.  We count on New Yorkers like yourself to maintain a safe City, so please let us know if you see other conditions that require our attention.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The New York City Police Department responded to the complaint and their investigation determined that a violation of law occurred. Police made an arrest in response to the complaint. Thank you for attention to this matter. We count on New Yorkers like yourself to maintain a safe City, so please let us know if you see other conditions that require our attention.",27,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Office of Technology and Innovation determined that no inspection is necessary.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Office of Technology and Innovation investigated the complaint and the issue has been resolved.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Office of Technology and Innovation reviewed and determined that this issue was not found.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Office of the Sheriff inspected the location and did not find any illegal cannabis products. They did find and seize other unsafe or illegal products. Thank you for reporting your concerns and helping keep your community safe. The Sheriffs Office is always here to help.,12,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Office of the Taxpayer Advocate, an independent office within the Department of Finance, will investigate the issue and contact you within 5 business days of the date of your report. No further information will be available from 311.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Service Request submitted did not have sufficient location or complaint information for the Department of Parks and Recreation to respond. Please submit a new Service Request with adequate site details, including a full street address and descriptive location information.",7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Service Request submitted did not have sufficient location or complaint information for the agency to respond.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office closed your service request (SR). They couldnt find the business you reported. Please check the location. If the problem still exists, please file a new SR with more details about the location. Include this SRs number in your new request. Thank you for reporting your concerns and helping to keep your community safe.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office closed your service request (SR). They couldnt find the business you reported. Please check the location. If the problem still exists, please file a new SR with more details about the location. Include this SRs number in your new request. Thank you for reporting your concerns and helping to keep your community safe..",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office closed your service request (SR). They made several attempts to inspect the business, but the business has been closed. If you have any new information, please file a new service request (SR). Include this SRs number in your request. Thank you for reporting your concerns and helping keep your community safe. The Sheriffs Office is always here to help.",5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office closed your service request. They do not handle this type of complaint. Please contact the local police precinct. You can get precinct information from 311 or visit nyc.gov/nypd. For emergencies, please call 911. Thank you for reporting your concerns and helping to keep your community safe.",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office closed your service request. They do not handle this type of complaint. Please report it to New York States Office of Cannabis Management (OCM). To learn more, contact OCM at (888) 626-5151 or cannabis.ny.gov. Thank you for reporting your concerns and helping to keep your community safe.",2,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office inspected the business. It passed inspection and appeared to be operating within the law. If you have any new concerns or information to share, please file a new service request (SR). Include this SRs number in your new request. Thank you for reporting your concerns and helping to keep your community safe. The Sheriffs Office is always here to help.",17,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Sheriffs Office inspected the business. They did not find any illegal cannabis products. They did find and seize other unsafe or illegal products. Thank you for reporting your concerns and helping keep your community safe. The Sheriffs Office is always here to help.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office inspected the business. They found illegal cannabis and cannabis-related products. The Sheriff issued a cease and desist order. This means that the business was ordered to stop selling the products. If you see it selling illegal products again, please file a new service request (SR). Include this SRs number in your new request. Thank you for reporting your concerns and helping to keep your community safe. The Sheriffs Office is always here to help.",11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office inspected the business. They found illegal cannabis and cannabis-related products. The Sheriff issued a sealing order and padlocked the business. If it has reopened or the padlock has been removed, please file a new service request (SR). Include this SRs number in your new request. Thank you for reporting your concerns and helping to keep your community safe. The Sheriffs Office is always here to help.",23,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs Office inspected the business. They found that it is licensed and operating legally. If you have any new concerns or information to share, please file a new service request (SR). Include this SRs number in your new request. Thank you for reporting your concerns and helping to keep your community safe. The Sheriffs Office is always here to help.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Sheriffs Office inspected the vehicle. They found illegal cannabis. They seized the illegal products and towed the vehicle. Thank you for reporting your concerns and helping keep your community safe. The Sheriffs Office is always here to help.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Sheriffs office closed your service request (SR). They couldnt access the business you reported. This location requires further investigation. If you have any new information, please file a new service request (SR). Include this SRs number in your request. Thank you for reporting your concerns and helping keep your community safe. The Sheriffs Office is always here to help.",6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Taxi and Limousine Commission (TLC) reviewed your complaint. The conduct described in your report is not a violation of TLC rules. TLC has sent you a written confirmation of this outcome.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Taxi and Limousine Commission has determined that this complaint is a duplicate of another complaint on file. TLC has closed this complaint and is proceeding with the other complaint.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Taxi and Limousine Commission requires you to attend a hearing to process a complaint against a driver or car service company. Your complaint has been closed.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The Taxi and Limousine Commission requires you to attend a hearing to process a complaint against a yellow cab driver. Your complaint has been closed.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The Taxi and Limousine Commission was unable to reach you or leave a message. If you want to pursue this complaint, please open a new Service Request that includes your daytime phone number.",10,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The addressed submitted in your service request was not found. Please check the address and submit a new Service Request to 311 with the correct address.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The cable company has resolved the customer's issue.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The cable company's service is not currently available. The company will contact you directly to provide you updates on the status of your request. No further status will be available at 311.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The complainant may file a FOIL (Freedom of Information Law) request for more information. The FOIL application may be found at www.nyc.gov/DEP.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The condition described in your request is in compliance with Department of Transportation's (DOT) standards.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The condition has been inspected and the party in question has been educated.  The situation has been remedied.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The condition has been inspected or investigated.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The condition you reported was investigated.  The results are pending.   If you need more information, you may call (646) 632-6104.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The individual was found and outreach assistance was offered.,18,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The lot you reported is locked. To clean it, the Department of Sanitation (DSNY) needs an access warrant. The conditions DSNY observed don't meet the criteria for the courts to grant a warrant. The agency will send cleaning crews to address the conditions they can reach outside the locked area.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The lot you reported is under construction. Your Service Request has been closed because DSNY only clean lots that are vacant.To report an unclean construction site, please contact the construction project manager.",3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The person has accepted services (housing, mental health, etc.) from the mobile outreach response team.",23,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The phone company has already notified the Public Pay Telephone Unit that there is a long term project that has affected the phone. No inspection is necessary.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The reported condition was inspected and a report has been filed.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,The sidewalk was repaired by the City. The bill for repair has been recorded at the Dept. of Finance and the County Clerks Office. The County Clerks office will record the Dismissal. This process may take up to 30 days.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"The status of this Department of Environmental Protection (DEP) Service Request is not available online. Please call 311 and ask for further assistance with the status. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,This Service Request was not able to be submitted.  Please submit again if the condition still exists.,6,no_exhaustive_rule_in_dictionary
+all,Resolution Description,This complaint was closed.  For more information  call (646) 632-6104.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,This is a NYC Department of Transporation Bike-Share location. Please report conditions at this location to NYC DOT via 3-1-1.,8,no_exhaustive_rule_in_dictionary
+all,Resolution Description,This service request has been referred to the Department of Health and Mental Hygiene's Office of Environmental Investigations.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"This service request was closed because the Department of Health and Mental Hygiene received an earlier complaint about the same location.  For information about the resolution of that complaint, call (646) 632-6103.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,This service request was not processed due to a technical error. Should the issue still persist please resubmit another complaint.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"UNDER SECTION 2904 OF THE New York City Charter and Section 19-152 of the New York City Administrative Code, the property owner is responsible for maintaining, repairing and installing sidewalks adjoining their properties. The Department of Transportation has inspected the location and issued a violation to the property owner.",9,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Upon inspection, the Department of Transportation could not find the reported condition, therefore no action was taken.",5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Upon inspection, the reported location/address was not found, either not correct or invalid, therefore no action was taken.",5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Upon preliminary inspection, the Link was found to be broken. Service has since been restored. A follow-up inspection confirmed that the Link is working.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Upon review, the Office of Technology and Innovation has determined that this issue is not within its jurisdiction.",7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,You were mailed a notice of complaint inactivation because the NYC Health Department tried and could not contact you to schedule a visit.,16,no_exhaustive_rule_in_dictionary
+all,Resolution Description,You were mailed a notice of complaint inactivation because the condition you reported no longer exists.,3,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"You were mailed a notice of complaint inactivation which detailed why this complaint was inactivated.  If you need more information, you may call (646) 632-6104",26,no_exhaustive_rule_in_dictionary
+all,Resolution Description,You withdrew your complaint. The Department of Consumer and Worker Protection (DCWP) will not take any action.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,Your appeal was granted.,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,Your bus shelter request has been studied and the site is not feasible for a shelter.,7,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Your complaint has been received by the New York City Police Department and assigned to a unit at your local precinct. The responding officers will conduct an assessment of the complaint and may contact you for further information, if you left contact information. Our team is committed to resolving this matter promptly, and we appreciate your contribution to maintaining the well-being of our community.",1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,Your complaint has been received by the Police Department and additional information will be available later.,5,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Your complaint was referred to the vendor, CityBridge.",11,no_exhaustive_rule_in_dictionary
+all,Resolution Description,Your report has been sent to the Taxi and Limousine Commission (TLC). You are not available to participate in a hearing so TLC cannot take any action against the driver or car service company. No further information will be available for your report,1,no_exhaustive_rule_in_dictionary
+all,Resolution Description,Your report has been sent to the Taxi and Limousine Commission (TLC). You are not available to participate in a hearing so TLC cannot take any action against the driver or car service company. No further information will be available for your report.,4,no_exhaustive_rule_in_dictionary
+all,Resolution Description,"Your service request cannot be processed at this time because of insufficient contact information. Please contact 311 to create another complaint with appropriate contact information so responding officers may reach out to you for more details. We count on New Yorkers like yourself to maintain a safe City, so please let us know if you see other conditions that require our attention.",11,no_exhaustive_rule_in_dictionary
+full DEP,Complaint Type,DEP Literature Request,13,no_exhaustive_rule_in_dictionary
+full DEP,Complaint Type,Dry Weather Discharge,1,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Chemical Safety,16,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Chemical Safety/Storage,11,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Clear With Insects/Worms,3,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Color,18,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Defective Sampling Station,8,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Drinking Water Information,25,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Dry Cleaner Odor,1,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Fire Hydrant Lock Removal,1,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Fire Hydrant Open Request,1,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Flooding on Highway,17,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,From Outfall,1,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Gasoline Spill,2,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Grease,25,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Grease/Oil,12,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,High Water Pressure,16,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Hose,17,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Noise,5,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Oil Spill Small,17,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Roof Tank,14,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Sewage,10,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Sweet Odor From Unknown Source,21,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Vehicle Exhaust Smoke,26,no_exhaustive_rule_in_dictionary
+full DEP,Descriptor,Water Meter Missing/Stolen,11,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,NYC DEP investigated and determined that the catch basin connection required flushing to alleviate the condition which was completed at the time of the inspection.,8,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"NYC DEP investigated and determined the infrastructure required cleaning, which was completed at the time of the inspection.",6,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,NYC DEP investigated and determined the seepage basin was functioning properly and no further action required.  Seepage  basin typically drain within 72 hours.,17,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,NYC DEP investigated and determined the sewer was overtaxed due to heavy rain and no further action is required.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,NYC DEP investigated and determined the sewer was temporarily overtaxed due to heavy rain and no further action is required.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,NYC DEP investigated the damaged basin and completed the necessary repair.,6,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection (DEP) closed your Service Request because animal abuse or neglect must be reported to the NYPD. Call 911 to report animal abuse in progress. To report past or chronic abuse or neglect, please call 311 or visit nyc.gov/311 and search for ""animal abuse.""",8,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection (DEP) closed your Service Request because it didn't include your full name and address. DEP needs this information to respond to the complaint. If the dog noise continues, please file a new Service Request and include your full name and address.",22,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection (DEP) closed your Service Request because it didn't include your full name and address. DEP needs this information to respond to the complaint.If the excessive dog barking continues, please file a new Service Request and include your full name and address.",16,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection (DEP) found asbestos during the inspection. DEP issued a violation.,19,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection (DEP) has investigated this complaint. This is an active asbestos abatement project that has been filed with DEP. The work is in compliance with all of DEP's rules and regulations and therefore no violation was issued.,5,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection (DEP) investigated this complaint. There is an active asbestos abatement project on file at the location. Because the work is in compliance with all of DEP's rules and regulations, no summons was issued.",15,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection attempted to inspect this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",4,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection attempted to investigate this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",14,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection attempted to investigate this complaint but the address was incorrect. If the problem still exists, please call 311 and file a new complaint with the correct address. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection cannot take action on this complaint because it is incomplete. If the problem still exists, please call 311 and file a new complaint with complete information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection checked all plant processes to ensure all equipment is running normally.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection closed all wastewater treatment plant doors, windows and hatches to prevent plant odors from escaping.",2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection conducted an inspection and determined that ""No Horn Honking"" or ""No Idling"" signs are not warranted. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection conducted an inspection and determined that ""No Horn Honking"" or ""No Idling"" signs are warranted. A request will be sent to the Department of Transportation to have the sign(s) installed.",1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection determined that an inspection is not warranted to investigate this complaint at this time and sent a letter to the complainant and/or respondent.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection determined that sludge thickener tanks were being dumped by wastewater treatment plant personnel at the time of the complaint.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection determined that there was a mechanical equipment failure at the wastewater treatment plant. Repairs have been scheduled or completed.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection determined that this complaint is not under its jurisdiction and referred it to the New York Police Department for further action.,5,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection has inspected your complaint and determined that further investigation is required. More information will be available once the condition is resolved. Please visit nyc.gov/311 or call 311 at a later time to check the status of your complaint.,4,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection has investigated this complaint and determined that a health order investigation is required.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed and is attributed to a defective sewer.,13,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed, due to either a pump station malfunction, high tides, water main break, or another issue.",4,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection has investigated this complaint. The repair was referred to a contractor for further action.,3,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection inspected the condition and determined that it is outside its jurisdiction.,13,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection inspected your complaint and determined that the catch basin is now functioning properly. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint.",7,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection inspected your complaint and repaired the problem. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint.",13,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated the complaint and determined that the condition is the responsibility of the home or business owner.,22,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated the complaint and sent a letter of potability and/or a water quality report.,25,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated the issue and found that the water source mentioned was not City water and therefore not under City jurisdiction.,20,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and cleaned the culvert.,7,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and completed a search of the catch basin.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and determined that no repair is needed.,12,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and determined that the information provided by the complainant was incomplete or incorrect.,19,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and found groundwater flooding.,20,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and found no violation.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and found that a spray cap was in use while the hydrant was running.,24,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and found that no asbestos was disturbed.,28,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and found the repairs completed.,4,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a leak and waste notice.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a violation for failure to comply.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a violation for failure to maintain.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a warning notice.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and locked the hydrant.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to Con Edison for further action.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to other agencies for further action.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Bureau of Water and Sewer Operations for further action.,4,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Design and Construction for further action.,3,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Environmental Conservation for further action.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Sanitation for further action.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Transportation for further action.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and replaced the damaged or missing catch basin.,12,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by cleaning.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by degreasing.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by flushing.,7,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the highway flooding.,3,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the issue during a field inspection. The agency flushed the sewer in front of the complainant's address as a courtesy.,6,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the issue with the sewer manhole cover.,19,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the manhole overflow.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and restored the water main to service.,5,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and sent it to the Bureau of Environmental Compliance for further action.,9,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and sent it to the Industrial Waste Division for further action.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint and unlocked the hydrant.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection investigated this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",6,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint. Asbestos was found and a clean-up was ordered.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint. Asbestos was found and a violation was issued.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint. Asbestos was found and the complaint was referred to the Department of Health and Mental Hygiene for further action.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection investigated this complaint. No violation was found or issued.,11,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection only received one complaint for this location.  However, we did keep the area under observation for possible reoccurrence of air or noise pollution infractions.",15,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection performed an odor survey and found odors.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection performed an odor survey. Readings were recorded.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection received a letter or phone call from the alleged dog owner in response to a letter or inspection.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection requires an appointment to inspect this complaint type.  Complainant information was not provided and an appointment could not be scheduled.  The complaint has been closed. If the problem still exists, please call 311 and file a new complaint including your contact information.",9,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection requires an appointment to inspect this complaint type. Complainant information was not provided and an appointment could not be scheduled. The complaint has been closed. If the problem still exists, please call 311 and file a new complaint including your contact information.",1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection requires contact with the complainant to investigate this complaint. A letter was sent after phone messages received no response.,22,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection requires contact with the complainant to investigate this complaint. There was no answer at the phone number provided.,11,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental Protection spoke to the complainant via telephone and was able to resolve the complaint without inspection.,23,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The Department of Environmental Protection took primary, secondary and/or final tanks out of service for routine maintenance or repair.",3,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The Department of Environmental protection referred this complaint to the Department of Health and Mental Hygiene for further action.,2,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The New York City Economic Development Corporation determined that this issue is not within its jurisdiction because the helicopter did not belong to a tour company departing from a NYC heliport.? Instead, it was most likely a law enforcement or news gathering helicopter not subject to the routing protocols established for tour helicopters. It may also have been a helicopter that departed as a charter or tour from another City but flew over NYC airspace. Helicopter tours originating from outside NYC are not subject to the same City regulations as tours departing from heliports managed by NYCEDC. Any City regulation of these flights is pre-empted by federal law and subject only to the jurisdiction of the Federal Aviation Administration. To file a complaint with the FAA, you can contact the New York Flight Standards District Office at the following web address:?https://www.faa.gov/about/office_org/field_offices/fsdo/",7,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The complainant may file a FOIL (Freedom of Information Law) request for more information. The FOIL application may be found at www.nyc.gov/DEP.,1,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,The literature you requested has been mailed to you. Please allow additional time for delivery.,13,no_exhaustive_rule_in_dictionary
+full DEP,Resolution Description,"The status of this Department of Environmental Protection (DEP) Service Request is not available online. Please call 311 and ask for further assistance with the status. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",4,no_exhaustive_rule_in_dictionary
+water/wastewater,Complaint Type,Dry Weather Discharge,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Clear With Insects/Worms,3,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Defective Sampling Station,8,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Drinking Water Information,25,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Fire Hydrant Lock Removal,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Fire Hydrant Open Request,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Flooding on Highway,17,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,From Outfall,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Grease/Oil,12,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,High Water Pressure,16,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Hose,17,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Noise,5,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Roof Tank,14,no_exhaustive_rule_in_dictionary
+water/wastewater,Descriptor,Water Meter Missing/Stolen,11,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,NYC DEP investigated and determined that the catch basin connection required flushing to alleviate the condition which was completed at the time of the inspection.,8,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,NYC DEP investigated and determined the seepage basin was functioning properly and no further action required.  Seepage  basin typically drain within 72 hours.,17,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,NYC DEP investigated and determined the sewer was overtaxed due to heavy rain and no further action is required.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,NYC DEP investigated and determined the sewer was temporarily overtaxed due to heavy rain and no further action is required.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,NYC DEP investigated the damaged basin and completed the necessary repair.,6,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons.  If the problem still exists, please go to nyc.gov/311 or call 311 to file a new Service Request. If you're outside of New York City, please call (212) NEW-YORK (212-639-9675).",4,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons.If the problem still exists, please go to nyc.gov/311 or call 311 to file a new Service Request. If you're outside of New York City, please call (212) NEW-YORK (212-639-9675).",3,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection attempted to contact the complainant by phone, but the phone number provided was incorrect. If the problem still exists, please call 311 and file a new complaint with the correct phone number. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",3,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection attempted to inspect this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection attempted to investigate this complaint but could not gain access to the location. If the problem still exists, please call 311 and file a new complaint with additional access information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",14,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection attempted to investigate this complaint but the address was incorrect. If the problem still exists, please call 311 and file a new complaint with the correct address. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection cannot take action on this complaint because it is incomplete. If the problem still exists, please call 311 and file a new complaint with complete information. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection checked all plant processes to ensure all equipment is running normally.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection closed all wastewater treatment plant doors, windows and hatches to prevent plant odors from escaping.",2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection conducted an inspection and determined that ""No Horn Honking"" or ""No Idling"" signs are warranted. A request will be sent to the Department of Transportation to have the sign(s) installed.",1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection determined that sludge thickener tanks were being dumped by wastewater treatment plant personnel at the time of the complaint.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection determined that there was a mechanical equipment failure at the wastewater treatment plant. Repairs have been scheduled or completed.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection did not observe a violation of the New York City Air/Noise Code at the time of inspection and could not issue a notice of violation. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection has inspected your complaint and determined that further investigation is required. More information will be available once the condition is resolved. Please visit nyc.gov/311 or call 311 at a later time to check the status of your complaint.,4,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection has investigated this complaint and determined that a health order investigation is required.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed and is attributed to a defective sewer.,13,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed, due to either a pump station malfunction, high tides, water main break, or another issue.",4,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection has investigated this complaint. The repair was referred to a contractor for further action.,3,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection inspected the condition and determined that it is outside its jurisdiction.,13,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection inspected your complaint and determined that the catch basin is now functioning properly. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint.",7,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection inspected your complaint and repaired the problem. If the condition returns, please call 311 (or 212-639-9675 if calling from a non-New York City area code) to submit a new complaint.",13,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated the complaint and determined that the condition is the responsibility of the home or business owner.,22,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated the complaint and sent a letter of potability and/or a water quality report.,25,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated the issue and found that the water source mentioned was not City water and therefore not under City jurisdiction.,20,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and cleaned the culvert.,7,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and completed a search of the catch basin.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and determined that no further action is required.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and determined that no repair is needed.,12,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and found groundwater flooding.,20,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and found that a spray cap was in use while the hydrant was running.,24,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and found the repairs completed.,4,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a leak and waste notice.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and issued a warning notice.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and locked the hydrant.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to other agencies for further action.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and referred it to the Department of Transportation for further action.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and replaced the damaged or missing catch basin.,12,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by cleaning.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by degreasing.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved it by flushing.,7,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the highway flooding.,3,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the issue during a field inspection.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the issue during a field inspection. The agency flushed the sewer in front of the complainant's address as a courtesy.,6,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the issue with the sewer manhole cover.,19,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and resolved the manhole overflow.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and restored the water main to service.,5,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint and unlocked the hydrant.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection investigated this complaint. No violation was found or issued.,11,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection only received one complaint for this location.  However, we did keep the area under observation for possible reoccurrence of air or noise pollution infractions.",2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection performed an odor survey and found odors.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection performed an odor survey. Readings were recorded.,1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection requires an appointment to inspect this complaint type.  Complainant information was not provided and an appointment could not be scheduled.  The complaint has been closed. If the problem still exists, please call 311 and file a new complaint including your contact information.",8,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection requires an appointment to inspect this complaint type. Complainant information was not provided and an appointment could not be scheduled. The complaint has been closed. If the problem still exists, please call 311 and file a new complaint including your contact information.",1,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection requires contact with the complainant to investigate this complaint. A letter was sent after phone messages received no response.,21,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection requires contact with the complainant to investigate this complaint. A message was left for the complainant at the phone number provided.,24,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection requires contact with the complainant to investigate this complaint. There was no answer at the phone number provided.,11,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental Protection spoke to the complainant via telephone and was able to resolve the complaint without inspection.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The Department of Environmental Protection took primary, secondary and/or final tanks out of service for routine maintenance or repair.",3,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,The Department of Environmental protection referred this complaint to the Department of Health and Mental Hygiene for further action.,2,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The New York City Economic Development Corporation determined that this issue is not within its jurisdiction because the helicopter did not belong to a tour company departing from a NYC heliport.? Instead, it was most likely a law enforcement or news gathering helicopter not subject to the routing protocols established for tour helicopters. It may also have been a helicopter that departed as a charter or tour from another City but flew over NYC airspace. Helicopter tours originating from outside NYC are not subject to the same City regulations as tours departing from heliports managed by NYCEDC. Any City regulation of these flights is pre-empted by federal law and subject only to the jurisdiction of the Federal Aviation Administration. To file a complaint with the FAA, you can contact the New York Flight Standards District Office at the following web address:?https://www.faa.gov/about/office_org/field_offices/fsdo/",4,no_exhaustive_rule_in_dictionary
+water/wastewater,Resolution Description,"The status of this Department of Environmental Protection (DEP) Service Request is not available online. Please call 311 and ask for further assistance with the status. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675).",4,no_exhaustive_rule_in_dictionary

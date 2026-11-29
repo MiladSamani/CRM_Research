@@ -1,0 +1,77 @@
+2026-11-27 17:10:04,694 | INFO | STAGE 0 - STEP 4A: AGENCY AUDIT AND FULL DEP
+2026-11-27 17:10:04,695 | INFO | openpyxl=3.1.5
+2026-11-27 17:10:04,934 | INFO | Step 1 and Step 2 prerequisites: PASS
+2026-11-27 17:10:04,934 | INFO | Step 3 descriptive checks: PASS; student attests supervisor authorized Step 4.
+2026-11-27 17:10:10,033 | INFO | Snapshot, Step 2, Step 3 counts, group totals and source hashes: PASS
+2026-11-27 17:10:10,034 | INFO | Agency | acronym='NYPD' | name='New York City Police Department' | count=271425 | percent_all=46.108803
+2026-11-27 17:10:10,069 | INFO | Agency | acronym='HPD' | name='Department of Housing Preservation and Development' | count=91389 | percent_all=15.524868
+2026-11-27 17:10:10,069 | INFO | Agency | acronym='DSNY' | name='Department of Sanitation' | count=67715 | percent_all=11.503206
+2026-11-27 17:10:10,069 | INFO | Agency | acronym='DEP' | name='Department of Environmental Protection' | count=41500 | percent_all=7.049886
+2026-11-27 17:10:10,069 | INFO | Agency | acronym='DPR' | name='Department of Parks and Recreation' | count=30543 | percent_all=5.188546
+2026-11-27 17:10:10,069 | INFO | Agency | acronym='DOT' | name='Department of Transportation' | count=25206 | percent_all=4.281914
+2026-11-27 17:10:10,070 | INFO | Agency | acronym='DOF' | name='Department of Finance' | count=21806 | percent_all=3.704333
+2026-11-27 17:10:10,070 | INFO | Agency | acronym='DOB' | name='Department of Buildings' | count=12709 | percent_all=2.158964
+2026-11-27 17:10:10,070 | INFO | Agency | acronym='DOHMH' | name='Department of Health and Mental Hygiene' | count=10754 | percent_all=1.826855
+2026-11-27 17:10:10,070 | INFO | Agency | acronym='DHS' | name='Department of Homeless Services' | count=4829 | percent_all=0.820335
+2026-11-27 17:10:10,072 | INFO | Agency | acronym='TLC' | name='Taxi and Limousine Commission' | count=4743 | percent_all=0.805726
+2026-11-27 17:10:10,073 | INFO | Agency | acronym='DCWP' | name='Department of Consumer and Worker Protection' | count=3671 | percent_all=0.623618
+2026-11-27 17:10:10,075 | INFO | Agency | acronym='EDC' | name='Economic Development Corporation' | count=1088 | percent_all=0.184826
+2026-11-27 17:10:10,076 | INFO | Agency | acronym='DSNY' | name='nyc311-prd' | count=432 | percent_all=0.073387
+2026-11-27 17:10:10,077 | INFO | Agency | acronym='OTI' | name='Office of Technology and Innovation' | count=420 | percent_all=0.071348
+2026-11-27 17:10:10,077 | INFO | Agency | acronym='DOE' | name='Department of Education' | count=186 | percent_all=0.031597
+2026-11-27 17:10:10,078 | INFO | Agency | acronym='OOS' | name='Office of the Sheriff' | count=89 | percent_all=0.015119
+2026-11-27 17:10:10,078 | INFO | Agency | acronym='HPD' | name='' | count=28 | percent_all=0.004757
+2026-11-27 17:10:10,079 | INFO | Agency | acronym='DFTA' | name='Department for the Aging' | count=27 | percent_all=0.004587
+2026-11-27 17:10:10,080 | INFO | Agency | acronym='NYPD' | name='nyc311-prd' | count=17 | percent_all=0.002888
+2026-11-27 17:10:10,080 | INFO | Agency | acronym='NYPD' | name='' | count=16 | percent_all=0.002718
+2026-11-27 17:10:10,084 | INFO | Agency | acronym='DPR' | name='' | count=15 | percent_all=0.002548
+2026-11-27 17:10:10,084 | INFO | Agency | acronym='DOF' | name='' | count=14 | percent_all=0.002378
+2026-11-27 17:10:10,085 | INFO | Agency | acronym='DEP' | name='' | count=8 | percent_all=0.001359
+2026-11-27 17:10:10,086 | INFO | Agency | acronym='DORIS' | name='Department of Records and Information Services' | count=8 | percent_all=0.001359
+2026-11-27 17:10:10,087 | INFO | Agency | acronym='DSNY' | name='' | count=7 | percent_all=0.001189
+2026-11-27 17:10:10,088 | INFO | Agency | acronym='DOB' | name='' | count=5 | percent_all=0.000849
+2026-11-27 17:10:10,094 | INFO | Agency | acronym='DOT' | name='' | count=5 | percent_all=0.000849
+2026-11-27 17:10:10,095 | INFO | Agency | acronym='DOE' | name='' | count=2 | percent_all=0.00034
+2026-11-27 17:10:10,095 | INFO | Agency | acronym='DPR' | name='nyc311-prd' | count=2 | percent_all=0.00034
+2026-11-27 17:10:10,096 | INFO | Agency | acronym='' | name='' | count=1 | percent_all=0.00017
+2026-11-27 17:10:10,096 | INFO | Agency | acronym='NYCEM' | name='NYC Emergency Management' | count=1 | percent_all=0.00017
+2026-11-27 17:10:10,097 | INFO | Agency | acronym='OTI' | name='nyc311-prd' | count=1 | percent_all=0.00017
+2026-11-27 17:10:10,098 | INFO | Observed DEP acronym='DEP' | count=41508
+2026-11-27 17:10:10,098 | INFO | DEP name='' | count=8
+2026-11-27 17:10:10,099 | INFO | DEP name='Department of Environmental Protection' | count=41500
+2026-11-27 17:10:10,099 | INFO | DEP target | raw_value='Strongly Agree' | count=9959
+2026-11-27 17:10:10,100 | INFO | DEP target | raw_value='Agree' | count=4290
+2026-11-27 17:10:10,101 | INFO | DEP target | raw_value='Neutral' | count=2446
+2026-11-27 17:10:10,101 | INFO | DEP target | raw_value='Disagree' | count=4237
+2026-11-27 17:10:10,102 | INFO | DEP target | raw_value='Strongly Disagree' | count=20576
+2026-11-27 17:10:10,102 | INFO | DEP target | raw_value='' | count=0
+2026-11-27 17:10:10,106 | INFO | Created: E:\Programming\CRM_Research\audit\agency_counts.csv
+2026-11-27 17:10:10,108 | INFO | Created: E:\Programming\CRM_Research\audit\agency_code_counts.csv
+2026-11-27 17:10:10,110 | INFO | Created: E:\Programming\CRM_Research\audit\agency_name_counts.csv
+2026-11-27 17:10:10,112 | INFO | Created: E:\Programming\CRM_Research\audit\dep_target_counts.csv
+2026-11-27 17:10:10,117 | INFO | Created: E:\Programming\CRM_Research\audit\dep_by_year_month_borough.csv
+2026-11-27 17:10:10,117 | INFO | DEP Complaint Type='Water Maintenance' | count=13130
+2026-11-27 17:10:10,119 | INFO | DEP Complaint Type='Noise' | count=11783
+2026-11-27 17:10:10,119 | INFO | DEP Complaint Type='Sewer Maintenance' | count=9587
+2026-11-27 17:10:10,119 | INFO | DEP Complaint Type='Lead' | count=2502
+2026-11-27 17:10:10,123 | INFO | DEP Complaint Type='Air Quality' | count=2335
+2026-11-27 17:10:10,123 | INFO | DEP Complaint Type='Water Conservation' | count=1035
+2026-11-27 17:10:10,124 | INFO | DEP Complaint Type='Water Quality' | count=365
+2026-11-27 17:10:10,124 | INFO | DEP Complaint Type='Hazardous Material' | count=285
+2026-11-27 17:10:10,125 | INFO | DEP Complaint Type='Industrial Waste' | count=199
+2026-11-27 17:10:10,125 | INFO | DEP Complaint Type='Green Infrastructure' | count=193
+2026-11-27 17:10:10,125 | INFO | DEP Complaint Type='Waste Water Treatment Plant' | count=80
+2026-11-27 17:10:10,126 | INFO | DEP Complaint Type='DEP Literature Request' | count=13
+2026-11-27 17:10:10,129 | INFO | DEP Complaint Type='Dry Weather Discharge' | count=1
+2026-11-27 17:10:10,133 | INFO | Created: E:\Programming\CRM_Research\audit\dep_complaint_types.csv
+2026-11-27 17:10:10,135 | INFO | Created: E:\Programming\CRM_Research\audit\dep_temporal_coverage.csv
+2026-11-27 17:10:10,136 | INFO | Created: E:\Programming\CRM_Research\audit\dep_invalid_temporal_values.csv
+2026-11-27 17:10:10,137 | INFO | Created: E:\Programming\CRM_Research\audit\dep_step4_checks.csv
+2026-11-27 17:10:10,138 | INFO | Full DEP | nonmissing satisfaction responses | threshold=5000 | observed=41508 | PASS
+2026-11-27 17:10:10,139 | INFO | Full DEP | dissatisfied responses | threshold=500 | observed=24813 | PASS
+2026-11-27 17:10:10,139 | INFO | Full DEP | consecutive calendar months with nonmissing target | threshold=36 | observed=51 | PASS
+2026-11-27 17:10:10,140 | INFO | Longest observed month run (any response): 51 | 2022-09 to 2026-11
+2026-11-27 17:10:10,140 | INFO | Longest observed month run (nonmissing target): 51 | 2022-09 to 2026-11
+2026-11-27 17:10:10,141 | INFO | Consecutive complete calendar years (nonmissing target): 3
+2026-11-27 17:10:10,142 | INFO | Created: E:\Programming\CRM_Research\audit\agency_audit_notes.md
+2026-11-27 17:10:10,143 | INFO | STEP 4A: HOLD: full DEP meets the three numerical thresholds under the stated interpretation. Step 4B awaits supervisor-approved water/wastewater definition; Step 4 is not yet complete.

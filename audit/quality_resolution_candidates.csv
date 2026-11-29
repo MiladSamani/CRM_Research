@@ -1,0 +1,9 @@
+scope,raw_value,is_missing,count,candidate_reason
+all,See notes.,False,5875,reference to notes/comments/details
+all,,True,2012,empty field (listed separately)
+all,See notes for information.,False,1144,reference to notes/comments/details
+all,The Department of Transportation (DOT) reviewed your complaint. Please see the Notes to Customer for details. Your service request has been closed.,False,134,reference to notes/comments/details
+all,See notes for more information,False,36,reference to notes/comments/details
+all,N/A,False,23,generic literal / placeholder candidate
+full DEP,,True,1330,empty field (listed separately)
+water/wastewater,,True,821,empty field (listed separately)

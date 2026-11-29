@@ -1,0 +1,91 @@
+scope,survey_year,raw_value,is_missing,count,present,percent_of_year,documented_category
+all,2022,,True,0,False,0.0,False
+all,2022,Agree,False,4094,True,10.791576,True
+all,2022,Disagree,False,3496,True,9.215278,True
+all,2022,Neutral,False,2042,True,5.382608,True
+all,2022,Strongly Agree,False,10079,True,26.567731,True
+all,2022,Strongly Disagree,False,18226,True,48.042808,True
+all,2023,,True,0,False,0.0,False
+all,2023,Agree,False,11618,True,10.381557,True
+all,2023,Disagree,False,9252,True,8.267358,True
+all,2023,Neutral,False,5682,True,5.077294,True
+all,2023,Strongly Agree,False,29248,True,26.135287,True
+all,2023,Strongly Disagree,False,56110,True,50.138504,True
+all,2024,,True,0,False,0.0,False
+all,2024,Agree,False,13168,True,9.302588,True
+all,2024,Disagree,False,11584,True,8.183565,True
+all,2024,Neutral,False,6805,True,4.807421,True
+all,2024,Strongly Agree,False,33819,True,23.891573,True
+all,2024,Strongly Disagree,False,76176,True,53.814852,True
+all,2025,,True,0,False,0.0,False
+all,2025,Agree,False,13217,True,8.264396,True
+all,2025,Disagree,False,11125,True,6.956299,True
+all,2025,Neutral,False,6859,True,4.288832,True
+all,2025,Strongly Agree,False,37184,True,23.250608,True
+all,2025,Strongly Disagree,False,91542,True,57.239866,True
+all,2026,,True,0,False,0.0,False
+all,2026,Agree,False,11308,True,8.233821,True
+all,2026,Disagree,False,9272,True,6.751325,True
+all,2026,Neutral,False,5693,True,4.145308,True
+all,2026,Strongly Agree,False,31499,True,22.93572,True
+all,2026,Strongly Disagree,False,79564,True,57.933827,True
+full DEP,2022,,True,0,False,0.0,False
+full DEP,2022,Agree,False,294,True,10.352113,True
+full DEP,2022,Disagree,False,322,True,11.338028,True
+full DEP,2022,Neutral,False,155,True,5.457746,True
+full DEP,2022,Strongly Agree,False,631,True,22.21831,True
+full DEP,2022,Strongly Disagree,False,1438,True,50.633803,True
+full DEP,2023,,True,0,False,0.0,False
+full DEP,2023,Agree,False,929,True,10.939708,True
+full DEP,2023,Disagree,False,861,True,10.138954,True
+full DEP,2023,Neutral,False,499,True,5.876119,True
+full DEP,2023,Strongly Agree,False,1962,True,23.104098,True
+full DEP,2023,Strongly Disagree,False,4241,True,49.941121,True
+full DEP,2024,,True,0,False,0.0,False
+full DEP,2024,Agree,False,1075,True,10.147253,True
+full DEP,2024,Disagree,False,1189,True,11.223334,True
+full DEP,2024,Neutral,False,632,True,5.965641,True
+full DEP,2024,Strongly Agree,False,2512,True,23.711535,True
+full DEP,2024,Strongly Disagree,False,5186,True,48.952237,True
+full DEP,2025,,True,0,False,0.0,False
+full DEP,2025,Agree,False,1075,True,10.404568,True
+full DEP,2025,Disagree,False,950,True,9.194735,True
+full DEP,2025,Neutral,False,620,True,6.000774,True
+full DEP,2025,Strongly Agree,False,2805,True,27.148664,True
+full DEP,2025,Strongly Disagree,False,4882,True,47.251258,True
+full DEP,2026,,True,0,False,0.0,False
+full DEP,2026,Agree,False,917,True,9.913514,True
+full DEP,2026,Disagree,False,915,True,9.891892,True
+full DEP,2026,Neutral,False,540,True,5.837838,True
+full DEP,2026,Strongly Agree,False,2049,True,22.151351,True
+full DEP,2026,Strongly Disagree,False,4829,True,52.205405,True
+water/wastewater,2022,,True,0,False,0.0,False
+water/wastewater,2022,Agree,False,241,True,13.471213,True
+water/wastewater,2022,Disagree,False,171,True,9.558413,True
+water/wastewater,2022,Neutral,False,99,True,5.533818,True
+water/wastewater,2022,Strongly Agree,False,536,True,29.960872,True
+water/wastewater,2022,Strongly Disagree,False,742,True,41.475685,True
+water/wastewater,2023,,True,0,False,0.0,False
+water/wastewater,2023,Agree,False,732,True,13.913705,True
+water/wastewater,2023,Disagree,False,465,True,8.838624,True
+water/wastewater,2023,Neutral,False,312,True,5.930431,True
+water/wastewater,2023,Strongly Agree,False,1687,True,32.066147,True
+water/wastewater,2023,Strongly Disagree,False,2065,True,39.251093,True
+water/wastewater,2024,,True,0,False,0.0,False
+water/wastewater,2024,Agree,False,869,True,12.758773,True
+water/wastewater,2024,Disagree,False,662,True,9.719571,True
+water/wastewater,2024,Neutral,False,429,True,6.298635,True
+water/wastewater,2024,Strongly Agree,False,2205,True,32.374101,True
+water/wastewater,2024,Strongly Disagree,False,2646,True,38.848921,True
+water/wastewater,2025,,True,0,False,0.0,False
+water/wastewater,2025,Agree,False,866,True,12.842948,True
+water/wastewater,2025,Disagree,False,567,True,8.40872,True
+water/wastewater,2025,Neutral,False,433,True,6.421474,True
+water/wastewater,2025,Strongly Agree,False,2454,True,36.393297,True
+water/wastewater,2025,Strongly Disagree,False,2423,True,35.933561,True
+water/wastewater,2026,,True,0,False,0.0,False
+water/wastewater,2026,Agree,False,746,True,12.237533,True
+water/wastewater,2026,Disagree,False,555,True,9.104331,True
+water/wastewater,2026,Neutral,False,365,True,5.987533,True
+water/wastewater,2026,Strongly Agree,False,1788,True,29.330709,True
+water/wastewater,2026,Strongly Disagree,False,2642,True,43.339895,True

@@ -1,0 +1,7 @@
+﻿scope,criterion,threshold,observed,result
+full DEP,nonmissing satisfaction responses,5000,41508,PASS
+full DEP,dissatisfied responses,500,24813,PASS
+full DEP,consecutive calendar months with nonmissing target,36,51,PASS
+water/wastewater,nonmissing satisfaction responses,5000,26700,PASS
+water/wastewater,dissatisfied responses,500,12938,PASS
+water/wastewater,consecutive calendar months with nonmissing target,36,51,PASS

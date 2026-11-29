@@ -1,0 +1,1882 @@
+scope,level,survey_year,agency_acronym,agency_name,column,group_records,missing_count,missing_percent
+all,agency,,,,Unique Key,1,0,0.0
+all,agency,,,,Agency Acronym,1,1,100.0
+all,agency,,,,Agency Name,1,1,100.0
+all,agency,,,,Complaint Type,1,0,0.0
+all,agency,,,,Descriptor,1,0,0.0
+all,agency,,,,Borough,1,0,0.0
+all,agency,,,,Resolution Description,1,0,0.0
+all,agency,,,,Survey Year,1,0,0.0
+all,agency,,,,Survey Month,1,0,0.0
+all,agency,,,,Satisfaction Response,1,0,0.0
+all,agency,,,,Dissatisfaction Reason,1,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Unique Key,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Agency Acronym,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Agency Name,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Complaint Type,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Descriptor,3671,309,8.417325
+all,agency,,DCWP,Department of Consumer and Worker Protection,Borough,3671,54,1.470989
+all,agency,,DCWP,Department of Consumer and Worker Protection,Resolution Description,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Survey Year,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Survey Month,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Satisfaction Response,3671,0,0.0
+all,agency,,DCWP,Department of Consumer and Worker Protection,Dissatisfaction Reason,3671,1370,37.319531
+all,agency,,DEP,,Unique Key,8,0,0.0
+all,agency,,DEP,,Agency Acronym,8,0,0.0
+all,agency,,DEP,,Agency Name,8,8,100.0
+all,agency,,DEP,,Complaint Type,8,0,0.0
+all,agency,,DEP,,Descriptor,8,0,0.0
+all,agency,,DEP,,Borough,8,0,0.0
+all,agency,,DEP,,Resolution Description,8,8,100.0
+all,agency,,DEP,,Survey Year,8,0,0.0
+all,agency,,DEP,,Survey Month,8,0,0.0
+all,agency,,DEP,,Satisfaction Response,8,0,0.0
+all,agency,,DEP,,Dissatisfaction Reason,8,5,62.5
+all,agency,,DEP,Department of Environmental Protection,Unique Key,41500,0,0.0
+all,agency,,DEP,Department of Environmental Protection,Agency Acronym,41500,0,0.0
+all,agency,,DEP,Department of Environmental Protection,Agency Name,41500,0,0.0
+all,agency,,DEP,Department of Environmental Protection,Complaint Type,41500,0,0.0
+all,agency,,DEP,Department of Environmental Protection,Descriptor,41500,13,0.031325
+all,agency,,DEP,Department of Environmental Protection,Borough,41500,21,0.050602
+all,agency,,DEP,Department of Environmental Protection,Resolution Description,41500,1322,3.185542
+all,agency,,DEP,Department of Environmental Protection,Survey Year,41500,0,0.0
+all,agency,,DEP,Department of Environmental Protection,Survey Month,41500,0,0.0
+all,agency,,DEP,Department of Environmental Protection,Satisfaction Response,41500,0,0.0
+all,agency,,DEP,Department of Environmental Protection,Dissatisfaction Reason,41500,16731,40.315663
+all,agency,,DFTA,Department for the Aging,Unique Key,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Agency Acronym,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Agency Name,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Complaint Type,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Descriptor,27,27,100.0
+all,agency,,DFTA,Department for the Aging,Borough,27,3,11.111111
+all,agency,,DFTA,Department for the Aging,Resolution Description,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Survey Year,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Survey Month,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Satisfaction Response,27,0,0.0
+all,agency,,DFTA,Department for the Aging,Dissatisfaction Reason,27,18,66.666667
+all,agency,,DHS,Department of Homeless Services,Unique Key,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Agency Acronym,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Agency Name,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Complaint Type,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Descriptor,4829,1988,41.167944
+all,agency,,DHS,Department of Homeless Services,Borough,4829,378,7.827708
+all,agency,,DHS,Department of Homeless Services,Resolution Description,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Survey Year,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Survey Month,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Satisfaction Response,4829,0,0.0
+all,agency,,DHS,Department of Homeless Services,Dissatisfaction Reason,4829,1269,26.278733
+all,agency,,DOB,,Unique Key,5,0,0.0
+all,agency,,DOB,,Agency Acronym,5,0,0.0
+all,agency,,DOB,,Agency Name,5,5,100.0
+all,agency,,DOB,,Complaint Type,5,0,0.0
+all,agency,,DOB,,Descriptor,5,0,0.0
+all,agency,,DOB,,Borough,5,0,0.0
+all,agency,,DOB,,Resolution Description,5,5,100.0
+all,agency,,DOB,,Survey Year,5,0,0.0
+all,agency,,DOB,,Survey Month,5,0,0.0
+all,agency,,DOB,,Satisfaction Response,5,0,0.0
+all,agency,,DOB,,Dissatisfaction Reason,5,3,60.0
+all,agency,,DOB,Department of Buildings,Unique Key,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Agency Acronym,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Agency Name,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Complaint Type,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Descriptor,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Borough,12709,5,0.039342
+all,agency,,DOB,Department of Buildings,Resolution Description,12709,37,0.291132
+all,agency,,DOB,Department of Buildings,Survey Year,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Survey Month,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Satisfaction Response,12709,0,0.0
+all,agency,,DOB,Department of Buildings,Dissatisfaction Reason,12709,3670,28.877174
+all,agency,,DOE,,Unique Key,2,0,0.0
+all,agency,,DOE,,Agency Acronym,2,0,0.0
+all,agency,,DOE,,Agency Name,2,2,100.0
+all,agency,,DOE,,Complaint Type,2,0,0.0
+all,agency,,DOE,,Descriptor,2,0,0.0
+all,agency,,DOE,,Borough,2,0,0.0
+all,agency,,DOE,,Resolution Description,2,2,100.0
+all,agency,,DOE,,Survey Year,2,0,0.0
+all,agency,,DOE,,Survey Month,2,0,0.0
+all,agency,,DOE,,Satisfaction Response,2,0,0.0
+all,agency,,DOE,,Dissatisfaction Reason,2,1,50.0
+all,agency,,DOE,Department of Education,Unique Key,186,0,0.0
+all,agency,,DOE,Department of Education,Agency Acronym,186,0,0.0
+all,agency,,DOE,Department of Education,Agency Name,186,0,0.0
+all,agency,,DOE,Department of Education,Complaint Type,186,0,0.0
+all,agency,,DOE,Department of Education,Descriptor,186,0,0.0
+all,agency,,DOE,Department of Education,Borough,186,4,2.150538
+all,agency,,DOE,Department of Education,Resolution Description,186,0,0.0
+all,agency,,DOE,Department of Education,Survey Year,186,0,0.0
+all,agency,,DOE,Department of Education,Survey Month,186,0,0.0
+all,agency,,DOE,Department of Education,Satisfaction Response,186,0,0.0
+all,agency,,DOE,Department of Education,Dissatisfaction Reason,186,60,32.258065
+all,agency,,DOF,,Unique Key,14,0,0.0
+all,agency,,DOF,,Agency Acronym,14,0,0.0
+all,agency,,DOF,,Agency Name,14,14,100.0
+all,agency,,DOF,,Complaint Type,14,0,0.0
+all,agency,,DOF,,Descriptor,14,5,35.714286
+all,agency,,DOF,,Borough,14,6,42.857143
+all,agency,,DOF,,Resolution Description,14,14,100.0
+all,agency,,DOF,,Survey Year,14,0,0.0
+all,agency,,DOF,,Survey Month,14,0,0.0
+all,agency,,DOF,,Satisfaction Response,14,0,0.0
+all,agency,,DOF,,Dissatisfaction Reason,14,9,64.285714
+all,agency,,DOF,Department of Finance,Unique Key,21806,0,0.0
+all,agency,,DOF,Department of Finance,Agency Acronym,21806,0,0.0
+all,agency,,DOF,Department of Finance,Agency Name,21806,0,0.0
+all,agency,,DOF,Department of Finance,Complaint Type,21806,0,0.0
+all,agency,,DOF,Department of Finance,Descriptor,21806,7079,32.463542
+all,agency,,DOF,Department of Finance,Borough,21806,7106,32.587361
+all,agency,,DOF,Department of Finance,Resolution Description,21806,0,0.0
+all,agency,,DOF,Department of Finance,Survey Year,21806,0,0.0
+all,agency,,DOF,Department of Finance,Survey Month,21806,0,0.0
+all,agency,,DOF,Department of Finance,Satisfaction Response,21806,0,0.0
+all,agency,,DOF,Department of Finance,Dissatisfaction Reason,21806,16724,76.694488
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Unique Key,10754,0,0.0
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Agency Acronym,10754,0,0.0
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Agency Name,10754,0,0.0
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Complaint Type,10754,0,0.0
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Descriptor,10754,131,1.218151
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Borough,10754,39,0.362656
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Resolution Description,10754,318,2.957039
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Survey Year,10754,0,0.0
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Survey Month,10754,0,0.0
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Satisfaction Response,10754,0,0.0
+all,agency,,DOHMH,Department of Health and Mental Hygiene,Dissatisfaction Reason,10754,3283,30.528176
+all,agency,,DORIS,Department of Records and Information Services,Unique Key,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Agency Acronym,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Agency Name,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Complaint Type,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Descriptor,8,8,100.0
+all,agency,,DORIS,Department of Records and Information Services,Borough,8,3,37.5
+all,agency,,DORIS,Department of Records and Information Services,Resolution Description,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Survey Year,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Survey Month,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Satisfaction Response,8,0,0.0
+all,agency,,DORIS,Department of Records and Information Services,Dissatisfaction Reason,8,6,75.0
+all,agency,,DOT,,Unique Key,5,0,0.0
+all,agency,,DOT,,Agency Acronym,5,0,0.0
+all,agency,,DOT,,Agency Name,5,5,100.0
+all,agency,,DOT,,Complaint Type,5,0,0.0
+all,agency,,DOT,,Descriptor,5,1,20.0
+all,agency,,DOT,,Borough,5,0,0.0
+all,agency,,DOT,,Resolution Description,5,5,100.0
+all,agency,,DOT,,Survey Year,5,0,0.0
+all,agency,,DOT,,Survey Month,5,0,0.0
+all,agency,,DOT,,Satisfaction Response,5,0,0.0
+all,agency,,DOT,,Dissatisfaction Reason,5,4,80.0
+all,agency,,DOT,Department of Transportation,Unique Key,25206,0,0.0
+all,agency,,DOT,Department of Transportation,Agency Acronym,25206,0,0.0
+all,agency,,DOT,Department of Transportation,Agency Name,25206,0,0.0
+all,agency,,DOT,Department of Transportation,Complaint Type,25206,0,0.0
+all,agency,,DOT,Department of Transportation,Descriptor,25206,1519,6.026343
+all,agency,,DOT,Department of Transportation,Borough,25206,1347,5.343966
+all,agency,,DOT,Department of Transportation,Resolution Description,25206,3,0.011902
+all,agency,,DOT,Department of Transportation,Survey Year,25206,0,0.0
+all,agency,,DOT,Department of Transportation,Survey Month,25206,0,0.0
+all,agency,,DOT,Department of Transportation,Satisfaction Response,25206,0,0.0
+all,agency,,DOT,Department of Transportation,Dissatisfaction Reason,25206,12779,50.698246
+all,agency,,DPR,,Unique Key,15,0,0.0
+all,agency,,DPR,,Agency Acronym,15,0,0.0
+all,agency,,DPR,,Agency Name,15,15,100.0
+all,agency,,DPR,,Complaint Type,15,0,0.0
+all,agency,,DPR,,Descriptor,15,0,0.0
+all,agency,,DPR,,Borough,15,0,0.0
+all,agency,,DPR,,Resolution Description,15,15,100.0
+all,agency,,DPR,,Survey Year,15,0,0.0
+all,agency,,DPR,,Survey Month,15,0,0.0
+all,agency,,DPR,,Satisfaction Response,15,0,0.0
+all,agency,,DPR,,Dissatisfaction Reason,15,6,40.0
+all,agency,,DPR,Department of Parks and Recreation,Unique Key,30543,0,0.0
+all,agency,,DPR,Department of Parks and Recreation,Agency Acronym,30543,0,0.0
+all,agency,,DPR,Department of Parks and Recreation,Agency Name,30543,0,0.0
+all,agency,,DPR,Department of Parks and Recreation,Complaint Type,30543,0,0.0
+all,agency,,DPR,Department of Parks and Recreation,Descriptor,30543,201,0.658089
+all,agency,,DPR,Department of Parks and Recreation,Borough,30543,26,0.085126
+all,agency,,DPR,Department of Parks and Recreation,Resolution Description,30543,33,0.108044
+all,agency,,DPR,Department of Parks and Recreation,Survey Year,30543,0,0.0
+all,agency,,DPR,Department of Parks and Recreation,Survey Month,30543,0,0.0
+all,agency,,DPR,Department of Parks and Recreation,Satisfaction Response,30543,0,0.0
+all,agency,,DPR,Department of Parks and Recreation,Dissatisfaction Reason,30543,9417,30.831942
+all,agency,,DPR,nyc311-prd,Unique Key,2,0,0.0
+all,agency,,DPR,nyc311-prd,Agency Acronym,2,0,0.0
+all,agency,,DPR,nyc311-prd,Agency Name,2,0,0.0
+all,agency,,DPR,nyc311-prd,Complaint Type,2,0,0.0
+all,agency,,DPR,nyc311-prd,Descriptor,2,0,0.0
+all,agency,,DPR,nyc311-prd,Borough,2,0,0.0
+all,agency,,DPR,nyc311-prd,Resolution Description,2,0,0.0
+all,agency,,DPR,nyc311-prd,Survey Year,2,0,0.0
+all,agency,,DPR,nyc311-prd,Survey Month,2,0,0.0
+all,agency,,DPR,nyc311-prd,Satisfaction Response,2,0,0.0
+all,agency,,DPR,nyc311-prd,Dissatisfaction Reason,2,1,50.0
+all,agency,,DSNY,,Unique Key,7,0,0.0
+all,agency,,DSNY,,Agency Acronym,7,0,0.0
+all,agency,,DSNY,,Agency Name,7,7,100.0
+all,agency,,DSNY,,Complaint Type,7,0,0.0
+all,agency,,DSNY,,Descriptor,7,0,0.0
+all,agency,,DSNY,,Borough,7,0,0.0
+all,agency,,DSNY,,Resolution Description,7,7,100.0
+all,agency,,DSNY,,Survey Year,7,0,0.0
+all,agency,,DSNY,,Survey Month,7,0,0.0
+all,agency,,DSNY,,Satisfaction Response,7,0,0.0
+all,agency,,DSNY,,Dissatisfaction Reason,7,1,14.285714
+all,agency,,DSNY,Department of Sanitation,Unique Key,67715,0,0.0
+all,agency,,DSNY,Department of Sanitation,Agency Acronym,67715,0,0.0
+all,agency,,DSNY,Department of Sanitation,Agency Name,67715,0,0.0
+all,agency,,DSNY,Department of Sanitation,Complaint Type,67715,0,0.0
+all,agency,,DSNY,Department of Sanitation,Descriptor,67715,3,0.00443
+all,agency,,DSNY,Department of Sanitation,Borough,67715,130,0.191981
+all,agency,,DSNY,Department of Sanitation,Resolution Description,67715,61,0.090083
+all,agency,,DSNY,Department of Sanitation,Survey Year,67715,0,0.0
+all,agency,,DSNY,Department of Sanitation,Survey Month,67715,0,0.0
+all,agency,,DSNY,Department of Sanitation,Satisfaction Response,67715,0,0.0
+all,agency,,DSNY,Department of Sanitation,Dissatisfaction Reason,67715,36001,53.165473
+all,agency,,DSNY,nyc311-prd,Unique Key,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Agency Acronym,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Agency Name,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Complaint Type,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Descriptor,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Borough,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Resolution Description,432,14,3.240741
+all,agency,,DSNY,nyc311-prd,Survey Year,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Survey Month,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Satisfaction Response,432,0,0.0
+all,agency,,DSNY,nyc311-prd,Dissatisfaction Reason,432,58,13.425926
+all,agency,,EDC,Economic Development Corporation,Unique Key,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Agency Acronym,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Agency Name,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Complaint Type,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Descriptor,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Borough,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Resolution Description,1088,1,0.091912
+all,agency,,EDC,Economic Development Corporation,Survey Year,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Survey Month,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Satisfaction Response,1088,0,0.0
+all,agency,,EDC,Economic Development Corporation,Dissatisfaction Reason,1088,47,4.319853
+all,agency,,HPD,,Unique Key,28,0,0.0
+all,agency,,HPD,,Agency Acronym,28,0,0.0
+all,agency,,HPD,,Agency Name,28,28,100.0
+all,agency,,HPD,,Complaint Type,28,0,0.0
+all,agency,,HPD,,Descriptor,28,0,0.0
+all,agency,,HPD,,Borough,28,0,0.0
+all,agency,,HPD,,Resolution Description,28,28,100.0
+all,agency,,HPD,,Survey Year,28,0,0.0
+all,agency,,HPD,,Survey Month,28,0,0.0
+all,agency,,HPD,,Satisfaction Response,28,0,0.0
+all,agency,,HPD,,Dissatisfaction Reason,28,14,50.0
+all,agency,,HPD,Department of Housing Preservation and Development,Unique Key,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Agency Acronym,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Agency Name,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Complaint Type,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Descriptor,91389,133,0.145532
+all,agency,,HPD,Department of Housing Preservation and Development,Borough,91389,1,0.001094
+all,agency,,HPD,Department of Housing Preservation and Development,Resolution Description,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Survey Year,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Survey Month,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Satisfaction Response,91389,0,0.0
+all,agency,,HPD,Department of Housing Preservation and Development,Dissatisfaction Reason,91389,37291,40.804692
+all,agency,,NYCEM,NYC Emergency Management,Unique Key,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Agency Acronym,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Agency Name,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Complaint Type,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Descriptor,1,1,100.0
+all,agency,,NYCEM,NYC Emergency Management,Borough,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Resolution Description,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Survey Year,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Survey Month,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Satisfaction Response,1,0,0.0
+all,agency,,NYCEM,NYC Emergency Management,Dissatisfaction Reason,1,1,100.0
+all,agency,,NYPD,,Unique Key,16,0,0.0
+all,agency,,NYPD,,Agency Acronym,16,0,0.0
+all,agency,,NYPD,,Agency Name,16,16,100.0
+all,agency,,NYPD,,Complaint Type,16,0,0.0
+all,agency,,NYPD,,Descriptor,16,0,0.0
+all,agency,,NYPD,,Borough,16,0,0.0
+all,agency,,NYPD,,Resolution Description,16,16,100.0
+all,agency,,NYPD,,Survey Year,16,0,0.0
+all,agency,,NYPD,,Survey Month,16,0,0.0
+all,agency,,NYPD,,Satisfaction Response,16,0,0.0
+all,agency,,NYPD,,Dissatisfaction Reason,16,9,56.25
+all,agency,,NYPD,New York City Police Department,Unique Key,271425,0,0.0
+all,agency,,NYPD,New York City Police Department,Agency Acronym,271425,0,0.0
+all,agency,,NYPD,New York City Police Department,Agency Name,271425,0,0.0
+all,agency,,NYPD,New York City Police Department,Complaint Type,271425,0,0.0
+all,agency,,NYPD,New York City Police Department,Descriptor,271425,7903,2.91167
+all,agency,,NYPD,New York City Police Department,Borough,271425,629,0.23174
+all,agency,,NYPD,New York City Police Department,Resolution Description,271425,4,0.001474
+all,agency,,NYPD,New York City Police Department,Survey Year,271425,0,0.0
+all,agency,,NYPD,New York City Police Department,Survey Month,271425,0,0.0
+all,agency,,NYPD,New York City Police Department,Satisfaction Response,271425,0,0.0
+all,agency,,NYPD,New York City Police Department,Dissatisfaction Reason,271425,81034,29.855024
+all,agency,,NYPD,nyc311-prd,Unique Key,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Agency Acronym,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Agency Name,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Complaint Type,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Descriptor,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Borough,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Resolution Description,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Survey Year,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Survey Month,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Satisfaction Response,17,0,0.0
+all,agency,,NYPD,nyc311-prd,Dissatisfaction Reason,17,0,0.0
+all,agency,,OOS,Office of the Sheriff,Unique Key,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Agency Acronym,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Agency Name,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Complaint Type,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Descriptor,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Borough,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Resolution Description,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Survey Year,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Survey Month,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Satisfaction Response,89,0,0.0
+all,agency,,OOS,Office of the Sheriff,Dissatisfaction Reason,89,52,58.426966
+all,agency,,OTI,Office of Technology and Innovation,Unique Key,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Agency Acronym,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Agency Name,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Complaint Type,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Descriptor,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Borough,420,2,0.47619
+all,agency,,OTI,Office of Technology and Innovation,Resolution Description,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Survey Year,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Survey Month,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Satisfaction Response,420,0,0.0
+all,agency,,OTI,Office of Technology and Innovation,Dissatisfaction Reason,420,226,53.809524
+all,agency,,OTI,nyc311-prd,Unique Key,1,0,0.0
+all,agency,,OTI,nyc311-prd,Agency Acronym,1,0,0.0
+all,agency,,OTI,nyc311-prd,Agency Name,1,0,0.0
+all,agency,,OTI,nyc311-prd,Complaint Type,1,0,0.0
+all,agency,,OTI,nyc311-prd,Descriptor,1,0,0.0
+all,agency,,OTI,nyc311-prd,Borough,1,0,0.0
+all,agency,,OTI,nyc311-prd,Resolution Description,1,0,0.0
+all,agency,,OTI,nyc311-prd,Survey Year,1,0,0.0
+all,agency,,OTI,nyc311-prd,Survey Month,1,0,0.0
+all,agency,,OTI,nyc311-prd,Satisfaction Response,1,0,0.0
+all,agency,,OTI,nyc311-prd,Dissatisfaction Reason,1,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Unique Key,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Agency Acronym,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Agency Name,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Complaint Type,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Descriptor,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Borough,4743,150,3.162555
+all,agency,,TLC,Taxi and Limousine Commission,Resolution Description,4743,119,2.508961
+all,agency,,TLC,Taxi and Limousine Commission,Survey Year,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Survey Month,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Satisfaction Response,4743,0,0.0
+all,agency,,TLC,Taxi and Limousine Commission,Dissatisfaction Reason,4743,2858,60.257221
+all,overall,,,,Unique Key,588662,0,0.0
+all,overall,,,,Agency Acronym,588662,1,0.00017
+all,overall,,,,Agency Name,588662,101,0.017158
+all,overall,,,,Complaint Type,588662,0,0.0
+all,overall,,,,Descriptor,588662,19321,3.282189
+all,overall,,,,Borough,588662,9904,1.68246
+all,overall,,,,Resolution Description,588662,2012,0.341792
+all,overall,,,,Survey Year,588662,0,0.0
+all,overall,,,,Survey Month,588662,0,0.0
+all,overall,,,,Satisfaction Response,588662,0,0.0
+all,overall,,,,Dissatisfaction Reason,588662,222948,37.873686
+all,year,2022,,,Unique Key,37937,0,0.0
+all,year,2022,,,Agency Acronym,37937,0,0.0
+all,year,2022,,,Agency Name,37937,0,0.0
+all,year,2022,,,Complaint Type,37937,0,0.0
+all,year,2022,,,Descriptor,37937,1532,4.038274
+all,year,2022,,,Borough,37937,1053,2.775654
+all,year,2022,,,Resolution Description,37937,90,0.237235
+all,year,2022,,,Survey Year,37937,0,0.0
+all,year,2022,,,Survey Month,37937,0,0.0
+all,year,2022,,,Satisfaction Response,37937,0,0.0
+all,year,2022,,,Dissatisfaction Reason,37937,16266,42.876348
+all,year,2023,,,Unique Key,111910,0,0.0
+all,year,2023,,,Agency Acronym,111910,0,0.0
+all,year,2023,,,Agency Name,111910,100,0.089358
+all,year,2023,,,Complaint Type,111910,0,0.0
+all,year,2023,,,Descriptor,111910,4074,3.640425
+all,year,2023,,,Borough,111910,2576,2.30185
+all,year,2023,,,Resolution Description,111910,537,0.47985
+all,year,2023,,,Survey Year,111910,0,0.0
+all,year,2023,,,Survey Month,111910,0,0.0
+all,year,2023,,,Satisfaction Response,111910,0,0.0
+all,year,2023,,,Dissatisfaction Reason,111910,46685,41.716558
+all,year,2024,,,Unique Key,141552,0,0.0
+all,year,2024,,,Agency Acronym,141552,0,0.0
+all,year,2024,,,Agency Name,141552,0,0.0
+all,year,2024,,,Complaint Type,141552,0,0.0
+all,year,2024,,,Descriptor,141552,5052,3.569006
+all,year,2024,,,Borough,141552,2322,1.640387
+all,year,2024,,,Resolution Description,141552,1120,0.791229
+all,year,2024,,,Survey Year,141552,0,0.0
+all,year,2024,,,Survey Month,141552,0,0.0
+all,year,2024,,,Satisfaction Response,141552,0,0.0
+all,year,2024,,,Dissatisfaction Reason,141552,53984,38.137222
+all,year,2025,,,Unique Key,159927,0,0.0
+all,year,2025,,,Agency Acronym,159927,0,0.0
+all,year,2025,,,Agency Name,159927,0,0.0
+all,year,2025,,,Complaint Type,159927,0,0.0
+all,year,2025,,,Descriptor,159927,4990,3.120174
+all,year,2025,,,Borough,159927,1913,1.196171
+all,year,2025,,,Resolution Description,159927,117,0.073158
+all,year,2025,,,Survey Year,159927,0,0.0
+all,year,2025,,,Survey Month,159927,0,0.0
+all,year,2025,,,Satisfaction Response,159927,0,0.0
+all,year,2025,,,Dissatisfaction Reason,159927,57383,35.880746
+all,year,2026,,,Unique Key,137336,0,0.0
+all,year,2026,,,Agency Acronym,137336,1,0.000728
+all,year,2026,,,Agency Name,137336,1,0.000728
+all,year,2026,,,Complaint Type,137336,0,0.0
+all,year,2026,,,Descriptor,137336,3673,2.674463
+all,year,2026,,,Borough,137336,2040,1.485408
+all,year,2026,,,Resolution Description,137336,148,0.107765
+all,year,2026,,,Survey Year,137336,0,0.0
+all,year,2026,,,Survey Month,137336,0,0.0
+all,year,2026,,,Satisfaction Response,137336,0,0.0
+all,year,2026,,,Dissatisfaction Reason,137336,48630,35.409507
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Unique Key,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Agency Acronym,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Agency Name,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Complaint Type,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Descriptor,385,26,6.753247
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Borough,385,2,0.519481
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Resolution Description,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Survey Year,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Survey Month,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Satisfaction Response,385,0,0.0
+all,year_agency,2022,DCWP,Department of Consumer and Worker Protection,Dissatisfaction Reason,385,173,44.935065
+all,year_agency,2022,DEP,Department of Environmental Protection,Unique Key,2840,0,0.0
+all,year_agency,2022,DEP,Department of Environmental Protection,Agency Acronym,2840,0,0.0
+all,year_agency,2022,DEP,Department of Environmental Protection,Agency Name,2840,0,0.0
+all,year_agency,2022,DEP,Department of Environmental Protection,Complaint Type,2840,0,0.0
+all,year_agency,2022,DEP,Department of Environmental Protection,Descriptor,2840,1,0.035211
+all,year_agency,2022,DEP,Department of Environmental Protection,Borough,2840,3,0.105634
+all,year_agency,2022,DEP,Department of Environmental Protection,Resolution Description,2840,17,0.598592
+all,year_agency,2022,DEP,Department of Environmental Protection,Survey Year,2840,0,0.0
+all,year_agency,2022,DEP,Department of Environmental Protection,Survey Month,2840,0,0.0
+all,year_agency,2022,DEP,Department of Environmental Protection,Satisfaction Response,2840,0,0.0
+all,year_agency,2022,DEP,Department of Environmental Protection,Dissatisfaction Reason,2840,1082,38.098592
+all,year_agency,2022,DHS,Department of Homeless Services,Unique Key,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Agency Acronym,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Agency Name,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Complaint Type,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Descriptor,400,151,37.75
+all,year_agency,2022,DHS,Department of Homeless Services,Borough,400,61,15.25
+all,year_agency,2022,DHS,Department of Homeless Services,Resolution Description,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Survey Year,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Survey Month,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Satisfaction Response,400,0,0.0
+all,year_agency,2022,DHS,Department of Homeless Services,Dissatisfaction Reason,400,120,30.0
+all,year_agency,2022,DOB,Department of Buildings,Unique Key,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Agency Acronym,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Agency Name,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Complaint Type,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Descriptor,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Borough,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Resolution Description,876,1,0.114155
+all,year_agency,2022,DOB,Department of Buildings,Survey Year,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Survey Month,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Satisfaction Response,876,0,0.0
+all,year_agency,2022,DOB,Department of Buildings,Dissatisfaction Reason,876,273,31.164384
+all,year_agency,2022,DOE,Department of Education,Unique Key,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Agency Acronym,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Agency Name,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Complaint Type,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Descriptor,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Borough,5,1,20.0
+all,year_agency,2022,DOE,Department of Education,Resolution Description,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Survey Year,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Survey Month,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Satisfaction Response,5,0,0.0
+all,year_agency,2022,DOE,Department of Education,Dissatisfaction Reason,5,1,20.0
+all,year_agency,2022,DOF,Department of Finance,Unique Key,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Agency Acronym,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Agency Name,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Complaint Type,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Descriptor,2275,738,32.43956
+all,year_agency,2022,DOF,Department of Finance,Borough,2275,837,36.791209
+all,year_agency,2022,DOF,Department of Finance,Resolution Description,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Survey Year,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Survey Month,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Satisfaction Response,2275,0,0.0
+all,year_agency,2022,DOF,Department of Finance,Dissatisfaction Reason,2275,1660,72.967033
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Unique Key,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Agency Acronym,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Agency Name,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Complaint Type,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Descriptor,530,10,1.886792
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Borough,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Resolution Description,530,53,10.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Survey Year,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Survey Month,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Satisfaction Response,530,0,0.0
+all,year_agency,2022,DOHMH,Department of Health and Mental Hygiene,Dissatisfaction Reason,530,166,31.320755
+all,year_agency,2022,DORIS,Department of Records and Information Services,Unique Key,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Agency Acronym,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Agency Name,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Complaint Type,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Descriptor,1,1,100.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Borough,1,1,100.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Resolution Description,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Survey Year,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Survey Month,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Satisfaction Response,1,0,0.0
+all,year_agency,2022,DORIS,Department of Records and Information Services,Dissatisfaction Reason,1,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Unique Key,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Agency Acronym,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Agency Name,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Complaint Type,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Descriptor,1937,117,6.040268
+all,year_agency,2022,DOT,Department of Transportation,Borough,1937,93,4.801239
+all,year_agency,2022,DOT,Department of Transportation,Resolution Description,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Survey Year,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Survey Month,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Satisfaction Response,1937,0,0.0
+all,year_agency,2022,DOT,Department of Transportation,Dissatisfaction Reason,1937,957,49.406298
+all,year_agency,2022,DPR,Department of Parks and Recreation,Unique Key,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Agency Acronym,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Agency Name,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Complaint Type,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Descriptor,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Borough,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Resolution Description,1214,6,0.494234
+all,year_agency,2022,DPR,Department of Parks and Recreation,Survey Year,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Survey Month,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Satisfaction Response,1214,0,0.0
+all,year_agency,2022,DPR,Department of Parks and Recreation,Dissatisfaction Reason,1214,397,32.701812
+all,year_agency,2022,DSNY,Department of Sanitation,Unique Key,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Agency Acronym,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Agency Name,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Complaint Type,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Descriptor,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Borough,4634,1,0.02158
+all,year_agency,2022,DSNY,Department of Sanitation,Resolution Description,4634,3,0.064739
+all,year_agency,2022,DSNY,Department of Sanitation,Survey Year,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Survey Month,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Satisfaction Response,4634,0,0.0
+all,year_agency,2022,DSNY,Department of Sanitation,Dissatisfaction Reason,4634,2368,51.100561
+all,year_agency,2022,DSNY,nyc311-prd,Unique Key,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Agency Acronym,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Agency Name,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Complaint Type,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Descriptor,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Borough,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Resolution Description,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Survey Year,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Survey Month,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Satisfaction Response,165,0,0.0
+all,year_agency,2022,DSNY,nyc311-prd,Dissatisfaction Reason,165,22,13.333333
+all,year_agency,2022,EDC,Economic Development Corporation,Unique Key,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Agency Acronym,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Agency Name,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Complaint Type,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Descriptor,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Borough,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Resolution Description,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Survey Year,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Survey Month,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Satisfaction Response,88,0,0.0
+all,year_agency,2022,EDC,Economic Development Corporation,Dissatisfaction Reason,88,1,1.136364
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Unique Key,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Agency Acronym,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Agency Name,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Complaint Type,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Descriptor,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Borough,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Resolution Description,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Survey Year,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Survey Month,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Satisfaction Response,7564,0,0.0
+all,year_agency,2022,HPD,Department of Housing Preservation and Development,Dissatisfaction Reason,7564,3108,41.089371
+all,year_agency,2022,NYCEM,NYC Emergency Management,Unique Key,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Agency Acronym,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Agency Name,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Complaint Type,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Descriptor,1,1,100.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Borough,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Resolution Description,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Survey Year,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Survey Month,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Satisfaction Response,1,0,0.0
+all,year_agency,2022,NYCEM,NYC Emergency Management,Dissatisfaction Reason,1,1,100.0
+all,year_agency,2022,NYPD,New York City Police Department,Unique Key,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Agency Acronym,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Agency Name,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Complaint Type,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Descriptor,14740,487,3.303935
+all,year_agency,2022,NYPD,New York City Police Department,Borough,14740,45,0.305292
+all,year_agency,2022,NYPD,New York City Police Department,Resolution Description,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Survey Year,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Survey Month,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Satisfaction Response,14740,0,0.0
+all,year_agency,2022,NYPD,New York City Police Department,Dissatisfaction Reason,14740,5753,39.029851
+all,year_agency,2022,OTI,Office of Technology and Innovation,Unique Key,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Agency Acronym,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Agency Name,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Complaint Type,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Descriptor,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Borough,25,2,8.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Resolution Description,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Survey Year,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Survey Month,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Satisfaction Response,25,0,0.0
+all,year_agency,2022,OTI,Office of Technology and Innovation,Dissatisfaction Reason,25,11,44.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Unique Key,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Agency Acronym,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Agency Name,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Complaint Type,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Descriptor,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Borough,257,7,2.723735
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Resolution Description,257,10,3.891051
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Survey Year,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Survey Month,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Satisfaction Response,257,0,0.0
+all,year_agency,2022,TLC,Taxi and Limousine Commission,Dissatisfaction Reason,257,173,67.315175
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Unique Key,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Agency Acronym,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Agency Name,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Complaint Type,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Descriptor,939,96,10.223642
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Borough,939,13,1.384452
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Resolution Description,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Survey Year,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Survey Month,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Satisfaction Response,939,0,0.0
+all,year_agency,2023,DCWP,Department of Consumer and Worker Protection,Dissatisfaction Reason,939,392,41.746539
+all,year_agency,2023,DEP,,Unique Key,8,0,0.0
+all,year_agency,2023,DEP,,Agency Acronym,8,0,0.0
+all,year_agency,2023,DEP,,Agency Name,8,8,100.0
+all,year_agency,2023,DEP,,Complaint Type,8,0,0.0
+all,year_agency,2023,DEP,,Descriptor,8,0,0.0
+all,year_agency,2023,DEP,,Borough,8,0,0.0
+all,year_agency,2023,DEP,,Resolution Description,8,8,100.0
+all,year_agency,2023,DEP,,Survey Year,8,0,0.0
+all,year_agency,2023,DEP,,Survey Month,8,0,0.0
+all,year_agency,2023,DEP,,Satisfaction Response,8,0,0.0
+all,year_agency,2023,DEP,,Dissatisfaction Reason,8,5,62.5
+all,year_agency,2023,DEP,Department of Environmental Protection,Unique Key,8484,0,0.0
+all,year_agency,2023,DEP,Department of Environmental Protection,Agency Acronym,8484,0,0.0
+all,year_agency,2023,DEP,Department of Environmental Protection,Agency Name,8484,0,0.0
+all,year_agency,2023,DEP,Department of Environmental Protection,Complaint Type,8484,0,0.0
+all,year_agency,2023,DEP,Department of Environmental Protection,Descriptor,8484,2,0.023574
+all,year_agency,2023,DEP,Department of Environmental Protection,Borough,8484,7,0.082508
+all,year_agency,2023,DEP,Department of Environmental Protection,Resolution Description,8484,233,2.746346
+all,year_agency,2023,DEP,Department of Environmental Protection,Survey Year,8484,0,0.0
+all,year_agency,2023,DEP,Department of Environmental Protection,Survey Month,8484,0,0.0
+all,year_agency,2023,DEP,Department of Environmental Protection,Satisfaction Response,8484,0,0.0
+all,year_agency,2023,DEP,Department of Environmental Protection,Dissatisfaction Reason,8484,3394,40.004715
+all,year_agency,2023,DFTA,Department for the Aging,Unique Key,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Agency Acronym,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Agency Name,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Complaint Type,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Descriptor,6,6,100.0
+all,year_agency,2023,DFTA,Department for the Aging,Borough,6,2,33.333333
+all,year_agency,2023,DFTA,Department for the Aging,Resolution Description,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Survey Year,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Survey Month,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Satisfaction Response,6,0,0.0
+all,year_agency,2023,DFTA,Department for the Aging,Dissatisfaction Reason,6,5,83.333333
+all,year_agency,2023,DHS,Department of Homeless Services,Unique Key,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Agency Acronym,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Agency Name,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Complaint Type,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Descriptor,748,230,30.748663
+all,year_agency,2023,DHS,Department of Homeless Services,Borough,748,72,9.625668
+all,year_agency,2023,DHS,Department of Homeless Services,Resolution Description,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Survey Year,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Survey Month,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Satisfaction Response,748,0,0.0
+all,year_agency,2023,DHS,Department of Homeless Services,Dissatisfaction Reason,748,214,28.609626
+all,year_agency,2023,DOB,,Unique Key,5,0,0.0
+all,year_agency,2023,DOB,,Agency Acronym,5,0,0.0
+all,year_agency,2023,DOB,,Agency Name,5,5,100.0
+all,year_agency,2023,DOB,,Complaint Type,5,0,0.0
+all,year_agency,2023,DOB,,Descriptor,5,0,0.0
+all,year_agency,2023,DOB,,Borough,5,0,0.0
+all,year_agency,2023,DOB,,Resolution Description,5,5,100.0
+all,year_agency,2023,DOB,,Survey Year,5,0,0.0
+all,year_agency,2023,DOB,,Survey Month,5,0,0.0
+all,year_agency,2023,DOB,,Satisfaction Response,5,0,0.0
+all,year_agency,2023,DOB,,Dissatisfaction Reason,5,3,60.0
+all,year_agency,2023,DOB,Department of Buildings,Unique Key,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Agency Acronym,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Agency Name,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Complaint Type,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Descriptor,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Borough,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Resolution Description,2527,1,0.039573
+all,year_agency,2023,DOB,Department of Buildings,Survey Year,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Survey Month,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Satisfaction Response,2527,0,0.0
+all,year_agency,2023,DOB,Department of Buildings,Dissatisfaction Reason,2527,763,30.193906
+all,year_agency,2023,DOE,,Unique Key,2,0,0.0
+all,year_agency,2023,DOE,,Agency Acronym,2,0,0.0
+all,year_agency,2023,DOE,,Agency Name,2,2,100.0
+all,year_agency,2023,DOE,,Complaint Type,2,0,0.0
+all,year_agency,2023,DOE,,Descriptor,2,0,0.0
+all,year_agency,2023,DOE,,Borough,2,0,0.0
+all,year_agency,2023,DOE,,Resolution Description,2,2,100.0
+all,year_agency,2023,DOE,,Survey Year,2,0,0.0
+all,year_agency,2023,DOE,,Survey Month,2,0,0.0
+all,year_agency,2023,DOE,,Satisfaction Response,2,0,0.0
+all,year_agency,2023,DOE,,Dissatisfaction Reason,2,1,50.0
+all,year_agency,2023,DOE,Department of Education,Unique Key,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Agency Acronym,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Agency Name,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Complaint Type,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Descriptor,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Borough,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Resolution Description,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Survey Year,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Survey Month,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Satisfaction Response,74,0,0.0
+all,year_agency,2023,DOE,Department of Education,Dissatisfaction Reason,74,25,33.783784
+all,year_agency,2023,DOF,,Unique Key,14,0,0.0
+all,year_agency,2023,DOF,,Agency Acronym,14,0,0.0
+all,year_agency,2023,DOF,,Agency Name,14,14,100.0
+all,year_agency,2023,DOF,,Complaint Type,14,0,0.0
+all,year_agency,2023,DOF,,Descriptor,14,5,35.714286
+all,year_agency,2023,DOF,,Borough,14,6,42.857143
+all,year_agency,2023,DOF,,Resolution Description,14,14,100.0
+all,year_agency,2023,DOF,,Survey Year,14,0,0.0
+all,year_agency,2023,DOF,,Survey Month,14,0,0.0
+all,year_agency,2023,DOF,,Satisfaction Response,14,0,0.0
+all,year_agency,2023,DOF,,Dissatisfaction Reason,14,9,64.285714
+all,year_agency,2023,DOF,Department of Finance,Unique Key,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Agency Acronym,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Agency Name,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Complaint Type,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Descriptor,6011,1710,28.447846
+all,year_agency,2023,DOF,Department of Finance,Borough,6011,2035,33.8546
+all,year_agency,2023,DOF,Department of Finance,Resolution Description,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Survey Year,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Survey Month,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Satisfaction Response,6011,0,0.0
+all,year_agency,2023,DOF,Department of Finance,Dissatisfaction Reason,6011,4541,75.544834
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Unique Key,2035,0,0.0
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Agency Acronym,2035,0,0.0
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Agency Name,2035,0,0.0
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Complaint Type,2035,0,0.0
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Descriptor,2035,28,1.375921
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Borough,2035,1,0.04914
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Resolution Description,2035,139,6.830467
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Survey Year,2035,0,0.0
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Survey Month,2035,0,0.0
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Satisfaction Response,2035,0,0.0
+all,year_agency,2023,DOHMH,Department of Health and Mental Hygiene,Dissatisfaction Reason,2035,689,33.857494
+all,year_agency,2023,DORIS,Department of Records and Information Services,Unique Key,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Agency Acronym,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Agency Name,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Complaint Type,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Descriptor,5,5,100.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Borough,5,2,40.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Resolution Description,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Survey Year,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Survey Month,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Satisfaction Response,5,0,0.0
+all,year_agency,2023,DORIS,Department of Records and Information Services,Dissatisfaction Reason,5,4,80.0
+all,year_agency,2023,DOT,,Unique Key,5,0,0.0
+all,year_agency,2023,DOT,,Agency Acronym,5,0,0.0
+all,year_agency,2023,DOT,,Agency Name,5,5,100.0
+all,year_agency,2023,DOT,,Complaint Type,5,0,0.0
+all,year_agency,2023,DOT,,Descriptor,5,1,20.0
+all,year_agency,2023,DOT,,Borough,5,0,0.0
+all,year_agency,2023,DOT,,Resolution Description,5,5,100.0
+all,year_agency,2023,DOT,,Survey Year,5,0,0.0
+all,year_agency,2023,DOT,,Survey Month,5,0,0.0
+all,year_agency,2023,DOT,,Satisfaction Response,5,0,0.0
+all,year_agency,2023,DOT,,Dissatisfaction Reason,5,4,80.0
+all,year_agency,2023,DOT,Department of Transportation,Unique Key,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Agency Acronym,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Agency Name,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Complaint Type,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Descriptor,5494,483,8.791409
+all,year_agency,2023,DOT,Department of Transportation,Borough,5494,271,4.932654
+all,year_agency,2023,DOT,Department of Transportation,Resolution Description,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Survey Year,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Survey Month,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Satisfaction Response,5494,0,0.0
+all,year_agency,2023,DOT,Department of Transportation,Dissatisfaction Reason,5494,2838,51.656352
+all,year_agency,2023,DPR,,Unique Key,15,0,0.0
+all,year_agency,2023,DPR,,Agency Acronym,15,0,0.0
+all,year_agency,2023,DPR,,Agency Name,15,15,100.0
+all,year_agency,2023,DPR,,Complaint Type,15,0,0.0
+all,year_agency,2023,DPR,,Descriptor,15,0,0.0
+all,year_agency,2023,DPR,,Borough,15,0,0.0
+all,year_agency,2023,DPR,,Resolution Description,15,15,100.0
+all,year_agency,2023,DPR,,Survey Year,15,0,0.0
+all,year_agency,2023,DPR,,Survey Month,15,0,0.0
+all,year_agency,2023,DPR,,Satisfaction Response,15,0,0.0
+all,year_agency,2023,DPR,,Dissatisfaction Reason,15,6,40.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Unique Key,6149,0,0.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Agency Acronym,6149,0,0.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Agency Name,6149,0,0.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Complaint Type,6149,0,0.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Descriptor,6149,84,1.366076
+all,year_agency,2023,DPR,Department of Parks and Recreation,Borough,6149,8,0.130102
+all,year_agency,2023,DPR,Department of Parks and Recreation,Resolution Description,6149,25,0.40657
+all,year_agency,2023,DPR,Department of Parks and Recreation,Survey Year,6149,0,0.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Survey Month,6149,0,0.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Satisfaction Response,6149,0,0.0
+all,year_agency,2023,DPR,Department of Parks and Recreation,Dissatisfaction Reason,6149,1792,29.14295
+all,year_agency,2023,DPR,nyc311-prd,Unique Key,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Agency Acronym,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Agency Name,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Complaint Type,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Descriptor,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Borough,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Resolution Description,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Survey Year,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Survey Month,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Satisfaction Response,1,0,0.0
+all,year_agency,2023,DPR,nyc311-prd,Dissatisfaction Reason,1,0,0.0
+all,year_agency,2023,DSNY,,Unique Key,7,0,0.0
+all,year_agency,2023,DSNY,,Agency Acronym,7,0,0.0
+all,year_agency,2023,DSNY,,Agency Name,7,7,100.0
+all,year_agency,2023,DSNY,,Complaint Type,7,0,0.0
+all,year_agency,2023,DSNY,,Descriptor,7,0,0.0
+all,year_agency,2023,DSNY,,Borough,7,0,0.0
+all,year_agency,2023,DSNY,,Resolution Description,7,7,100.0
+all,year_agency,2023,DSNY,,Survey Year,7,0,0.0
+all,year_agency,2023,DSNY,,Survey Month,7,0,0.0
+all,year_agency,2023,DSNY,,Satisfaction Response,7,0,0.0
+all,year_agency,2023,DSNY,,Dissatisfaction Reason,7,1,14.285714
+all,year_agency,2023,DSNY,Department of Sanitation,Unique Key,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Agency Acronym,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Agency Name,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Complaint Type,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Descriptor,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Borough,14046,9,0.064075
+all,year_agency,2023,DSNY,Department of Sanitation,Resolution Description,14046,1,0.007119
+all,year_agency,2023,DSNY,Department of Sanitation,Survey Year,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Survey Month,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Satisfaction Response,14046,0,0.0
+all,year_agency,2023,DSNY,Department of Sanitation,Dissatisfaction Reason,14046,7555,53.787555
+all,year_agency,2023,DSNY,nyc311-prd,Unique Key,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Agency Acronym,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Agency Name,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Complaint Type,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Descriptor,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Borough,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Resolution Description,267,14,5.243446
+all,year_agency,2023,DSNY,nyc311-prd,Survey Year,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Survey Month,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Satisfaction Response,267,0,0.0
+all,year_agency,2023,DSNY,nyc311-prd,Dissatisfaction Reason,267,36,13.483146
+all,year_agency,2023,EDC,Economic Development Corporation,Unique Key,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Agency Acronym,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Agency Name,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Complaint Type,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Descriptor,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Borough,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Resolution Description,260,1,0.384615
+all,year_agency,2023,EDC,Economic Development Corporation,Survey Year,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Survey Month,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Satisfaction Response,260,0,0.0
+all,year_agency,2023,EDC,Economic Development Corporation,Dissatisfaction Reason,260,13,5.0
+all,year_agency,2023,HPD,,Unique Key,28,0,0.0
+all,year_agency,2023,HPD,,Agency Acronym,28,0,0.0
+all,year_agency,2023,HPD,,Agency Name,28,28,100.0
+all,year_agency,2023,HPD,,Complaint Type,28,0,0.0
+all,year_agency,2023,HPD,,Descriptor,28,0,0.0
+all,year_agency,2023,HPD,,Borough,28,0,0.0
+all,year_agency,2023,HPD,,Resolution Description,28,28,100.0
+all,year_agency,2023,HPD,,Survey Year,28,0,0.0
+all,year_agency,2023,HPD,,Survey Month,28,0,0.0
+all,year_agency,2023,HPD,,Satisfaction Response,28,0,0.0
+all,year_agency,2023,HPD,,Dissatisfaction Reason,28,14,50.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Unique Key,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Agency Acronym,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Agency Name,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Complaint Type,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Descriptor,18100,69,0.381215
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Borough,18100,1,0.005525
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Resolution Description,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Survey Year,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Survey Month,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Satisfaction Response,18100,0,0.0
+all,year_agency,2023,HPD,Department of Housing Preservation and Development,Dissatisfaction Reason,18100,7539,41.651934
+all,year_agency,2023,NYPD,,Unique Key,16,0,0.0
+all,year_agency,2023,NYPD,,Agency Acronym,16,0,0.0
+all,year_agency,2023,NYPD,,Agency Name,16,16,100.0
+all,year_agency,2023,NYPD,,Complaint Type,16,0,0.0
+all,year_agency,2023,NYPD,,Descriptor,16,0,0.0
+all,year_agency,2023,NYPD,,Borough,16,0,0.0
+all,year_agency,2023,NYPD,,Resolution Description,16,16,100.0
+all,year_agency,2023,NYPD,,Survey Year,16,0,0.0
+all,year_agency,2023,NYPD,,Survey Month,16,0,0.0
+all,year_agency,2023,NYPD,,Satisfaction Response,16,0,0.0
+all,year_agency,2023,NYPD,,Dissatisfaction Reason,16,9,56.25
+all,year_agency,2023,NYPD,New York City Police Department,Unique Key,45581,0,0.0
+all,year_agency,2023,NYPD,New York City Police Department,Agency Acronym,45581,0,0.0
+all,year_agency,2023,NYPD,New York City Police Department,Agency Name,45581,0,0.0
+all,year_agency,2023,NYPD,New York City Police Department,Complaint Type,45581,0,0.0
+all,year_agency,2023,NYPD,New York City Police Department,Descriptor,45581,1355,2.97273
+all,year_agency,2023,NYPD,New York City Police Department,Borough,45581,121,0.265461
+all,year_agency,2023,NYPD,New York City Police Department,Resolution Description,45581,2,0.004388
+all,year_agency,2023,NYPD,New York City Police Department,Survey Year,45581,0,0.0
+all,year_agency,2023,NYPD,New York City Police Department,Survey Month,45581,0,0.0
+all,year_agency,2023,NYPD,New York City Police Department,Satisfaction Response,45581,0,0.0
+all,year_agency,2023,NYPD,New York City Police Department,Dissatisfaction Reason,45581,16288,35.734187
+all,year_agency,2023,NYPD,nyc311-prd,Unique Key,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Agency Acronym,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Agency Name,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Complaint Type,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Descriptor,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Borough,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Resolution Description,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Survey Year,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Survey Month,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Satisfaction Response,6,0,0.0
+all,year_agency,2023,NYPD,nyc311-prd,Dissatisfaction Reason,6,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Unique Key,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Agency Acronym,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Agency Name,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Complaint Type,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Descriptor,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Borough,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Resolution Description,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Survey Year,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Survey Month,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Satisfaction Response,66,0,0.0
+all,year_agency,2023,OTI,Office of Technology and Innovation,Dissatisfaction Reason,66,33,50.0
+all,year_agency,2023,OTI,nyc311-prd,Unique Key,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Agency Acronym,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Agency Name,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Complaint Type,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Descriptor,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Borough,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Resolution Description,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Survey Year,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Survey Month,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Satisfaction Response,1,0,0.0
+all,year_agency,2023,OTI,nyc311-prd,Dissatisfaction Reason,1,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Unique Key,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Agency Acronym,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Agency Name,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Complaint Type,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Descriptor,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Borough,1010,28,2.772277
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Resolution Description,1010,21,2.079208
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Survey Year,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Survey Month,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Satisfaction Response,1010,0,0.0
+all,year_agency,2023,TLC,Taxi and Limousine Commission,Dissatisfaction Reason,1010,512,50.693069
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Unique Key,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Agency Acronym,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Agency Name,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Complaint Type,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Descriptor,877,118,13.45496
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Borough,877,19,2.166477
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Resolution Description,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Survey Year,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Survey Month,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Satisfaction Response,877,0,0.0
+all,year_agency,2024,DCWP,Department of Consumer and Worker Protection,Dissatisfaction Reason,877,337,38.426454
+all,year_agency,2024,DEP,Department of Environmental Protection,Unique Key,10594,0,0.0
+all,year_agency,2024,DEP,Department of Environmental Protection,Agency Acronym,10594,0,0.0
+all,year_agency,2024,DEP,Department of Environmental Protection,Agency Name,10594,0,0.0
+all,year_agency,2024,DEP,Department of Environmental Protection,Complaint Type,10594,0,0.0
+all,year_agency,2024,DEP,Department of Environmental Protection,Descriptor,10594,7,0.066075
+all,year_agency,2024,DEP,Department of Environmental Protection,Borough,10594,6,0.056636
+all,year_agency,2024,DEP,Department of Environmental Protection,Resolution Description,10594,976,9.212762
+all,year_agency,2024,DEP,Department of Environmental Protection,Survey Year,10594,0,0.0
+all,year_agency,2024,DEP,Department of Environmental Protection,Survey Month,10594,0,0.0
+all,year_agency,2024,DEP,Department of Environmental Protection,Satisfaction Response,10594,0,0.0
+all,year_agency,2024,DEP,Department of Environmental Protection,Dissatisfaction Reason,10594,4228,39.909383
+all,year_agency,2024,DFTA,Department for the Aging,Unique Key,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Agency Acronym,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Agency Name,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Complaint Type,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Descriptor,8,8,100.0
+all,year_agency,2024,DFTA,Department for the Aging,Borough,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Resolution Description,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Survey Year,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Survey Month,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Satisfaction Response,8,0,0.0
+all,year_agency,2024,DFTA,Department for the Aging,Dissatisfaction Reason,8,6,75.0
+all,year_agency,2024,DHS,Department of Homeless Services,Unique Key,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Agency Acronym,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Agency Name,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Complaint Type,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Descriptor,835,431,51.616766
+all,year_agency,2024,DHS,Department of Homeless Services,Borough,835,27,3.233533
+all,year_agency,2024,DHS,Department of Homeless Services,Resolution Description,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Survey Year,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Survey Month,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Satisfaction Response,835,0,0.0
+all,year_agency,2024,DHS,Department of Homeless Services,Dissatisfaction Reason,835,170,20.359281
+all,year_agency,2024,DOB,Department of Buildings,Unique Key,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Agency Acronym,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Agency Name,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Complaint Type,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Descriptor,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Borough,2910,2,0.068729
+all,year_agency,2024,DOB,Department of Buildings,Resolution Description,2910,3,0.103093
+all,year_agency,2024,DOB,Department of Buildings,Survey Year,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Survey Month,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Satisfaction Response,2910,0,0.0
+all,year_agency,2024,DOB,Department of Buildings,Dissatisfaction Reason,2910,846,29.072165
+all,year_agency,2024,DOE,Department of Education,Unique Key,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Agency Acronym,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Agency Name,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Complaint Type,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Descriptor,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Borough,40,3,7.5
+all,year_agency,2024,DOE,Department of Education,Resolution Description,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Survey Year,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Survey Month,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Satisfaction Response,40,0,0.0
+all,year_agency,2024,DOE,Department of Education,Dissatisfaction Reason,40,15,37.5
+all,year_agency,2024,DOF,Department of Finance,Unique Key,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Agency Acronym,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Agency Name,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Complaint Type,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Descriptor,5576,1816,32.568149
+all,year_agency,2024,DOF,Department of Finance,Borough,5576,1740,31.205165
+all,year_agency,2024,DOF,Department of Finance,Resolution Description,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Survey Year,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Survey Month,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Satisfaction Response,5576,0,0.0
+all,year_agency,2024,DOF,Department of Finance,Dissatisfaction Reason,5576,4214,75.573888
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Unique Key,3816,0,0.0
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Agency Acronym,3816,0,0.0
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Agency Name,3816,0,0.0
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Complaint Type,3816,0,0.0
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Descriptor,3816,30,0.786164
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Borough,3816,37,0.969602
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Resolution Description,3816,106,2.777778
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Survey Year,3816,0,0.0
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Survey Month,3816,0,0.0
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Satisfaction Response,3816,0,0.0
+all,year_agency,2024,DOHMH,Department of Health and Mental Hygiene,Dissatisfaction Reason,3816,991,25.969602
+all,year_agency,2024,DORIS,Department of Records and Information Services,Unique Key,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Agency Acronym,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Agency Name,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Complaint Type,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Descriptor,1,1,100.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Borough,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Resolution Description,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Survey Year,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Survey Month,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Satisfaction Response,1,0,0.0
+all,year_agency,2024,DORIS,Department of Records and Information Services,Dissatisfaction Reason,1,1,100.0
+all,year_agency,2024,DOT,Department of Transportation,Unique Key,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Agency Acronym,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Agency Name,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Complaint Type,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Descriptor,6324,393,6.214421
+all,year_agency,2024,DOT,Department of Transportation,Borough,6324,281,4.44339
+all,year_agency,2024,DOT,Department of Transportation,Resolution Description,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Survey Year,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Survey Month,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Satisfaction Response,6324,0,0.0
+all,year_agency,2024,DOT,Department of Transportation,Dissatisfaction Reason,6324,3118,49.304238
+all,year_agency,2024,DPR,Department of Parks and Recreation,Unique Key,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Agency Acronym,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Agency Name,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Complaint Type,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Descriptor,8387,42,0.500775
+all,year_agency,2024,DPR,Department of Parks and Recreation,Borough,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Resolution Description,8387,1,0.011923
+all,year_agency,2024,DPR,Department of Parks and Recreation,Survey Year,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Survey Month,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Satisfaction Response,8387,0,0.0
+all,year_agency,2024,DPR,Department of Parks and Recreation,Dissatisfaction Reason,8387,2417,28.818409
+all,year_agency,2024,DSNY,Department of Sanitation,Unique Key,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Agency Acronym,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Agency Name,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Complaint Type,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Descriptor,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Borough,15892,17,0.106972
+all,year_agency,2024,DSNY,Department of Sanitation,Resolution Description,15892,7,0.044047
+all,year_agency,2024,DSNY,Department of Sanitation,Survey Year,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Survey Month,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Satisfaction Response,15892,0,0.0
+all,year_agency,2024,DSNY,Department of Sanitation,Dissatisfaction Reason,15892,8086,50.880946
+all,year_agency,2024,EDC,Economic Development Corporation,Unique Key,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Agency Acronym,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Agency Name,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Complaint Type,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Descriptor,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Borough,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Resolution Description,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Survey Year,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Survey Month,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Satisfaction Response,411,0,0.0
+all,year_agency,2024,EDC,Economic Development Corporation,Dissatisfaction Reason,411,28,6.812652
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Unique Key,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Agency Acronym,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Agency Name,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Complaint Type,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Descriptor,23082,36,0.155966
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Borough,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Resolution Description,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Survey Year,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Survey Month,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Satisfaction Response,23082,0,0.0
+all,year_agency,2024,HPD,Department of Housing Preservation and Development,Dissatisfaction Reason,23082,9506,41.183606
+all,year_agency,2024,NYPD,New York City Police Department,Unique Key,61561,0,0.0
+all,year_agency,2024,NYPD,New York City Police Department,Agency Acronym,61561,0,0.0
+all,year_agency,2024,NYPD,New York City Police Department,Agency Name,61561,0,0.0
+all,year_agency,2024,NYPD,New York City Police Department,Complaint Type,61561,0,0.0
+all,year_agency,2024,NYPD,New York City Police Department,Descriptor,61561,2170,3.524959
+all,year_agency,2024,NYPD,New York City Police Department,Borough,61561,140,0.227417
+all,year_agency,2024,NYPD,New York City Police Department,Resolution Description,61561,2,0.003249
+all,year_agency,2024,NYPD,New York City Police Department,Survey Year,61561,0,0.0
+all,year_agency,2024,NYPD,New York City Police Department,Survey Month,61561,0,0.0
+all,year_agency,2024,NYPD,New York City Police Department,Satisfaction Response,61561,0,0.0
+all,year_agency,2024,NYPD,New York City Police Department,Dissatisfaction Reason,61561,19385,31.489092
+all,year_agency,2024,NYPD,nyc311-prd,Unique Key,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Agency Acronym,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Agency Name,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Complaint Type,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Descriptor,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Borough,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Resolution Description,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Survey Year,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Survey Month,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Satisfaction Response,10,0,0.0
+all,year_agency,2024,NYPD,nyc311-prd,Dissatisfaction Reason,10,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Unique Key,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Agency Acronym,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Agency Name,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Complaint Type,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Descriptor,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Borough,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Resolution Description,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Survey Year,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Survey Month,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Satisfaction Response,114,0,0.0
+all,year_agency,2024,OTI,Office of Technology and Innovation,Dissatisfaction Reason,114,61,53.508772
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Unique Key,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Agency Acronym,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Agency Name,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Complaint Type,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Descriptor,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Borough,1114,50,4.48833
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Resolution Description,1114,25,2.244165
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Survey Year,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Survey Month,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Satisfaction Response,1114,0,0.0
+all,year_agency,2024,TLC,Taxi and Limousine Commission,Dissatisfaction Reason,1114,575,51.615799
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Unique Key,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Agency Acronym,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Agency Name,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Complaint Type,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Descriptor,785,45,5.732484
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Borough,785,13,1.656051
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Resolution Description,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Survey Year,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Survey Month,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Satisfaction Response,785,0,0.0
+all,year_agency,2025,DCWP,Department of Consumer and Worker Protection,Dissatisfaction Reason,785,245,31.210191
+all,year_agency,2025,DEP,Department of Environmental Protection,Unique Key,10332,0,0.0
+all,year_agency,2025,DEP,Department of Environmental Protection,Agency Acronym,10332,0,0.0
+all,year_agency,2025,DEP,Department of Environmental Protection,Agency Name,10332,0,0.0
+all,year_agency,2025,DEP,Department of Environmental Protection,Complaint Type,10332,0,0.0
+all,year_agency,2025,DEP,Department of Environmental Protection,Descriptor,10332,3,0.029036
+all,year_agency,2025,DEP,Department of Environmental Protection,Borough,10332,3,0.029036
+all,year_agency,2025,DEP,Department of Environmental Protection,Resolution Description,10332,54,0.522648
+all,year_agency,2025,DEP,Department of Environmental Protection,Survey Year,10332,0,0.0
+all,year_agency,2025,DEP,Department of Environmental Protection,Survey Month,10332,0,0.0
+all,year_agency,2025,DEP,Department of Environmental Protection,Satisfaction Response,10332,0,0.0
+all,year_agency,2025,DEP,Department of Environmental Protection,Dissatisfaction Reason,10332,4507,43.621758
+all,year_agency,2025,DFTA,Department for the Aging,Unique Key,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Agency Acronym,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Agency Name,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Complaint Type,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Descriptor,4,4,100.0
+all,year_agency,2025,DFTA,Department for the Aging,Borough,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Resolution Description,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Survey Year,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Survey Month,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Satisfaction Response,4,0,0.0
+all,year_agency,2025,DFTA,Department for the Aging,Dissatisfaction Reason,4,3,75.0
+all,year_agency,2025,DHS,Department of Homeless Services,Unique Key,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Agency Acronym,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Agency Name,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Complaint Type,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Descriptor,1308,602,46.024465
+all,year_agency,2025,DHS,Department of Homeless Services,Borough,1308,82,6.269113
+all,year_agency,2025,DHS,Department of Homeless Services,Resolution Description,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Survey Year,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Survey Month,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Satisfaction Response,1308,0,0.0
+all,year_agency,2025,DHS,Department of Homeless Services,Dissatisfaction Reason,1308,337,25.764526
+all,year_agency,2025,DOB,Department of Buildings,Unique Key,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Agency Acronym,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Agency Name,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Complaint Type,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Descriptor,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Borough,3205,3,0.093604
+all,year_agency,2025,DOB,Department of Buildings,Resolution Description,3205,8,0.24961
+all,year_agency,2025,DOB,Department of Buildings,Survey Year,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Survey Month,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Satisfaction Response,3205,0,0.0
+all,year_agency,2025,DOB,Department of Buildings,Dissatisfaction Reason,3205,891,27.800312
+all,year_agency,2025,DOE,Department of Education,Unique Key,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Agency Acronym,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Agency Name,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Complaint Type,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Descriptor,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Borough,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Resolution Description,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Survey Year,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Survey Month,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Satisfaction Response,23,0,0.0
+all,year_agency,2025,DOE,Department of Education,Dissatisfaction Reason,23,5,21.73913
+all,year_agency,2025,DOF,Department of Finance,Unique Key,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Agency Acronym,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Agency Name,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Complaint Type,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Descriptor,4459,1642,36.8244
+all,year_agency,2025,DOF,Department of Finance,Borough,4459,1235,27.696793
+all,year_agency,2025,DOF,Department of Finance,Resolution Description,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Survey Year,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Survey Month,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Satisfaction Response,4459,0,0.0
+all,year_agency,2025,DOF,Department of Finance,Dissatisfaction Reason,4459,3510,78.717201
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Unique Key,2255,0,0.0
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Agency Acronym,2255,0,0.0
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Agency Name,2255,0,0.0
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Complaint Type,2255,0,0.0
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Descriptor,2255,31,1.374723
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Borough,2255,1,0.044346
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Resolution Description,2255,19,0.842572
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Survey Year,2255,0,0.0
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Survey Month,2255,0,0.0
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Satisfaction Response,2255,0,0.0
+all,year_agency,2025,DOHMH,Department of Health and Mental Hygiene,Dissatisfaction Reason,2255,750,33.259424
+all,year_agency,2025,DOT,Department of Transportation,Unique Key,6026,0,0.0
+all,year_agency,2025,DOT,Department of Transportation,Agency Acronym,6026,0,0.0
+all,year_agency,2025,DOT,Department of Transportation,Agency Name,6026,0,0.0
+all,year_agency,2025,DOT,Department of Transportation,Complaint Type,6026,0,0.0
+all,year_agency,2025,DOT,Department of Transportation,Descriptor,6026,314,5.210753
+all,year_agency,2025,DOT,Department of Transportation,Borough,6026,307,5.09459
+all,year_agency,2025,DOT,Department of Transportation,Resolution Description,6026,2,0.03319
+all,year_agency,2025,DOT,Department of Transportation,Survey Year,6026,0,0.0
+all,year_agency,2025,DOT,Department of Transportation,Survey Month,6026,0,0.0
+all,year_agency,2025,DOT,Department of Transportation,Satisfaction Response,6026,0,0.0
+all,year_agency,2025,DOT,Department of Transportation,Dissatisfaction Reason,6026,3112,51.642881
+all,year_agency,2025,DPR,Department of Parks and Recreation,Unique Key,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Agency Acronym,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Agency Name,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Complaint Type,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Descriptor,8812,42,0.476623
+all,year_agency,2025,DPR,Department of Parks and Recreation,Borough,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Resolution Description,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Survey Year,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Survey Month,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Satisfaction Response,8812,0,0.0
+all,year_agency,2025,DPR,Department of Parks and Recreation,Dissatisfaction Reason,8812,2456,27.871085
+all,year_agency,2025,DSNY,Department of Sanitation,Unique Key,17656,0,0.0
+all,year_agency,2025,DSNY,Department of Sanitation,Agency Acronym,17656,0,0.0
+all,year_agency,2025,DSNY,Department of Sanitation,Agency Name,17656,0,0.0
+all,year_agency,2025,DSNY,Department of Sanitation,Complaint Type,17656,0,0.0
+all,year_agency,2025,DSNY,Department of Sanitation,Descriptor,17656,3,0.016991
+all,year_agency,2025,DSNY,Department of Sanitation,Borough,17656,41,0.232216
+all,year_agency,2025,DSNY,Department of Sanitation,Resolution Description,17656,18,0.101948
+all,year_agency,2025,DSNY,Department of Sanitation,Survey Year,17656,0,0.0
+all,year_agency,2025,DSNY,Department of Sanitation,Survey Month,17656,0,0.0
+all,year_agency,2025,DSNY,Department of Sanitation,Satisfaction Response,17656,0,0.0
+all,year_agency,2025,DSNY,Department of Sanitation,Dissatisfaction Reason,17656,9666,54.746262
+all,year_agency,2025,EDC,Economic Development Corporation,Unique Key,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Agency Acronym,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Agency Name,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Complaint Type,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Descriptor,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Borough,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Resolution Description,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Survey Year,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Survey Month,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Satisfaction Response,132,0,0.0
+all,year_agency,2025,EDC,Economic Development Corporation,Dissatisfaction Reason,132,3,2.272727
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Unique Key,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Agency Acronym,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Agency Name,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Complaint Type,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Descriptor,20007,16,0.079972
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Borough,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Resolution Description,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Survey Year,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Survey Month,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Satisfaction Response,20007,0,0.0
+all,year_agency,2025,HPD,Department of Housing Preservation and Development,Dissatisfaction Reason,20007,8079,40.380867
+all,year_agency,2025,NYPD,New York City Police Department,Unique Key,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Agency Acronym,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Agency Name,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Complaint Type,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Descriptor,83833,2288,2.729236
+all,year_agency,2025,NYPD,New York City Police Department,Borough,83833,190,0.226641
+all,year_agency,2025,NYPD,New York City Police Department,Resolution Description,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Survey Year,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Survey Month,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Satisfaction Response,83833,0,0.0
+all,year_agency,2025,NYPD,New York City Police Department,Dissatisfaction Reason,83833,23219,27.69673
+all,year_agency,2025,NYPD,nyc311-prd,Unique Key,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Agency Acronym,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Agency Name,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Complaint Type,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Descriptor,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Borough,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Resolution Description,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Survey Year,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Survey Month,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Satisfaction Response,1,0,0.0
+all,year_agency,2025,NYPD,nyc311-prd,Dissatisfaction Reason,1,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Unique Key,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Agency Acronym,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Agency Name,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Complaint Type,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Descriptor,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Borough,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Resolution Description,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Survey Year,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Survey Month,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Satisfaction Response,23,0,0.0
+all,year_agency,2025,OOS,Office of the Sheriff,Dissatisfaction Reason,23,13,56.521739
+all,year_agency,2025,OTI,Office of Technology and Innovation,Unique Key,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Agency Acronym,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Agency Name,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Complaint Type,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Descriptor,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Borough,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Resolution Description,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Survey Year,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Survey Month,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Satisfaction Response,118,0,0.0
+all,year_agency,2025,OTI,Office of Technology and Innovation,Dissatisfaction Reason,118,65,55.084746
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Unique Key,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Agency Acronym,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Agency Name,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Complaint Type,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Descriptor,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Borough,948,38,4.008439
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Resolution Description,948,16,1.687764
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Survey Year,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Survey Month,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Satisfaction Response,948,0,0.0
+all,year_agency,2025,TLC,Taxi and Limousine Commission,Dissatisfaction Reason,948,522,55.063291
+all,year_agency,2026,,,Unique Key,1,0,0.0
+all,year_agency,2026,,,Agency Acronym,1,1,100.0
+all,year_agency,2026,,,Agency Name,1,1,100.0
+all,year_agency,2026,,,Complaint Type,1,0,0.0
+all,year_agency,2026,,,Descriptor,1,0,0.0
+all,year_agency,2026,,,Borough,1,0,0.0
+all,year_agency,2026,,,Resolution Description,1,0,0.0
+all,year_agency,2026,,,Survey Year,1,0,0.0
+all,year_agency,2026,,,Survey Month,1,0,0.0
+all,year_agency,2026,,,Satisfaction Response,1,0,0.0
+all,year_agency,2026,,,Dissatisfaction Reason,1,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Unique Key,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Agency Acronym,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Agency Name,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Complaint Type,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Descriptor,685,24,3.50365
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Borough,685,7,1.021898
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Resolution Description,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Survey Year,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Survey Month,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Satisfaction Response,685,0,0.0
+all,year_agency,2026,DCWP,Department of Consumer and Worker Protection,Dissatisfaction Reason,685,223,32.554745
+all,year_agency,2026,DEP,Department of Environmental Protection,Unique Key,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Agency Acronym,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Agency Name,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Complaint Type,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Descriptor,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Borough,9250,2,0.021622
+all,year_agency,2026,DEP,Department of Environmental Protection,Resolution Description,9250,42,0.454054
+all,year_agency,2026,DEP,Department of Environmental Protection,Survey Year,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Survey Month,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Satisfaction Response,9250,0,0.0
+all,year_agency,2026,DEP,Department of Environmental Protection,Dissatisfaction Reason,9250,3520,38.054054
+all,year_agency,2026,DFTA,Department for the Aging,Unique Key,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Agency Acronym,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Agency Name,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Complaint Type,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Descriptor,9,9,100.0
+all,year_agency,2026,DFTA,Department for the Aging,Borough,9,1,11.111111
+all,year_agency,2026,DFTA,Department for the Aging,Resolution Description,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Survey Year,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Survey Month,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Satisfaction Response,9,0,0.0
+all,year_agency,2026,DFTA,Department for the Aging,Dissatisfaction Reason,9,4,44.444444
+all,year_agency,2026,DHS,Department of Homeless Services,Unique Key,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Agency Acronym,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Agency Name,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Complaint Type,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Descriptor,1538,574,37.321196
+all,year_agency,2026,DHS,Department of Homeless Services,Borough,1538,136,8.842653
+all,year_agency,2026,DHS,Department of Homeless Services,Resolution Description,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Survey Year,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Survey Month,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Satisfaction Response,1538,0,0.0
+all,year_agency,2026,DHS,Department of Homeless Services,Dissatisfaction Reason,1538,428,27.828349
+all,year_agency,2026,DOB,Department of Buildings,Unique Key,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Agency Acronym,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Agency Name,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Complaint Type,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Descriptor,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Borough,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Resolution Description,3191,24,0.752115
+all,year_agency,2026,DOB,Department of Buildings,Survey Year,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Survey Month,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Satisfaction Response,3191,0,0.0
+all,year_agency,2026,DOB,Department of Buildings,Dissatisfaction Reason,3191,897,28.11031
+all,year_agency,2026,DOE,Department of Education,Unique Key,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Agency Acronym,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Agency Name,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Complaint Type,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Descriptor,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Borough,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Resolution Description,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Survey Year,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Survey Month,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Satisfaction Response,44,0,0.0
+all,year_agency,2026,DOE,Department of Education,Dissatisfaction Reason,44,14,31.818182
+all,year_agency,2026,DOF,Department of Finance,Unique Key,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Agency Acronym,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Agency Name,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Complaint Type,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Descriptor,3485,1173,33.658537
+all,year_agency,2026,DOF,Department of Finance,Borough,3485,1259,36.126255
+all,year_agency,2026,DOF,Department of Finance,Resolution Description,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Survey Year,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Survey Month,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Satisfaction Response,3485,0,0.0
+all,year_agency,2026,DOF,Department of Finance,Dissatisfaction Reason,3485,2799,80.315638
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Unique Key,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Agency Acronym,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Agency Name,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Complaint Type,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Descriptor,2118,32,1.510859
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Borough,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Resolution Description,2118,1,0.047214
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Survey Year,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Survey Month,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Satisfaction Response,2118,0,0.0
+all,year_agency,2026,DOHMH,Department of Health and Mental Hygiene,Dissatisfaction Reason,2118,687,32.436261
+all,year_agency,2026,DORIS,Department of Records and Information Services,Unique Key,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Agency Acronym,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Agency Name,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Complaint Type,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Descriptor,1,1,100.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Borough,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Resolution Description,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Survey Year,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Survey Month,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Satisfaction Response,1,0,0.0
+all,year_agency,2026,DORIS,Department of Records and Information Services,Dissatisfaction Reason,1,1,100.0
+all,year_agency,2026,DOT,Department of Transportation,Unique Key,5425,0,0.0
+all,year_agency,2026,DOT,Department of Transportation,Agency Acronym,5425,0,0.0
+all,year_agency,2026,DOT,Department of Transportation,Agency Name,5425,0,0.0
+all,year_agency,2026,DOT,Department of Transportation,Complaint Type,5425,0,0.0
+all,year_agency,2026,DOT,Department of Transportation,Descriptor,5425,212,3.907834
+all,year_agency,2026,DOT,Department of Transportation,Borough,5425,395,7.281106
+all,year_agency,2026,DOT,Department of Transportation,Resolution Description,5425,1,0.018433
+all,year_agency,2026,DOT,Department of Transportation,Survey Year,5425,0,0.0
+all,year_agency,2026,DOT,Department of Transportation,Survey Month,5425,0,0.0
+all,year_agency,2026,DOT,Department of Transportation,Satisfaction Response,5425,0,0.0
+all,year_agency,2026,DOT,Department of Transportation,Dissatisfaction Reason,5425,2754,50.764977
+all,year_agency,2026,DPR,Department of Parks and Recreation,Unique Key,5981,0,0.0
+all,year_agency,2026,DPR,Department of Parks and Recreation,Agency Acronym,5981,0,0.0
+all,year_agency,2026,DPR,Department of Parks and Recreation,Agency Name,5981,0,0.0
+all,year_agency,2026,DPR,Department of Parks and Recreation,Complaint Type,5981,0,0.0
+all,year_agency,2026,DPR,Department of Parks and Recreation,Descriptor,5981,33,0.551747
+all,year_agency,2026,DPR,Department of Parks and Recreation,Borough,5981,18,0.300953
+all,year_agency,2026,DPR,Department of Parks and Recreation,Resolution Description,5981,1,0.01672
+all,year_agency,2026,DPR,Department of Parks and Recreation,Survey Year,5981,0,0.0
+all,year_agency,2026,DPR,Department of Parks and Recreation,Survey Month,5981,0,0.0
+all,year_agency,2026,DPR,Department of Parks and Recreation,Satisfaction Response,5981,0,0.0
+all,year_agency,2026,DPR,Department of Parks and Recreation,Dissatisfaction Reason,5981,2355,39.374687
+all,year_agency,2026,DPR,nyc311-prd,Unique Key,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Agency Acronym,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Agency Name,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Complaint Type,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Descriptor,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Borough,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Resolution Description,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Survey Year,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Survey Month,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Satisfaction Response,1,0,0.0
+all,year_agency,2026,DPR,nyc311-prd,Dissatisfaction Reason,1,1,100.0
+all,year_agency,2026,DSNY,Department of Sanitation,Unique Key,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Agency Acronym,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Agency Name,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Complaint Type,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Descriptor,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Borough,15487,62,0.400336
+all,year_agency,2026,DSNY,Department of Sanitation,Resolution Description,15487,32,0.206625
+all,year_agency,2026,DSNY,Department of Sanitation,Survey Year,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Survey Month,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Satisfaction Response,15487,0,0.0
+all,year_agency,2026,DSNY,Department of Sanitation,Dissatisfaction Reason,15487,8326,53.761219
+all,year_agency,2026,EDC,Economic Development Corporation,Unique Key,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Agency Acronym,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Agency Name,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Complaint Type,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Descriptor,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Borough,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Resolution Description,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Survey Year,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Survey Month,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Satisfaction Response,197,0,0.0
+all,year_agency,2026,EDC,Economic Development Corporation,Dissatisfaction Reason,197,2,1.015228
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Unique Key,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Agency Acronym,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Agency Name,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Complaint Type,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Descriptor,22636,12,0.053013
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Borough,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Resolution Description,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Survey Year,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Survey Month,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Satisfaction Response,22636,0,0.0
+all,year_agency,2026,HPD,Department of Housing Preservation and Development,Dissatisfaction Reason,22636,9059,40.020322
+all,year_agency,2026,NYPD,New York City Police Department,Unique Key,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Agency Acronym,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Agency Name,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Complaint Type,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Descriptor,65710,1603,2.439507
+all,year_agency,2026,NYPD,New York City Police Department,Borough,65710,133,0.202405
+all,year_agency,2026,NYPD,New York City Police Department,Resolution Description,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Survey Year,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Survey Month,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Satisfaction Response,65710,0,0.0
+all,year_agency,2026,NYPD,New York City Police Department,Dissatisfaction Reason,65710,16389,24.941409
+all,year_agency,2026,OOS,Office of the Sheriff,Unique Key,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Agency Acronym,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Agency Name,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Complaint Type,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Descriptor,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Borough,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Resolution Description,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Survey Year,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Survey Month,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Satisfaction Response,66,0,0.0
+all,year_agency,2026,OOS,Office of the Sheriff,Dissatisfaction Reason,66,39,59.090909
+all,year_agency,2026,OTI,Office of Technology and Innovation,Unique Key,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Agency Acronym,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Agency Name,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Complaint Type,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Descriptor,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Borough,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Resolution Description,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Survey Year,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Survey Month,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Satisfaction Response,97,0,0.0
+all,year_agency,2026,OTI,Office of Technology and Innovation,Dissatisfaction Reason,97,56,57.731959
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Unique Key,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Agency Acronym,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Agency Name,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Complaint Type,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Descriptor,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Borough,1414,27,1.909477
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Resolution Description,1414,47,3.323904
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Survey Year,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Survey Month,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Satisfaction Response,1414,0,0.0
+all,year_agency,2026,TLC,Taxi and Limousine Commission,Dissatisfaction Reason,1414,1076,76.096181
+full DEP,agency,,DEP,,Unique Key,8,0,0.0
+full DEP,agency,,DEP,,Agency Acronym,8,0,0.0
+full DEP,agency,,DEP,,Agency Name,8,8,100.0
+full DEP,agency,,DEP,,Complaint Type,8,0,0.0
+full DEP,agency,,DEP,,Descriptor,8,0,0.0
+full DEP,agency,,DEP,,Borough,8,0,0.0
+full DEP,agency,,DEP,,Resolution Description,8,8,100.0
+full DEP,agency,,DEP,,Survey Year,8,0,0.0
+full DEP,agency,,DEP,,Survey Month,8,0,0.0
+full DEP,agency,,DEP,,Satisfaction Response,8,0,0.0
+full DEP,agency,,DEP,,Dissatisfaction Reason,8,5,62.5
+full DEP,agency,,DEP,Department of Environmental Protection,Unique Key,41500,0,0.0
+full DEP,agency,,DEP,Department of Environmental Protection,Agency Acronym,41500,0,0.0
+full DEP,agency,,DEP,Department of Environmental Protection,Agency Name,41500,0,0.0
+full DEP,agency,,DEP,Department of Environmental Protection,Complaint Type,41500,0,0.0
+full DEP,agency,,DEP,Department of Environmental Protection,Descriptor,41500,13,0.031325
+full DEP,agency,,DEP,Department of Environmental Protection,Borough,41500,21,0.050602
+full DEP,agency,,DEP,Department of Environmental Protection,Resolution Description,41500,1322,3.185542
+full DEP,agency,,DEP,Department of Environmental Protection,Survey Year,41500,0,0.0
+full DEP,agency,,DEP,Department of Environmental Protection,Survey Month,41500,0,0.0
+full DEP,agency,,DEP,Department of Environmental Protection,Satisfaction Response,41500,0,0.0
+full DEP,agency,,DEP,Department of Environmental Protection,Dissatisfaction Reason,41500,16731,40.315663
+full DEP,overall,,,,Unique Key,41508,0,0.0
+full DEP,overall,,,,Agency Acronym,41508,0,0.0
+full DEP,overall,,,,Agency Name,41508,8,0.019273
+full DEP,overall,,,,Complaint Type,41508,0,0.0
+full DEP,overall,,,,Descriptor,41508,13,0.031319
+full DEP,overall,,,,Borough,41508,21,0.050593
+full DEP,overall,,,,Resolution Description,41508,1330,3.204202
+full DEP,overall,,,,Survey Year,41508,0,0.0
+full DEP,overall,,,,Survey Month,41508,0,0.0
+full DEP,overall,,,,Satisfaction Response,41508,0,0.0
+full DEP,overall,,,,Dissatisfaction Reason,41508,16736,40.319938
+full DEP,year,2022,,,Unique Key,2840,0,0.0
+full DEP,year,2022,,,Agency Acronym,2840,0,0.0
+full DEP,year,2022,,,Agency Name,2840,0,0.0
+full DEP,year,2022,,,Complaint Type,2840,0,0.0
+full DEP,year,2022,,,Descriptor,2840,1,0.035211
+full DEP,year,2022,,,Borough,2840,3,0.105634
+full DEP,year,2022,,,Resolution Description,2840,17,0.598592
+full DEP,year,2022,,,Survey Year,2840,0,0.0
+full DEP,year,2022,,,Survey Month,2840,0,0.0
+full DEP,year,2022,,,Satisfaction Response,2840,0,0.0
+full DEP,year,2022,,,Dissatisfaction Reason,2840,1082,38.098592
+full DEP,year,2023,,,Unique Key,8492,0,0.0
+full DEP,year,2023,,,Agency Acronym,8492,0,0.0
+full DEP,year,2023,,,Agency Name,8492,8,0.094206
+full DEP,year,2023,,,Complaint Type,8492,0,0.0
+full DEP,year,2023,,,Descriptor,8492,2,0.023552
+full DEP,year,2023,,,Borough,8492,7,0.082431
+full DEP,year,2023,,,Resolution Description,8492,241,2.837965
+full DEP,year,2023,,,Survey Year,8492,0,0.0
+full DEP,year,2023,,,Survey Month,8492,0,0.0
+full DEP,year,2023,,,Satisfaction Response,8492,0,0.0
+full DEP,year,2023,,,Dissatisfaction Reason,8492,3399,40.025907
+full DEP,year,2024,,,Unique Key,10594,0,0.0
+full DEP,year,2024,,,Agency Acronym,10594,0,0.0
+full DEP,year,2024,,,Agency Name,10594,0,0.0
+full DEP,year,2024,,,Complaint Type,10594,0,0.0
+full DEP,year,2024,,,Descriptor,10594,7,0.066075
+full DEP,year,2024,,,Borough,10594,6,0.056636
+full DEP,year,2024,,,Resolution Description,10594,976,9.212762
+full DEP,year,2024,,,Survey Year,10594,0,0.0
+full DEP,year,2024,,,Survey Month,10594,0,0.0
+full DEP,year,2024,,,Satisfaction Response,10594,0,0.0
+full DEP,year,2024,,,Dissatisfaction Reason,10594,4228,39.909383
+full DEP,year,2025,,,Unique Key,10332,0,0.0
+full DEP,year,2025,,,Agency Acronym,10332,0,0.0
+full DEP,year,2025,,,Agency Name,10332,0,0.0
+full DEP,year,2025,,,Complaint Type,10332,0,0.0
+full DEP,year,2025,,,Descriptor,10332,3,0.029036
+full DEP,year,2025,,,Borough,10332,3,0.029036
+full DEP,year,2025,,,Resolution Description,10332,54,0.522648
+full DEP,year,2025,,,Survey Year,10332,0,0.0
+full DEP,year,2025,,,Survey Month,10332,0,0.0
+full DEP,year,2025,,,Satisfaction Response,10332,0,0.0
+full DEP,year,2025,,,Dissatisfaction Reason,10332,4507,43.621758
+full DEP,year,2026,,,Unique Key,9250,0,0.0
+full DEP,year,2026,,,Agency Acronym,9250,0,0.0
+full DEP,year,2026,,,Agency Name,9250,0,0.0
+full DEP,year,2026,,,Complaint Type,9250,0,0.0
+full DEP,year,2026,,,Descriptor,9250,0,0.0
+full DEP,year,2026,,,Borough,9250,2,0.021622
+full DEP,year,2026,,,Resolution Description,9250,42,0.454054
+full DEP,year,2026,,,Survey Year,9250,0,0.0
+full DEP,year,2026,,,Survey Month,9250,0,0.0
+full DEP,year,2026,,,Satisfaction Response,9250,0,0.0
+full DEP,year,2026,,,Dissatisfaction Reason,9250,3520,38.054054
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Unique Key,2840,0,0.0
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Agency Acronym,2840,0,0.0
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Agency Name,2840,0,0.0
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Complaint Type,2840,0,0.0
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Descriptor,2840,1,0.035211
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Borough,2840,3,0.105634
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Resolution Description,2840,17,0.598592
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Survey Year,2840,0,0.0
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Survey Month,2840,0,0.0
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Satisfaction Response,2840,0,0.0
+full DEP,year_agency,2022,DEP,Department of Environmental Protection,Dissatisfaction Reason,2840,1082,38.098592
+full DEP,year_agency,2023,DEP,,Unique Key,8,0,0.0
+full DEP,year_agency,2023,DEP,,Agency Acronym,8,0,0.0
+full DEP,year_agency,2023,DEP,,Agency Name,8,8,100.0
+full DEP,year_agency,2023,DEP,,Complaint Type,8,0,0.0
+full DEP,year_agency,2023,DEP,,Descriptor,8,0,0.0
+full DEP,year_agency,2023,DEP,,Borough,8,0,0.0
+full DEP,year_agency,2023,DEP,,Resolution Description,8,8,100.0
+full DEP,year_agency,2023,DEP,,Survey Year,8,0,0.0
+full DEP,year_agency,2023,DEP,,Survey Month,8,0,0.0
+full DEP,year_agency,2023,DEP,,Satisfaction Response,8,0,0.0
+full DEP,year_agency,2023,DEP,,Dissatisfaction Reason,8,5,62.5
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Unique Key,8484,0,0.0
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Agency Acronym,8484,0,0.0
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Agency Name,8484,0,0.0
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Complaint Type,8484,0,0.0
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Descriptor,8484,2,0.023574
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Borough,8484,7,0.082508
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Resolution Description,8484,233,2.746346
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Survey Year,8484,0,0.0
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Survey Month,8484,0,0.0
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Satisfaction Response,8484,0,0.0
+full DEP,year_agency,2023,DEP,Department of Environmental Protection,Dissatisfaction Reason,8484,3394,40.004715
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Unique Key,10594,0,0.0
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Agency Acronym,10594,0,0.0
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Agency Name,10594,0,0.0
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Complaint Type,10594,0,0.0
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Descriptor,10594,7,0.066075
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Borough,10594,6,0.056636
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Resolution Description,10594,976,9.212762
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Survey Year,10594,0,0.0
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Survey Month,10594,0,0.0
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Satisfaction Response,10594,0,0.0
+full DEP,year_agency,2024,DEP,Department of Environmental Protection,Dissatisfaction Reason,10594,4228,39.909383
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Unique Key,10332,0,0.0
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Agency Acronym,10332,0,0.0
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Agency Name,10332,0,0.0
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Complaint Type,10332,0,0.0
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Descriptor,10332,3,0.029036
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Borough,10332,3,0.029036
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Resolution Description,10332,54,0.522648
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Survey Year,10332,0,0.0
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Survey Month,10332,0,0.0
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Satisfaction Response,10332,0,0.0
+full DEP,year_agency,2025,DEP,Department of Environmental Protection,Dissatisfaction Reason,10332,4507,43.621758
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Unique Key,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Agency Acronym,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Agency Name,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Complaint Type,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Descriptor,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Borough,9250,2,0.021622
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Resolution Description,9250,42,0.454054
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Survey Year,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Survey Month,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Satisfaction Response,9250,0,0.0
+full DEP,year_agency,2026,DEP,Department of Environmental Protection,Dissatisfaction Reason,9250,3520,38.054054
+water/wastewater,agency,,DEP,,Unique Key,8,0,0.0
+water/wastewater,agency,,DEP,,Agency Acronym,8,0,0.0
+water/wastewater,agency,,DEP,,Agency Name,8,8,100.0
+water/wastewater,agency,,DEP,,Complaint Type,8,0,0.0
+water/wastewater,agency,,DEP,,Descriptor,8,0,0.0
+water/wastewater,agency,,DEP,,Borough,8,0,0.0
+water/wastewater,agency,,DEP,,Resolution Description,8,8,100.0
+water/wastewater,agency,,DEP,,Survey Year,8,0,0.0
+water/wastewater,agency,,DEP,,Survey Month,8,0,0.0
+water/wastewater,agency,,DEP,,Satisfaction Response,8,0,0.0
+water/wastewater,agency,,DEP,,Dissatisfaction Reason,8,5,62.5
+water/wastewater,agency,,DEP,Department of Environmental Protection,Unique Key,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Agency Acronym,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Agency Name,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Complaint Type,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Descriptor,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Borough,26692,20,0.074929
+water/wastewater,agency,,DEP,Department of Environmental Protection,Resolution Description,26692,813,3.045856
+water/wastewater,agency,,DEP,Department of Environmental Protection,Survey Year,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Survey Month,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Satisfaction Response,26692,0,0.0
+water/wastewater,agency,,DEP,Department of Environmental Protection,Dissatisfaction Reason,26692,13783,51.637195
+water/wastewater,overall,,,,Unique Key,26700,0,0.0
+water/wastewater,overall,,,,Agency Acronym,26700,0,0.0
+water/wastewater,overall,,,,Agency Name,26700,8,0.029963
+water/wastewater,overall,,,,Complaint Type,26700,0,0.0
+water/wastewater,overall,,,,Descriptor,26700,0,0.0
+water/wastewater,overall,,,,Borough,26700,20,0.074906
+water/wastewater,overall,,,,Resolution Description,26700,821,3.074906
+water/wastewater,overall,,,,Survey Year,26700,0,0.0
+water/wastewater,overall,,,,Survey Month,26700,0,0.0
+water/wastewater,overall,,,,Satisfaction Response,26700,0,0.0
+water/wastewater,overall,,,,Dissatisfaction Reason,26700,13788,51.640449
+water/wastewater,year,2022,,,Unique Key,1789,0,0.0
+water/wastewater,year,2022,,,Agency Acronym,1789,0,0.0
+water/wastewater,year,2022,,,Agency Name,1789,0,0.0
+water/wastewater,year,2022,,,Complaint Type,1789,0,0.0
+water/wastewater,year,2022,,,Descriptor,1789,0,0.0
+water/wastewater,year,2022,,,Borough,1789,3,0.167691
+water/wastewater,year,2022,,,Resolution Description,1789,1,0.055897
+water/wastewater,year,2022,,,Survey Year,1789,0,0.0
+water/wastewater,year,2022,,,Survey Month,1789,0,0.0
+water/wastewater,year,2022,,,Satisfaction Response,1789,0,0.0
+water/wastewater,year,2022,,,Dissatisfaction Reason,1789,878,49.077697
+water/wastewater,year,2023,,,Unique Key,5261,0,0.0
+water/wastewater,year,2023,,,Agency Acronym,5261,0,0.0
+water/wastewater,year,2023,,,Agency Name,5261,8,0.152062
+water/wastewater,year,2023,,,Complaint Type,5261,0,0.0
+water/wastewater,year,2023,,,Descriptor,5261,0,0.0
+water/wastewater,year,2023,,,Borough,5261,6,0.114047
+water/wastewater,year,2023,,,Resolution Description,5261,62,1.178483
+water/wastewater,year,2023,,,Survey Year,5261,0,0.0
+water/wastewater,year,2023,,,Survey Month,5261,0,0.0
+water/wastewater,year,2023,,,Satisfaction Response,5261,0,0.0
+water/wastewater,year,2023,,,Dissatisfaction Reason,5261,2739,52.062346
+water/wastewater,year,2024,,,Unique Key,6811,0,0.0
+water/wastewater,year,2024,,,Agency Acronym,6811,0,0.0
+water/wastewater,year,2024,,,Agency Name,6811,0,0.0
+water/wastewater,year,2024,,,Complaint Type,6811,0,0.0
+water/wastewater,year,2024,,,Descriptor,6811,0,0.0
+water/wastewater,year,2024,,,Borough,6811,6,0.088093
+water/wastewater,year,2024,,,Resolution Description,6811,696,10.218764
+water/wastewater,year,2024,,,Survey Year,6811,0,0.0
+water/wastewater,year,2024,,,Survey Month,6811,0,0.0
+water/wastewater,year,2024,,,Satisfaction Response,6811,0,0.0
+water/wastewater,year,2024,,,Dissatisfaction Reason,6811,3504,51.44619
+water/wastewater,year,2025,,,Unique Key,6743,0,0.0
+water/wastewater,year,2025,,,Agency Acronym,6743,0,0.0
+water/wastewater,year,2025,,,Agency Name,6743,0,0.0
+water/wastewater,year,2025,,,Complaint Type,6743,0,0.0
+water/wastewater,year,2025,,,Descriptor,6743,0,0.0
+water/wastewater,year,2025,,,Borough,6743,3,0.044491
+water/wastewater,year,2025,,,Resolution Description,6743,35,0.519057
+water/wastewater,year,2025,,,Survey Year,6743,0,0.0
+water/wastewater,year,2025,,,Survey Month,6743,0,0.0
+water/wastewater,year,2025,,,Satisfaction Response,6743,0,0.0
+water/wastewater,year,2025,,,Dissatisfaction Reason,6743,3759,55.7467
+water/wastewater,year,2026,,,Unique Key,6096,0,0.0
+water/wastewater,year,2026,,,Agency Acronym,6096,0,0.0
+water/wastewater,year,2026,,,Agency Name,6096,0,0.0
+water/wastewater,year,2026,,,Complaint Type,6096,0,0.0
+water/wastewater,year,2026,,,Descriptor,6096,0,0.0
+water/wastewater,year,2026,,,Borough,6096,2,0.032808
+water/wastewater,year,2026,,,Resolution Description,6096,27,0.442913
+water/wastewater,year,2026,,,Survey Year,6096,0,0.0
+water/wastewater,year,2026,,,Survey Month,6096,0,0.0
+water/wastewater,year,2026,,,Satisfaction Response,6096,0,0.0
+water/wastewater,year,2026,,,Dissatisfaction Reason,6096,2908,47.703412
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Unique Key,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Agency Acronym,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Agency Name,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Complaint Type,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Descriptor,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Borough,1789,3,0.167691
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Resolution Description,1789,1,0.055897
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Survey Year,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Survey Month,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Satisfaction Response,1789,0,0.0
+water/wastewater,year_agency,2022,DEP,Department of Environmental Protection,Dissatisfaction Reason,1789,878,49.077697
+water/wastewater,year_agency,2023,DEP,,Unique Key,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Agency Acronym,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Agency Name,8,8,100.0
+water/wastewater,year_agency,2023,DEP,,Complaint Type,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Descriptor,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Borough,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Resolution Description,8,8,100.0
+water/wastewater,year_agency,2023,DEP,,Survey Year,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Survey Month,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Satisfaction Response,8,0,0.0
+water/wastewater,year_agency,2023,DEP,,Dissatisfaction Reason,8,5,62.5
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Unique Key,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Agency Acronym,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Agency Name,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Complaint Type,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Descriptor,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Borough,5253,6,0.11422
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Resolution Description,5253,54,1.027984
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Survey Year,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Survey Month,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Satisfaction Response,5253,0,0.0
+water/wastewater,year_agency,2023,DEP,Department of Environmental Protection,Dissatisfaction Reason,5253,2734,52.04645
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Unique Key,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Agency Acronym,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Agency Name,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Complaint Type,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Descriptor,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Borough,6811,6,0.088093
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Resolution Description,6811,696,10.218764
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Survey Year,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Survey Month,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Satisfaction Response,6811,0,0.0
+water/wastewater,year_agency,2024,DEP,Department of Environmental Protection,Dissatisfaction Reason,6811,3504,51.44619
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Unique Key,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Agency Acronym,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Agency Name,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Complaint Type,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Descriptor,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Borough,6743,3,0.044491
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Resolution Description,6743,35,0.519057
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Survey Year,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Survey Month,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Satisfaction Response,6743,0,0.0
+water/wastewater,year_agency,2025,DEP,Department of Environmental Protection,Dissatisfaction Reason,6743,3759,55.7467
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Unique Key,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Agency Acronym,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Agency Name,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Complaint Type,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Descriptor,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Borough,6096,2,0.032808
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Resolution Description,6096,27,0.442913
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Survey Year,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Survey Month,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Satisfaction Response,6096,0,0.0
+water/wastewater,year_agency,2026,DEP,Department of Environmental Protection,Dissatisfaction Reason,6096,2908,47.703412

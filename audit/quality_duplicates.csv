@@ -1,0 +1,7 @@
+scope,comparison,records,distinct_rows,duplicate_groups,duplicate_excess,duplicate_excess_percent,duplicate_members,duplicate_members_percent
+all,all_columns,588662,588662,0,0,0.0,0,0.0
+all,excluding_Unique_Key,588662,264875,77992,323787,55.00389,401779,68.252919
+full DEP,all_columns,41508,41508,0,0,0.0,0,0.0
+full DEP,excluding_Unique_Key,41508,28308,6180,13200,31.801099,19380,46.689795
+water/wastewater,all_columns,26700,26700,0,0,0.0,0,0.0
+water/wastewater,excluding_Unique_Key,26700,17975,3890,8725,32.677903,12615,47.247191

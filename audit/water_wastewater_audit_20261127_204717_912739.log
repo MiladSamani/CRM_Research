@@ -1,0 +1,32 @@
+2026-11-27 20:47:17,912 | INFO | STAGE 0 - STEP 4B: APPROVED WATER/WASTEWATER AUDIT
+2026-11-27 20:47:17,915 | INFO | Approved scope recorded before scan: water_wastewater_scope.md | SHA-256=F0EC4B40E7ECAE7AC4BE473FF0E48639C92E85742447814453CDCF11A31B9A24
+2026-11-27 20:47:17,915 | INFO | Approval basis: student-reported supervisor authorization; not independently verified.
+2026-11-27 20:47:17,915 | INFO | Approved exact Complaint Type: 'Water Maintenance'
+2026-11-27 20:47:17,915 | INFO | Approved exact Complaint Type: 'Sewer Maintenance'
+2026-11-27 20:47:17,915 | INFO | Approved exact Complaint Type: 'Water Conservation'
+2026-11-27 20:47:17,915 | INFO | Approved exact Complaint Type: 'Water Quality'
+2026-11-27 20:47:17,916 | INFO | Approved exact Complaint Type: 'Waste Water Treatment Plant'
+2026-11-27 20:47:17,916 | INFO | Approved exact Complaint Type: 'Lead'
+2026-11-27 20:47:17,916 | INFO | Approved exact Complaint Type: 'Dry Weather Discharge'
+2026-11-27 20:47:18,110 | INFO | Snapshot, prior reports and Step 4A passing thresholds: PASS
+2026-11-27 20:47:20,212 | INFO | Input hashes, prior counts, group totals and source integrity: PASS
+2026-11-27 20:47:20,213 | INFO | full DEP | nonmissing satisfaction responses | threshold=5000 | observed=41508 | PASS
+2026-11-27 20:47:20,213 | INFO | full DEP | dissatisfied responses | threshold=500 | observed=24813 | PASS
+2026-11-27 20:47:20,213 | INFO | full DEP | consecutive calendar months with nonmissing target | threshold=36 | observed=51 | PASS
+2026-11-27 20:47:20,213 | INFO | water/wastewater | nonmissing satisfaction responses | threshold=5000 | observed=26700 | PASS
+2026-11-27 20:47:20,213 | INFO | water/wastewater | dissatisfied responses | threshold=500 | observed=12938 | PASS
+2026-11-27 20:47:20,213 | INFO | water/wastewater | consecutive calendar months with nonmissing target | threshold=36 | observed=51 | PASS
+2026-11-27 20:47:20,216 | INFO | Subset responses: 26700 | missing satisfaction: 0 | share of DEP: 64.324949%
+2026-11-27 20:47:20,216 | INFO | Subset target | raw_value='Strongly Agree' | count=8670
+2026-11-27 20:47:20,216 | INFO | Subset target | raw_value='Agree' | count=3454
+2026-11-27 20:47:20,216 | INFO | Subset target | raw_value='Neutral' | count=1638
+2026-11-27 20:47:20,217 | INFO | Subset target | raw_value='Disagree' | count=2420
+2026-11-27 20:47:20,217 | INFO | Subset target | raw_value='Strongly Disagree' | count=10518
+2026-11-27 20:47:20,217 | INFO | Subset target | raw_value='' | count=0
+2026-11-27 20:47:20,217 | INFO | Created: E:\Programming\CRM_Research\audit\step4_checks.csv
+2026-11-27 20:47:20,218 | INFO | Created: E:\Programming\CRM_Research\audit\water_wastewater_target_counts.csv
+2026-11-27 20:47:20,218 | INFO | Created: E:\Programming\CRM_Research\audit\water_wastewater_complaint_types.csv
+2026-11-27 20:47:20,218 | INFO | Created: E:\Programming\CRM_Research\audit\water_wastewater_temporal_coverage.csv
+2026-11-27 20:47:20,219 | INFO | Created: E:\Programming\CRM_Research\audit\water_wastewater_by_year_month_borough.csv
+2026-11-27 20:47:20,220 | INFO | Created: E:\Programming\CRM_Research\audit\water_wastewater_audit_notes.md
+2026-11-27 20:47:20,220 | INFO | STEP 4: PASS: Both scopes meet all three Step 4 thresholds. Review these outputs before Step 5.

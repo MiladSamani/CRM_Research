@@ -1,0 +1,346 @@
+level,Survey Year,Survey Month,Borough,count
+year,2022,,,2840
+year,2023,,,8492
+year,2024,,,10594
+year,2025,,,10332
+year,2026,,,9250
+month_of_year,,1,,3557
+month_of_year,,10,,4686
+month_of_year,,11,,3689
+month_of_year,,12,,3237
+month_of_year,,2,,2942
+month_of_year,,3,,3571
+month_of_year,,4,,3208
+month_of_year,,5,,3415
+month_of_year,,6,,3356
+month_of_year,,7,,3354
+month_of_year,,8,,3624
+month_of_year,,9,,2869
+borough,,,,21
+borough,,,BRONX,4803
+borough,,,BROOKLYN,11684
+borough,,,MANHATTAN,9219
+borough,,,QUEENS,12351
+borough,,,STATEN ISLAND,3430
+year_month,2022,10,,883
+year_month,2022,11,,843
+year_month,2022,12,,831
+year_month,2022,9,,283
+year_month,2023,1,,919
+year_month,2023,10,,830
+year_month,2023,11,,635
+year_month,2023,12,,769
+year_month,2023,2,,661
+year_month,2023,3,,841
+year_month,2023,4,,815
+year_month,2023,5,,1017
+year_month,2023,6,,807
+year_month,2023,7,,525
+year_month,2023,8,,596
+year_month,2023,9,,77
+year_month,2024,1,,861
+year_month,2024,10,,984
+year_month,2024,11,,1093
+year_month,2024,12,,882
+year_month,2024,2,,557
+year_month,2024,3,,941
+year_month,2024,4,,871
+year_month,2024,5,,765
+year_month,2024,6,,984
+year_month,2024,7,,984
+year_month,2024,8,,922
+year_month,2024,9,,750
+year_month,2025,1,,966
+year_month,2025,10,,1004
+year_month,2025,11,,1032
+year_month,2025,12,,755
+year_month,2025,2,,777
+year_month,2025,3,,842
+year_month,2025,4,,646
+year_month,2025,5,,705
+year_month,2025,6,,759
+year_month,2025,7,,1017
+year_month,2025,8,,937
+year_month,2025,9,,892
+year_month,2026,1,,811
+year_month,2026,10,,985
+year_month,2026,11,,86
+year_month,2026,2,,947
+year_month,2026,3,,947
+year_month,2026,4,,876
+year_month,2026,5,,928
+year_month,2026,6,,806
+year_month,2026,7,,828
+year_month,2026,8,,1169
+year_month,2026,9,,867
+year_month_borough,2022,10,,2
+year_month_borough,2022,10,BRONX,77
+year_month_borough,2022,10,BROOKLYN,223
+year_month_borough,2022,10,MANHATTAN,208
+year_month_borough,2022,10,QUEENS,303
+year_month_borough,2022,10,STATEN ISLAND,70
+year_month_borough,2022,11,BRONX,75
+year_month_borough,2022,11,BROOKLYN,240
+year_month_borough,2022,11,MANHATTAN,187
+year_month_borough,2022,11,QUEENS,280
+year_month_borough,2022,11,STATEN ISLAND,61
+year_month_borough,2022,12,BRONX,76
+year_month_borough,2022,12,BROOKLYN,216
+year_month_borough,2022,12,MANHATTAN,192
+year_month_borough,2022,12,QUEENS,269
+year_month_borough,2022,12,STATEN ISLAND,78
+year_month_borough,2022,9,,1
+year_month_borough,2022,9,BRONX,32
+year_month_borough,2022,9,BROOKLYN,71
+year_month_borough,2022,9,MANHATTAN,44
+year_month_borough,2022,9,QUEENS,124
+year_month_borough,2022,9,STATEN ISLAND,11
+year_month_borough,2023,1,BRONX,102
+year_month_borough,2023,1,BROOKLYN,293
+year_month_borough,2023,1,MANHATTAN,170
+year_month_borough,2023,1,QUEENS,263
+year_month_borough,2023,1,STATEN ISLAND,91
+year_month_borough,2023,10,,2
+year_month_borough,2023,10,BRONX,67
+year_month_borough,2023,10,BROOKLYN,276
+year_month_borough,2023,10,MANHATTAN,169
+year_month_borough,2023,10,QUEENS,248
+year_month_borough,2023,10,STATEN ISLAND,68
+year_month_borough,2023,11,,1
+year_month_borough,2023,11,BRONX,64
+year_month_borough,2023,11,BROOKLYN,168
+year_month_borough,2023,11,MANHATTAN,202
+year_month_borough,2023,11,QUEENS,162
+year_month_borough,2023,11,STATEN ISLAND,38
+year_month_borough,2023,12,,1
+year_month_borough,2023,12,BRONX,56
+year_month_borough,2023,12,BROOKLYN,229
+year_month_borough,2023,12,MANHATTAN,186
+year_month_borough,2023,12,QUEENS,237
+year_month_borough,2023,12,STATEN ISLAND,60
+year_month_borough,2023,2,BRONX,75
+year_month_borough,2023,2,BROOKLYN,162
+year_month_borough,2023,2,MANHATTAN,183
+year_month_borough,2023,2,QUEENS,196
+year_month_borough,2023,2,STATEN ISLAND,45
+year_month_borough,2023,3,BRONX,103
+year_month_borough,2023,3,BROOKLYN,215
+year_month_borough,2023,3,MANHATTAN,207
+year_month_borough,2023,3,QUEENS,265
+year_month_borough,2023,3,STATEN ISLAND,51
+year_month_borough,2023,4,,1
+year_month_borough,2023,4,BRONX,125
+year_month_borough,2023,4,BROOKLYN,224
+year_month_borough,2023,4,MANHATTAN,185
+year_month_borough,2023,4,QUEENS,227
+year_month_borough,2023,4,STATEN ISLAND,53
+year_month_borough,2023,5,,1
+year_month_borough,2023,5,BRONX,115
+year_month_borough,2023,5,BROOKLYN,313
+year_month_borough,2023,5,MANHATTAN,181
+year_month_borough,2023,5,QUEENS,314
+year_month_borough,2023,5,STATEN ISLAND,93
+year_month_borough,2023,6,BRONX,98
+year_month_borough,2023,6,BROOKLYN,233
+year_month_borough,2023,6,MANHATTAN,194
+year_month_borough,2023,6,QUEENS,224
+year_month_borough,2023,6,STATEN ISLAND,58
+year_month_borough,2023,7,,1
+year_month_borough,2023,7,BRONX,102
+year_month_borough,2023,7,BROOKLYN,137
+year_month_borough,2023,7,MANHATTAN,113
+year_month_borough,2023,7,QUEENS,138
+year_month_borough,2023,7,STATEN ISLAND,34
+year_month_borough,2023,8,BRONX,105
+year_month_borough,2023,8,BROOKLYN,145
+year_month_borough,2023,8,MANHATTAN,89
+year_month_borough,2023,8,QUEENS,210
+year_month_borough,2023,8,STATEN ISLAND,47
+year_month_borough,2023,9,BRONX,17
+year_month_borough,2023,9,BROOKLYN,21
+year_month_borough,2023,9,MANHATTAN,10
+year_month_borough,2023,9,QUEENS,25
+year_month_borough,2023,9,STATEN ISLAND,4
+year_month_borough,2024,1,BRONX,75
+year_month_borough,2024,1,BROOKLYN,270
+year_month_borough,2024,1,MANHATTAN,157
+year_month_borough,2024,1,QUEENS,274
+year_month_borough,2024,1,STATEN ISLAND,85
+year_month_borough,2024,10,BRONX,102
+year_month_borough,2024,10,BROOKLYN,258
+year_month_borough,2024,10,MANHATTAN,244
+year_month_borough,2024,10,QUEENS,307
+year_month_borough,2024,10,STATEN ISLAND,73
+year_month_borough,2024,11,BRONX,131
+year_month_borough,2024,11,BROOKLYN,324
+year_month_borough,2024,11,MANHATTAN,201
+year_month_borough,2024,11,QUEENS,295
+year_month_borough,2024,11,STATEN ISLAND,142
+year_month_borough,2024,12,BRONX,108
+year_month_borough,2024,12,BROOKLYN,289
+year_month_borough,2024,12,MANHATTAN,153
+year_month_borough,2024,12,QUEENS,259
+year_month_borough,2024,12,STATEN ISLAND,73
+year_month_borough,2024,2,,2
+year_month_borough,2024,2,BRONX,46
+year_month_borough,2024,2,BROOKLYN,192
+year_month_borough,2024,2,MANHATTAN,119
+year_month_borough,2024,2,QUEENS,162
+year_month_borough,2024,2,STATEN ISLAND,36
+year_month_borough,2024,3,,1
+year_month_borough,2024,3,BRONX,93
+year_month_borough,2024,3,BROOKLYN,243
+year_month_borough,2024,3,MANHATTAN,205
+year_month_borough,2024,3,QUEENS,291
+year_month_borough,2024,3,STATEN ISLAND,108
+year_month_borough,2024,4,BRONX,77
+year_month_borough,2024,4,BROOKLYN,238
+year_month_borough,2024,4,MANHATTAN,205
+year_month_borough,2024,4,QUEENS,253
+year_month_borough,2024,4,STATEN ISLAND,98
+year_month_borough,2024,5,BRONX,92
+year_month_borough,2024,5,BROOKLYN,231
+year_month_borough,2024,5,MANHATTAN,187
+year_month_borough,2024,5,QUEENS,194
+year_month_borough,2024,5,STATEN ISLAND,61
+year_month_borough,2024,6,,1
+year_month_borough,2024,6,BRONX,120
+year_month_borough,2024,6,BROOKLYN,269
+year_month_borough,2024,6,MANHATTAN,187
+year_month_borough,2024,6,QUEENS,320
+year_month_borough,2024,6,STATEN ISLAND,87
+year_month_borough,2024,7,BRONX,216
+year_month_borough,2024,7,BROOKLYN,239
+year_month_borough,2024,7,MANHATTAN,194
+year_month_borough,2024,7,QUEENS,266
+year_month_borough,2024,7,STATEN ISLAND,69
+year_month_borough,2024,8,,2
+year_month_borough,2024,8,BRONX,188
+year_month_borough,2024,8,BROOKLYN,256
+year_month_borough,2024,8,MANHATTAN,192
+year_month_borough,2024,8,QUEENS,230
+year_month_borough,2024,8,STATEN ISLAND,54
+year_month_borough,2024,9,BRONX,83
+year_month_borough,2024,9,BROOKLYN,206
+year_month_borough,2024,9,MANHATTAN,224
+year_month_borough,2024,9,QUEENS,189
+year_month_borough,2024,9,STATEN ISLAND,48
+year_month_borough,2025,1,BRONX,82
+year_month_borough,2025,1,BROOKLYN,293
+year_month_borough,2025,1,MANHATTAN,205
+year_month_borough,2025,1,QUEENS,282
+year_month_borough,2025,1,STATEN ISLAND,104
+year_month_borough,2025,10,BRONX,110
+year_month_borough,2025,10,BROOKLYN,267
+year_month_borough,2025,10,MANHATTAN,338
+year_month_borough,2025,10,QUEENS,222
+year_month_borough,2025,10,STATEN ISLAND,67
+year_month_borough,2025,11,,1
+year_month_borough,2025,11,BRONX,70
+year_month_borough,2025,11,BROOKLYN,318
+year_month_borough,2025,11,MANHATTAN,232
+year_month_borough,2025,11,QUEENS,308
+year_month_borough,2025,11,STATEN ISLAND,103
+year_month_borough,2025,12,BRONX,67
+year_month_borough,2025,12,BROOKLYN,202
+year_month_borough,2025,12,MANHATTAN,189
+year_month_borough,2025,12,QUEENS,206
+year_month_borough,2025,12,STATEN ISLAND,91
+year_month_borough,2025,2,,1
+year_month_borough,2025,2,BRONX,81
+year_month_borough,2025,2,BROOKLYN,219
+year_month_borough,2025,2,MANHATTAN,164
+year_month_borough,2025,2,QUEENS,238
+year_month_borough,2025,2,STATEN ISLAND,74
+year_month_borough,2025,3,BRONX,72
+year_month_borough,2025,3,BROOKLYN,213
+year_month_borough,2025,3,MANHATTAN,184
+year_month_borough,2025,3,QUEENS,305
+year_month_borough,2025,3,STATEN ISLAND,68
+year_month_borough,2025,4,BRONX,61
+year_month_borough,2025,4,BROOKLYN,197
+year_month_borough,2025,4,MANHATTAN,166
+year_month_borough,2025,4,QUEENS,179
+year_month_borough,2025,4,STATEN ISLAND,43
+year_month_borough,2025,5,BRONX,59
+year_month_borough,2025,5,BROOKLYN,187
+year_month_borough,2025,5,MANHATTAN,177
+year_month_borough,2025,5,QUEENS,215
+year_month_borough,2025,5,STATEN ISLAND,67
+year_month_borough,2025,6,,1
+year_month_borough,2025,6,BRONX,125
+year_month_borough,2025,6,BROOKLYN,185
+year_month_borough,2025,6,MANHATTAN,193
+year_month_borough,2025,6,QUEENS,194
+year_month_borough,2025,6,STATEN ISLAND,61
+year_month_borough,2025,7,BRONX,209
+year_month_borough,2025,7,BROOKLYN,266
+year_month_borough,2025,7,MANHATTAN,216
+year_month_borough,2025,7,QUEENS,273
+year_month_borough,2025,7,STATEN ISLAND,53
+year_month_borough,2025,8,BRONX,161
+year_month_borough,2025,8,BROOKLYN,256
+year_month_borough,2025,8,MANHATTAN,179
+year_month_borough,2025,8,QUEENS,276
+year_month_borough,2025,8,STATEN ISLAND,65
+year_month_borough,2025,9,BRONX,103
+year_month_borough,2025,9,BROOKLYN,244
+year_month_borough,2025,9,MANHATTAN,190
+year_month_borough,2025,9,QUEENS,266
+year_month_borough,2025,9,STATEN ISLAND,89
+year_month_borough,2026,1,BRONX,72
+year_month_borough,2026,1,BROOKLYN,190
+year_month_borough,2026,1,MANHATTAN,164
+year_month_borough,2026,1,QUEENS,266
+year_month_borough,2026,1,STATEN ISLAND,119
+year_month_borough,2026,10,BRONX,110
+year_month_borough,2026,10,BROOKLYN,285
+year_month_borough,2026,10,MANHATTAN,286
+year_month_borough,2026,10,QUEENS,226
+year_month_borough,2026,10,STATEN ISLAND,78
+year_month_borough,2026,11,BRONX,12
+year_month_borough,2026,11,BROOKLYN,23
+year_month_borough,2026,11,MANHATTAN,26
+year_month_borough,2026,11,QUEENS,21
+year_month_borough,2026,11,STATEN ISLAND,4
+year_month_borough,2026,2,BRONX,81
+year_month_borough,2026,2,BROOKLYN,271
+year_month_borough,2026,2,MANHATTAN,140
+year_month_borough,2026,2,QUEENS,338
+year_month_borough,2026,2,STATEN ISLAND,117
+year_month_borough,2026,3,BRONX,80
+year_month_borough,2026,3,BROOKLYN,285
+year_month_borough,2026,3,MANHATTAN,214
+year_month_borough,2026,3,QUEENS,295
+year_month_borough,2026,3,STATEN ISLAND,73
+year_month_borough,2026,4,BRONX,72
+year_month_borough,2026,4,BROOKLYN,276
+year_month_borough,2026,4,MANHATTAN,202
+year_month_borough,2026,4,QUEENS,253
+year_month_borough,2026,4,STATEN ISLAND,73
+year_month_borough,2026,5,,2
+year_month_borough,2026,5,BRONX,89
+year_month_borough,2026,5,BROOKLYN,271
+year_month_borough,2026,5,MANHATTAN,195
+year_month_borough,2026,5,QUEENS,330
+year_month_borough,2026,5,STATEN ISLAND,41
+year_month_borough,2026,6,BRONX,103
+year_month_borough,2026,6,BROOKLYN,233
+year_month_borough,2026,6,MANHATTAN,178
+year_month_borough,2026,6,QUEENS,240
+year_month_borough,2026,6,STATEN ISLAND,52
+year_month_borough,2026,7,BRONX,125
+year_month_borough,2026,7,BROOKLYN,253
+year_month_borough,2026,7,MANHATTAN,170
+year_month_borough,2026,7,QUEENS,236
+year_month_borough,2026,7,STATEN ISLAND,44
+year_month_borough,2026,8,BRONX,127
+year_month_borough,2026,8,BROOKLYN,341
+year_month_borough,2026,8,MANHATTAN,235
+year_month_borough,2026,8,QUEENS,372
+year_month_borough,2026,8,STATEN ISLAND,94
+year_month_borough,2026,9,BRONX,112
+year_month_borough,2026,9,BROOKLYN,228
+year_month_borough,2026,9,MANHATTAN,188
+year_month_borough,2026,9,QUEENS,285
+year_month_borough,2026,9,STATEN ISLAND,54
