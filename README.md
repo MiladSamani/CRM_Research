@@ -60,3 +60,15 @@ No records modified or linked.
 Original Step 5 STOP remains in force.
 Amendment 1 has not been applied.
 
+
+
+### Task 2 Work 2 — Amendment 1 (retrospective)
+
+- Date: 2026-12-01
+- Work 2: PASS
+- Step 5: STOP ← عبور با اصلاحیه‌ی ۱
+- [Amendment 1](audit/amendment_1.md)
+- [Work 2 report](audit/task2_work2_report.md)
+- [Supervisor directive](audit/student_task2_works2to6.md)
+- [Work 1](audit/dup_key_structure.md), [Work 1C](audit/key_parts_structure.md)
+- Original audit preserved; no raw records changed.

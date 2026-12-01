@@ -192,3 +192,11 @@ Full exact description inventory: `quality_resolution_descriptions.csv`.
 - `audit/quality_resolution_candidates.csv`
 - `audit/quality_audit.md`
 - `audit/quality_audit_20261127_205136_518402.log`
+
+
+## Task 2 Work 2 — Amendment 1 (retrospective)
+
+- Date: 2026-12-01
+- Status: STOP ← عبور با اصلاحیه‌ی ۱
+- Original STOP and all numeric results preserved; see [Amendment 1](amendment_1.md).
+- No records removed; no sensitivity analysis executed.
