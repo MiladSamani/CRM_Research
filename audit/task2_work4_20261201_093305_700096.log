@@ -1,0 +1,6 @@
+2026-12-01 09:33:05,700 | INFO | TASK 2 WORK 4 | 2026-12-01T09:33:05.700096+01:00
+2026-12-01 09:33:05,700 | INFO | PREDECLARED: Use exact complaint_type_descriptor pairs from water_wastewater_complaint_types.csv only; ignore other independent aggregation levels for mapping.
+2026-12-01 09:33:05,700 | INFO | PREDECLARED: Families and ambiguity flags predeclared from names, not from counts, target, or dissatisfaction reason. No outcome table or modelling.
+2026-12-01 09:33:05,700 | INFO | PREDECLARED: Every pair must have exactly one approved-list proposed family and rationale; unknown or absent pairs are discrepancies, not silently mapped.
+2026-12-01 09:33:05,701 | INFO | PREDECLARED: Work 3 must be PASS. Mapping remains proposed until supervisor approval and SAP registration. No raw changes or linkage.
+2026-12-01 09:33:06,365 | INFO | WORK STATUS: PASS | report=E:\Programming\CRM_Research\audit\task2_work4_report.md

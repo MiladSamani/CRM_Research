@@ -82,3 +82,11 @@ Amendment 1 has not been applied.
 - [Counts](audit/water_wastewater_core_extended_counts.csv)
 - [Report](audit/task2_work3_report.md)
 - Scope v1.0 preserved; no raw records changed.
+
+
+### Task 2 Work 4 — Proposed descriptor families
+
+- Work 4: PASS (mapping completeness only); family assignment awaits supervisor approval and SAP.
+- [Proposed descriptor map](audit/descriptor_family_map.csv)
+- [Report](audit/task2_work4_report.md)
+- No satisfaction breakdown or raw record changes.
