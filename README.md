@@ -32,3 +32,31 @@ No records modified or deleted.
 Amendment 1 has not been applied.
 Work 2-5 are pending.
 
+
+### Work 1C - Two-part Unique Key structure
+
+- Date: 2026-12-01
+- Status: HOLD - awaiting supervisor review
+- Exact duplicate keys: 0
+- Malformed keys: 0
+- Both key parts: 8 digits
+- Unique part 1 values: 586748
+- Unique part 2 values: 588662
+- Repeated groups sharing either key part: 0%
+- Close part 1 groups: 0%
+- New 50% stop threshold: not triggered
+- Water/wastewater profiles with more than 50 rows: 11
+- Total rows in these profiles: 785
+
+Outputs:
+- audit/task2_01c_key_parts.py
+- audit/key_parts_structure.md
+- audit/key_parts_by_year.csv
+- audit/dup_groups_key_parts.csv
+- audit/top_water_profiles.csv
+- audit/task2_work1c_20261201_084958_555791.log
+
+No records modified or linked.
+Original Step 5 STOP remains in force.
+Amendment 1 has not been applied.
+
