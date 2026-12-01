@@ -72,3 +72,13 @@ Amendment 1 has not been applied.
 - [Supervisor directive](audit/student_task2_works2to6.md)
 - [Work 1](audit/dup_key_structure.md), [Work 1C](audit/key_parts_structure.md)
 - Original audit preserved; no raw records changed.
+
+
+### Task 2 Work 3 — Scope v1.1
+
+- Work 3: PASS
+- [Scope v1.1](audit/water_wastewater_scope_v1_1.md)
+- [Checks](audit/step4_checks_v1_1.csv)
+- [Counts](audit/water_wastewater_core_extended_counts.csv)
+- [Report](audit/task2_work3_report.md)
+- Scope v1.0 preserved; no raw records changed.

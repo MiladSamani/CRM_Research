@@ -1,0 +1,7 @@
+﻿scope,criterion,threshold,observed,result
+Core,nonmissing satisfaction responses,5000,23082,PASS
+Core,dissatisfied responses,500,12130,PASS
+Core,consecutive valid calendar months,36,49,PASS
+Extended,nonmissing satisfaction responses,5000,26700,PASS
+Extended,dissatisfied responses,500,12938,PASS
+Extended,consecutive valid calendar months,36,49,PASS

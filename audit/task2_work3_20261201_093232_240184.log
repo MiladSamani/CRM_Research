@@ -1,0 +1,19 @@
+2026-12-01 09:32:32,240 | INFO | TASK 2 WORK 3 | 2026-12-01T09:32:32.240184+01:00
+2026-12-01 09:32:32,240 | INFO | PREDECLARED: Exact Agency Acronym == DEP. Core: Water Maintenance, Sewer Maintenance, Water Quality.
+2026-12-01 09:32:32,241 | INFO | PREDECLARED: Extended: Water Maintenance, Sewer Maintenance, Water Quality, Water Conservation, Lead, Waste Water Treatment Plant, Dry Weather Discharge. All descriptors; Lead is a separate kit layer, not a complaint. Other water is a reporting layer only.
+2026-12-01 09:32:32,241 | INFO | PREDECLARED: Nonmissing = exact nonempty target; negative = Disagree or Strongly Disagree. Sensitivities registered, not executed.
+2026-12-01 09:32:32,360 | INFO | PREDECLARED: Thresholds per scope: 5000 nonmissing, 500 dissatisfied, 36 consecutive valid calendar months. A valid month has >=30 nonmissing; exclude 2022-09 and 2026-11 from coverage only.
+2026-12-01 09:32:32,361 | INFO | PREDECLARED: No satisfaction by Descriptor, complaint type, layer or family. Layer counts are total rows only. No raw changes, recoding, filtering export or linkage.
+2026-12-01 09:32:32,581 | INFO | Approved scope recorded before scan: water_wastewater_scope_v1_1.md | SHA-256=356FE400593EFC638DD41A451A45C2AE099831881987ABD12833D9A95DE7DC44
+2026-12-01 09:32:37,088 | INFO | Core | nonmissing satisfaction responses | threshold=5000 | observed=23082 | PASS
+2026-12-01 09:32:37,089 | INFO | Core | dissatisfied responses | threshold=500 | observed=12130 | PASS
+2026-12-01 09:32:37,090 | INFO | Core | consecutive valid calendar months | threshold=36 | observed=49 | PASS
+2026-12-01 09:32:37,091 | INFO | Extended | nonmissing satisfaction responses | threshold=5000 | observed=26700 | PASS
+2026-12-01 09:32:37,091 | INFO | Extended | dissatisfied responses | threshold=500 | observed=12938 | PASS
+2026-12-01 09:32:37,091 | INFO | Extended | consecutive valid calendar months | threshold=36 | observed=49 | PASS
+2026-12-01 09:32:37,092 | INFO | Agency identification: all_missing_agency_name=101
+2026-12-01 09:32:37,092 | INFO | Agency identification: dep_name_missing_code=0
+2026-12-01 09:32:37,092 | INFO | Agency identification: dep_name_other_nonempty_code=0
+2026-12-01 09:32:37,092 | INFO | Agency identification: dep_code_missing_name=8
+2026-12-01 09:32:37,093 | INFO | Agency identification: dep_code_other_nonempty_name=0
+2026-12-01 09:32:38,071 | INFO | WORK STATUS: PASS | report=E:\Programming\CRM_Research\audit\task2_work3_report.md
