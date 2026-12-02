@@ -1,0 +1,10 @@
+2026-12-02 20:10:00,151 | INFO | TASK 2 WORK 4C | 2026-12-02T20:10:00.151490+01:00
+2026-12-02 20:10:00,151 | INFO | PREDECLARED: Run only after supervisor approval; --supervisor-approved is the student confirmation. The supplied directive records approval of Work 4B and the new family decision.
+2026-12-02 20:10:00,152 | INFO | PREDECLARED: Read only name/count aggregate maps and supporting documentation; never open raw survey data, satisfaction, or dissatisfaction reason columns; no linkage or modelling.
+2026-12-02 20:10:00,152 | INFO | PREDECLARED: Freeze inputs: before/after SHA-256 must match except the authorized README append. Validate previous map logical hashes and exact approved volume counts.
+2026-12-02 20:10:00,152 | INFO | PREDECLARED: Expected: 46 unique exact complaint_type/descriptor pairs, positive integer counts summing to 26700, exactly one pair changed: Sewer Maintenance / Catch Basin Search (448).
+2026-12-02 20:10:00,152 | INFO | PREDECLARED: Copy v1.1 columns exactly, add family_v1_2 for every pair and supervisor_decision_note (blank except the selected pair). Only Catch Basin Search changes family, to the new independent family. Its changed flag becomes yes; its official_conflict stays unchanged (yes).
+2026-12-02 20:10:00,152 | INFO | PREDECLARED: Preserve every other prior field and changed flag. The inherited changed column still records prior changes; it is not a v1.1-to-v1.2 indicator. The new diff uses comparison of family_v1_1 and family_v1_2, not the inherited flag.
+2026-12-02 20:10:00,152 | INFO | PREDECLARED: Expected v1.2: drainage=5225, item retrieval=448, Other=114, all six remaining previous family counts unchanged; nine families total. Percent denominator 26700; count only.
+2026-12-02 20:10:00,152 | INFO | PREDECLARED: Stop on any schema/count/content/hash discrepancy or unauthorized change. Never overwrite existing outputs; Work 5 remains separate.
+2026-12-02 20:10:00,163 | INFO | WORK 4C STATUS: PASS | report=E:\Programming\CRM_Research\audit\task2_work4c_report.md

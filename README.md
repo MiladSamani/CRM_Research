@@ -101,3 +101,15 @@ Amendment 1 has not been applied.
 - [Changes](audit/family_map_diff_v1_0_to_v1_1.csv)
 - [Volumes only](audit/family_volume_v1_1.csv)
 - Official-definition flag(s) await supervisor decision. No family satisfaction tables or models before SAP. Work 5 is separate.
+
+
+### Task 2 Work 4C - Family map v1.2
+
+- Status: PASS
+- [Supervisor directive](audit/student_task2_work4C.md)
+- [Audit report](audit/task2_work4c_report.md)
+- Work 4B accepted. Catch Basin Search (448 responses) assigned to its own family before outcome analysis.
+- [Family map v1.2](audit/descriptor_family_map_v1_2.csv)
+- [v1.1 to v1.2 diff](audit/family_map_diff_v1_1_to_v1_2.csv)
+- [Family volumes only](audit/family_volume_v1_2.csv)
+- Prior maps preserved; Work 5 remains separate. No satisfaction tables or models before SAP.
