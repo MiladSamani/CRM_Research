@@ -90,3 +90,14 @@ Amendment 1 has not been applied.
 - [Proposed descriptor map](audit/descriptor_family_map.csv)
 - [Report](audit/task2_work4_report.md)
 - No satisfaction breakdown or raw record changes.
+
+
+### Task 2 Work 4B - Family map v1.1
+
+- Status: PASS
+- Supervisor directive: [Work 4B / Work 5](audit/student_task2_work4B_work5.md)
+- [Audit report](audit/task2_work4b_report.md)
+- [Family map v1.1](audit/descriptor_family_map_v1_1.csv)
+- [Changes](audit/family_map_diff_v1_0_to_v1_1.csv)
+- [Volumes only](audit/family_volume_v1_1.csv)
+- Official-definition flag(s) await supervisor decision. No family satisfaction tables or models before SAP. Work 5 is separate.
