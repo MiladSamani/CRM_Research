@@ -1,0 +1,9 @@
+﻿resolution_text,current_group,suggested_group,reason
+The Department of Environmental Protection has investigated this complaint and found that debris was obstructing the catch basin.,R4,R7,متن فقط وجود مانع را تأیید می‌کند و انجام پاک‌سازی یا اقدام اصلاحی را بیان نمی‌کند.
+"The Department of Environmental Protection has investigated this complaint. Upon investigation, a defect was found done.",R4,R7,عبارت found done نامفهوم است و انجام اقدام اصلاحی را با قطعیت بیان نمی‌کند.
+The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed and is attributed to a defective sewer.,R4,R7,خرابی شبکه تأیید شده است اما انجام تعمیر یا اقدام عملیاتی ذکر نشده است.
+"The Department of Environmental Protection has investigated this complaint. Surcharge conditions have been confirmed, due to either a pump station malfunction, high tides, water main break, or another issue.",R4,R7,علت احتمالی سرریز بیان شده است، نه اقدام اصلاحی انجام‌شده.
+The Department of Environmental Protection has investigated this complaint. The repair was referred to a contractor for further action.,R4,R3,ارجاع تعمیر به پیمانکار برای اقدام بعدی است و انجام تعمیر را اثبات نمی‌کند.
+"The Department of Environmental Protection closed all wastewater treatment plant doors, windows and hatches to prevent plant odors from escaping.",R7,R4,بستن درها و پنجره‌ها اقدام عملیاتی مشخص برای کنترل بو است.
+The Department of Environmental Protection determined that there was a mechanical equipment failure at the wastewater treatment plant. Repairs have been scheduled or completed.,R4,R7,زمان‌بندی یا تکمیل تعمیر دو حالت متفاوت‌اند و متن تکمیل اقدام را قطعی نمی‌کند.
+The Department of Environmental Protection checked all plant processes to ensure all equipment is running normally.,R7,R2,بررسی تجهیزات و عادی بودن عملکرد به بازدید بدون یافتن شرایط قابل رفع نزدیک‌تر است.

@@ -1,0 +1,28 @@
+2026-12-03 20:28:58,322 | INFO | TASK 2 WORK 4e | 2026-12-03T20:28:58.322488+01:00 | pandas=3.1.1
+2026-12-03 20:28:58,323 | INFO | PREDECLARED: Use only frozen Work 4D aggregate text counts and the supplied supervisor proposal, no raw survey or outcome fields. Proposal SHA-256 at receipt: E2A3DF5C7F38E327CC4B6F78F621372795073A8A3D6CE47B6AC14E99851D84EC
+2026-12-03 20:28:58,323 | INFO | PREDECLARED: Exact string lookup, no normalization, no keyword rules, no reassignment. The literal display label (خالی) represents an empty field only when category_kind=empty; any collision with an exact nonempty label stops.
+2026-12-03 20:28:58,324 | INFO | PREDECLARED: Each of 104 Extended texts must appear once in the proposal, each with a group; Core has 79 observed categories. Absent Core text means zero, not a missing value. Counts must match independently for every text in both scopes.
+2026-12-03 20:28:58,324 | INFO | PREDECLARED: Expected group totals fixed by directive; ambiguity flag بله means ambiguous, blank means not flagged. Expected Core ambiguous rows=1632. No ambiguity or group changes.
+2026-12-03 20:28:58,324 | INFO | PREDECLARED: Optional disagreements are fixed exact-text annotations from reading the proposal, not keyword-based classification. Counts use the original proposal only. No disagreement changes PASS unless an actual verification condition fails.
+2026-12-03 20:28:58,325 | INFO | PREDECLARED: PASS verifies counts only; map remains PROPOSED until supervisor approves and commits the locked version. No overwrite; append README only.
+2026-12-03 20:28:58,335 | INFO | READ audit/resolution_group_map_proposal.csv usecols=['resolution_text', 'proposed_group_code', 'proposed_group_name', 'ambiguous', 'core_count', 'extended_count']
+2026-12-03 20:28:58,343 | INFO | LOADED audit/resolution_group_map_proposal.csv columns=['resolution_text', 'proposed_group_code', 'proposed_group_name', 'ambiguous', 'core_count', 'extended_count'] rows=104
+2026-12-03 20:28:58,344 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-03 20:28:58,352 | INFO | READ audit/resolution_text_counts.csv usecols=['scope', 'resolution_text', 'category_kind', 'count']
+2026-12-03 20:28:58,354 | INFO | LOADED audit/resolution_text_counts.csv columns=['scope', 'resolution_text', 'category_kind', 'count'] rows=183
+2026-12-03 20:28:58,355 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-03 20:28:58,375 | INFO | All 104 exact Extended texts matched; 79 observed Core categories. Both scope counts matched for every text.
+2026-12-03 20:28:58,375 | INFO | Core total=23082; Extended total=26700.
+2026-12-03 20:28:58,375 | INFO | Ambiguous proposal text categories=8; ambiguous Core rows=1632.
+2026-12-03 20:28:58,376 | INFO | R1: Core=5893, Extended=5903
+2026-12-03 20:28:58,377 | INFO | R2: Core=8004, Extended=8108
+2026-12-03 20:28:58,377 | INFO | R3: Core=2150, Extended=2152
+2026-12-03 20:28:58,377 | INFO | R4: Core=5601, Extended=5740
+2026-12-03 20:28:58,377 | INFO | R5: Core=985, Extended=1022
+2026-12-03 20:28:58,377 | INFO | R6: Core=285, Extended=295
+2026-12-03 20:28:58,378 | INFO | R7: Core=89, Extended=874
+2026-12-03 20:28:58,378 | INFO | R8: Core=0, Extended=1785
+2026-12-03 20:28:58,378 | INFO | R9: Core=75, Extended=821
+2026-12-03 20:28:58,379 | INFO | Exact-text reviewer disagreements=8; no assignments changed.
+2026-12-03 20:28:58,379 | INFO | The proposal remains PROPOSED; PASS is numerical verification only. Supervisor alone locks/approves the mapping.
+2026-12-03 20:28:58,379 | INFO | WORK 4e STATUS: PASS | report=E:\Programming\CRM_Research\audit\task2_work4e_report.md

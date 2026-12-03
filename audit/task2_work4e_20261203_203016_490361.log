@@ -1,0 +1,9 @@
+2026-12-03 20:30:16,490 | INFO | TASK 2 WORK 4e | 2026-12-03T20:30:16.490361+01:00 | pandas=3.1.1
+2026-12-03 20:30:16,491 | INFO | PREDECLARED: Use only frozen Work 4D aggregate text counts and the supplied supervisor proposal, no raw survey or outcome fields. Proposal SHA-256 at receipt: E2A3DF5C7F38E327CC4B6F78F621372795073A8A3D6CE47B6AC14E99851D84EC
+2026-12-03 20:30:16,491 | INFO | PREDECLARED: Exact string lookup, no normalization, no keyword rules, no reassignment. The literal display label (خالی) represents an empty field only when category_kind=empty; any collision with an exact nonempty label stops.
+2026-12-03 20:30:16,521 | INFO | PREDECLARED: Each of 104 Extended texts must appear once in the proposal, each with a group; Core has 79 observed categories. Absent Core text means zero, not a missing value. Counts must match independently for every text in both scopes.
+2026-12-03 20:30:16,521 | INFO | PREDECLARED: Expected group totals fixed by directive; ambiguity flag بله means ambiguous, blank means not flagged. Expected Core ambiguous rows=1632. No ambiguity or group changes.
+2026-12-03 20:30:16,522 | INFO | PREDECLARED: Optional disagreements are fixed exact-text annotations from reading the proposal, not keyword-based classification. Counts use the original proposal only. No disagreement changes PASS unless an actual verification condition fails.
+2026-12-03 20:30:16,522 | INFO | PREDECLARED: PASS verifies counts only; map remains PROPOSED until supervisor approves and commits the locked version. No overwrite; append README only.
+2026-12-03 20:30:16,522 | ERROR | StopAudit: Existing output(s): do not overwrite or rerun.
+2026-12-03 20:30:16,531 | INFO | WORK 4e STATUS: STOP | report=E:\Programming\CRM_Research\audit\task2_work4e_STOP_20261203_203016_490361.md
