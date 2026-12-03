@@ -1,0 +1,26 @@
+2026-12-03 18:44:56,393 | INFO | TASK 2 WORK 4D | 2026-12-03T18:44:56.393362+01:00 | pandas=3.1.1
+2026-12-03 18:44:56,393 | INFO | PREDECLARED: Raw pandas.read_csv uses only the seven named usecols, dtype=str, keep_default_na=False, na_filter=False. Assert exact loaded columns and absence of forbidden fields; independently require the same even if Python assertions are disabled. Hash raw bytes opaquely for integrity, never decode excluded values.
+2026-12-03 18:44:56,394 | INFO | PREDECLARED: Exact DEP acronym, three approved Core types and seven Extended types; all descriptors and all 51 snapshot months, including the two incomplete boundary months. No satisfaction availability or validity filter.
+2026-12-03 18:44:56,394 | INFO | PREDECLARED: Assign family via exact (Complaint Type, Descriptor) lookup in the approved v1.2 aggregate map, in memory only. This is classification, not linkage with another dataset. No row-level output or raw alteration.
+2026-12-03 18:44:56,394 | INFO | PREDECLARED: Compare all 46 pair counts against the independent v1.0 inventory and verify v1.2 is exactly the approved single-family revision of v1.1. Verify nine family volumes and prior Work 3 monthly row counts using count columns only.
+2026-12-03 18:44:56,394 | INFO | PREDECLARED: Exact strings, including whitespace and literal N/A, remain separate; exact empty field displayed as (خالی). category_kind distinguishes empty, exact value, and other aggregate. Count distinct year-month pairs, not month numbers alone; count distinct v1.2 families.
+2026-12-03 18:44:56,395 | INFO | PREDECLARED: Top 40 Core resolution texts ranked by descending count, ties by ascending exact Unicode string. Empty eligible as a category. Remaining exact texts aggregated into one display row بقیه, not merged records. Wide count tables show all nine approved family columns, including zero columns outside Core, and row totals.
+2026-12-03 18:44:56,395 | INFO | PREDECLARED: Rare categories use strictly less than 10,20,30,50,100. Empty is one category if present. Thresholds nested, not additive. Report total categories and rows, rare and complementary counts, and empty rows; no threshold selected or category merged.
+2026-12-03 18:44:56,396 | INFO | PREDECLARED: If Work 5 monthly_counts.csv already exists, read only scope/calendar_month/response_count and reconcile Core/Extended, then reference it instead of creating a duplicate. Otherwise create year_month_by_scope_counts.csv for later reconciliation. Never run Work 5 here.
+2026-12-03 18:44:56,396 | INFO | PREDECLARED: Expected raw=588662, DEP=41508, Core=23082, Extended=26700, 46 exact pairs. Check every table margin, cross-tab family margins, rare+complement totals, and monthly scope margins. Stop on mismatch or forbidden loaded column. Never overwrite prior outputs; README append-only.
+2026-12-03 18:44:56,396 | INFO | PREDECLARED raw usecols: ['Agency Acronym', 'Complaint Type', 'Descriptor', 'Borough', 'Resolution Description', 'Survey Year', 'Survey Month']
+2026-12-03 18:44:56,646 | INFO | READ data/raw/311_resolution_satisfaction_survey.csv | usecols=['Agency Acronym', 'Complaint Type', 'Descriptor', 'Borough', 'Resolution Description', 'Survey Year', 'Survey Month']
+2026-12-03 18:44:57,295 | INFO | LOADED data/raw/311_resolution_satisfaction_survey.csv | columns=['Agency Acronym', 'Complaint Type', 'Descriptor', 'Borough', 'Resolution Description', 'Survey Year', 'Survey Month'] | rows=588662
+2026-12-03 18:44:57,295 | INFO | ASSERT PASS: exact allowed columns, no Satisfaction Response or Dissatisfaction Reason loaded
+2026-12-03 18:44:57,554 | INFO | READ audit/water_wastewater_core_extended_counts.csv | usecols=['level', 'scope', 'calendar_month', 'record_count']
+2026-12-03 18:44:57,556 | INFO | LOADED audit/water_wastewater_core_extended_counts.csv | columns=['level', 'scope', 'calendar_month', 'record_count'] | rows=110
+2026-12-03 18:44:57,556 | INFO | ASSERT PASS: exact allowed columns, no Satisfaction Response or Dissatisfaction Reason loaded
+2026-12-03 18:44:57,801 | INFO | - Core: rows=23082; resolution text categories=79 (empty rows=75); observed family categories=7; monthly rows sum=23082.
+2026-12-03 18:44:57,802 | INFO | - Extended: rows=26700; resolution text categories=104 (empty rows=821); observed family categories=9; monthly rows sum=26700.
+2026-12-03 18:44:57,802 | INFO | - Core resolution x family: 41 display rows, total=23082, remainder rows=191.
+2026-12-03 18:44:57,802 | INFO | - Core borough x family: 6 categories, total=23082.
+2026-12-03 18:44:57,802 | INFO | - Rare category report: 15 rows; each threshold row reconciles separately to 23082; rows must not be summed across thresholds.
+2026-12-03 18:44:57,803 | INFO | - 46 raw pair counts reconcile to v1.2 and independent inventory; all family and month margins verified.
+2026-12-03 18:44:57,803 | INFO | - Work 5 monthly output absent; separate count-only monthly file generated for subsequent reconciliation.
+2026-12-03 18:44:57,803 | INFO | - No outcomes loaded: raw usecols and loaded column assertion recorded in log. Prior monthly tables restricted to row-count columns only.
+2026-12-03 18:44:58,259 | INFO | WORK 4D STATUS: PASS | report=E:\Programming\CRM_Research\audit\task2_work4d_report.md

@@ -1,0 +1,16 @@
+﻿scope,column,threshold_lt,total_unique_categories,total_rows,empty_rows,rare_categories,rare_rows,nonrare_categories,nonrare_rows
+Core,Descriptor,10,36,23082,0,4,13,32,23069
+Core,Descriptor,20,36,23082,0,7,58,29,23024
+Core,Descriptor,30,36,23082,0,8,83,28,22999
+Core,Descriptor,50,36,23082,0,11,182,25,22900
+Core,Descriptor,100,36,23082,0,15,460,21,22622
+Core,Resolution Description,10,79,23082,75,33,115,46,22967
+Core,Resolution Description,20,79,23082,75,41,227,38,22855
+Core,Resolution Description,30,79,23082,75,46,338,33,22744
+Core,Resolution Description,50,79,23082,75,49,444,30,22638
+Core,Resolution Description,100,79,23082,75,55,872,24,22210
+Core,Borough,10,6,23082,19,0,0,6,23082
+Core,Borough,20,6,23082,19,1,19,5,23063
+Core,Borough,30,6,23082,19,1,19,5,23063
+Core,Borough,50,6,23082,19,1,19,5,23063
+Core,Borough,100,6,23082,19,1,19,5,23063

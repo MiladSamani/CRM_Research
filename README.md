@@ -113,3 +113,17 @@ Amendment 1 has not been applied.
 - [v1.1 to v1.2 diff](audit/family_map_diff_v1_1_to_v1_2.csv)
 - [Family volumes only](audit/family_volume_v1_2.csv)
 - Prior maps preserved; Work 5 remains separate. No satisfaction tables or models before SAP.
+
+
+### Task 2 Work 4D - Feature-only counts
+
+- Status: PASS
+- [Directive](audit/student_task2_work4D.md)
+- [Script](audit/task2_04d_feature_counts.py)
+- [Audit report](audit/task2_work4d_report.md)
+- [resolution_text_counts.csv](audit/resolution_text_counts.csv)
+- [resolution_by_family_counts.csv](audit/resolution_by_family_counts.csv)
+- [borough_by_family_counts.csv](audit/borough_by_family_counts.csv)
+- [rare_categories_report.csv](audit/rare_categories_report.csv)
+- [year_month_by_scope_counts.csv](audit/year_month_by_scope_counts.csv)
+- Work 5 remains separate. No threshold selected, no outcome analysis or record changes.
