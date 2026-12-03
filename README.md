@@ -137,3 +137,19 @@ Amendment 1 has not been applied.
 - audit/resolution_group_disagreements.csv
 - audit/task2_work4e_report.md
 - audit/task2_work4e_20261203_202858_322488.log
+
+
+### Task 2 Work 5 - Count-only temporal audit (updated directive)
+
+- Status: STOP
+- No outcome fields loaded; no split selected. Class presence pending SAP.
+- Core/Extended monthly counts: audit/year_month_by_scope_counts.csv (Work 4D, independently reconciled).
+- audit/monthly_counts.csv
+- audit/monthly_plot.png
+- audit/anomaly_2023_09.csv
+- audit/low_months.csv
+- audit/split_options.md
+- audit/resolution_missing_by_month.csv
+- audit/key_part2_serial_gaps.csv
+- audit/task2_work5_report.md
+- audit/task2_work5_20261203_202939_139693.log

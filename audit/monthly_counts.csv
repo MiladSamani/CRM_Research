@@ -1,0 +1,103 @@
+﻿scope,calendar_month,response_count,boundary_month,valid_month
+all,2022-09,3277,True,False
+all,2022-10,12180,False,True
+all,2022-11,10899,False,True
+all,2022-12,11581,False,True
+all,2023-01,12434,False,True
+all,2023-02,9746,False,True
+all,2023-03,11288,False,True
+all,2023-04,11239,False,True
+all,2023-05,11658,False,True
+all,2023-06,11599,False,True
+all,2023-07,6347,False,True
+all,2023-08,7224,False,True
+all,2023-09,893,False,True
+all,2023-10,9907,False,True
+all,2023-11,9525,False,True
+all,2023-12,10050,False,True
+all,2024-01,11864,False,True
+all,2024-02,8349,False,True
+all,2024-03,11313,False,True
+all,2024-04,10790,False,True
+all,2024-05,10287,False,True
+all,2024-06,14806,False,True
+all,2024-07,12681,False,True
+all,2024-08,11072,False,True
+all,2024-09,11694,False,True
+all,2024-10,12399,False,True
+all,2024-11,12906,False,True
+all,2024-12,13391,False,True
+all,2025-01,14619,False,True
+all,2025-02,11753,False,True
+all,2025-03,14694,False,True
+all,2025-04,13319,False,True
+all,2025-05,15117,False,True
+all,2025-06,13075,False,True
+all,2025-07,13262,False,True
+all,2025-08,13104,False,True
+all,2025-09,13866,False,True
+all,2025-10,13445,False,True
+all,2025-11,11684,False,True
+all,2025-12,11989,False,True
+all,2026-01,13739,False,True
+all,2026-02,15660,False,True
+all,2026-03,14759,False,True
+all,2026-04,14369,False,True
+all,2026-05,15036,False,True
+all,2026-06,10680,False,True
+all,2026-07,10511,False,True
+all,2026-08,15446,False,True
+all,2026-09,11492,False,True
+all,2026-10,14469,False,True
+all,2026-11,1175,True,False
+full DEP,2022-09,283,True,False
+full DEP,2022-10,883,False,True
+full DEP,2022-11,843,False,True
+full DEP,2022-12,831,False,True
+full DEP,2023-01,919,False,True
+full DEP,2023-02,661,False,True
+full DEP,2023-03,841,False,True
+full DEP,2023-04,815,False,True
+full DEP,2023-05,1017,False,True
+full DEP,2023-06,807,False,True
+full DEP,2023-07,525,False,True
+full DEP,2023-08,596,False,True
+full DEP,2023-09,77,False,True
+full DEP,2023-10,830,False,True
+full DEP,2023-11,635,False,True
+full DEP,2023-12,769,False,True
+full DEP,2024-01,861,False,True
+full DEP,2024-02,557,False,True
+full DEP,2024-03,941,False,True
+full DEP,2024-04,871,False,True
+full DEP,2024-05,765,False,True
+full DEP,2024-06,984,False,True
+full DEP,2024-07,984,False,True
+full DEP,2024-08,922,False,True
+full DEP,2024-09,750,False,True
+full DEP,2024-10,984,False,True
+full DEP,2024-11,1093,False,True
+full DEP,2024-12,882,False,True
+full DEP,2025-01,966,False,True
+full DEP,2025-02,777,False,True
+full DEP,2025-03,842,False,True
+full DEP,2025-04,646,False,True
+full DEP,2025-05,705,False,True
+full DEP,2025-06,759,False,True
+full DEP,2025-07,1017,False,True
+full DEP,2025-08,937,False,True
+full DEP,2025-09,892,False,True
+full DEP,2025-10,1004,False,True
+full DEP,2025-11,1032,False,True
+full DEP,2025-12,755,False,True
+full DEP,2026-01,811,False,True
+full DEP,2026-02,947,False,True
+full DEP,2026-03,947,False,True
+full DEP,2026-04,876,False,True
+full DEP,2026-05,928,False,True
+full DEP,2026-06,806,False,True
+full DEP,2026-07,828,False,True
+full DEP,2026-08,1169,False,True
+full DEP,2026-09,867,False,True
+full DEP,2026-10,985,False,True
+full DEP,2026-11,86,True,False
