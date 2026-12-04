@@ -153,3 +153,15 @@ Amendment 1 has not been applied.
 - audit/key_part2_serial_gaps.csv
 - audit/task2_work5_report.md
 - audit/task2_work5_20261203_202939_139693.log
+
+
+### Task 3 Section 1 — Lock mapping and record Amendment 2
+
+- Status: PASS
+- Work 5: STOP ← عبور با اصلاحیه‌ی 2
+- Locked mapping byte-identical to original proposal. No real outcome read. SAP registration and simulation pending.
+- audit/resolution_group_map_locked_v1_0.csv
+- audit/amendment_2.md
+- audit/resolution_group_disagreements_for_sensitivity.md
+- audit/task3_section1_lock_report.md
+- audit/task3_section1_lock_20261204_082732_589959.log

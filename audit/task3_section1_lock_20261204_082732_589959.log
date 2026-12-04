@@ -1,0 +1,19 @@
+2026-12-04 08:27:32,590 | INFO | TASK 3 section1_lock | 2026-12-04T08:27:32.589959+01:00
+2026-12-04 08:27:32,590 | INFO | PREDECLARED: Supervisor Task 3 v2 authorizes exact byte copy of the original proposal; expected SHA-256 E2A3DF5C7F38E327CC4B6F78F621372795073A8A3D6CE47B6AC14E99851D84EC. No normalization, remapping, or output overwrite.
+2026-12-04 08:27:32,590 | INFO | PREDECLARED: Require Work 4E original PASS and Work 5 original temporal STOP; preserve both reports. Do not treat protective rerun STOP as numerical failure.
+2026-12-04 08:27:32,590 | INFO | PREDECLARED: Copy the single exact Amendment 2 blockquote from the hash-verified directive; registration date 2026-12-04, amendment date 2026-12-03. No alteration of existing protocol documents.
+2026-12-04 08:27:32,591 | INFO | PREDECLARED: Verify 104 unique exact texts, all nine original group totals, 1632 ambiguous Core rows; preserve eight exact-text Work 4E disagreements for future sensitivity only (672 Core rows per SAP v0.4).
+2026-12-04 08:27:32,591 | INFO | PREDECLARED: Read only allowed aggregate columns with usecols and assert projection. Raw survey is not opened, no outcome fields loaded, no new model or outcome table.
+2026-12-04 08:27:32,591 | INFO | PREDECLARED: Record Work 5 STOP passage via Amendment 2 in README only. This authorizes coverage rule, not negative-class verification or real analysis. SAP registration and simulation remain separate.
+2026-12-04 08:27:32,602 | INFO | READ audit/resolution_group_map_proposal.csv usecols=['resolution_text', 'proposed_group_code', 'proposed_group_name', 'ambiguous', 'core_count', 'extended_count']
+2026-12-04 08:27:32,608 | INFO | LOADED audit/resolution_group_map_proposal.csv columns=['resolution_text', 'proposed_group_code', 'proposed_group_name', 'ambiguous', 'core_count', 'extended_count'] rows=104
+2026-12-04 08:27:32,608 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-04 08:27:32,613 | INFO | READ audit/resolution_group_disagreements.csv usecols=['resolution_text', 'current_group', 'suggested_group', 'reason']
+2026-12-04 08:27:32,614 | INFO | LOADED audit/resolution_group_disagreements.csv columns=['resolution_text', 'current_group', 'suggested_group', 'reason'] rows=8
+2026-12-04 08:27:32,614 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-04 08:27:32,633 | INFO | Locked byte copy SHA-256: E2A3DF5C7F38E327CC4B6F78F621372795073A8A3D6CE47B6AC14E99851D84EC
+2026-12-04 08:27:32,634 | INFO | 104 exact texts; nine original group counts and 1632 ambiguous Core rows verified; no assignments changed.
+2026-12-04 08:27:32,634 | INFO | Eight exact disagreements preserved; Core=672; Extended=677.
+2026-12-04 08:27:32,634 | INFO | Amendment 2 copied verbatim; original Work 5 STOP retained; approved main split recorded.
+2026-12-04 08:27:32,634 | INFO | No raw survey opened. No satisfaction or dissatisfaction fields loaded. Negative class not checked.
+2026-12-04 08:27:32,634 | INFO | TASK 3 section1_lock STATUS: PASS | report=E:\Programming\CRM_Research\audit\task3_section1_lock_report.md
