@@ -165,3 +165,15 @@ Amendment 1 has not been applied.
 - audit/resolution_group_disagreements_for_sensitivity.md
 - audit/task3_section1_lock_report.md
 - audit/task3_section1_lock_20261204_082732_589959.log
+
+
+### Task 3 Section 2 — Work 4F reference domain count audit
+
+- Status: PASS
+- Eligibility applied by count rule only. No real outcome fields loaded. SAP registration remains a separate step.
+- audit/agency_audit_v2.csv
+- audit/agency_name_map.csv
+- audit/complaint_types_by_agency.csv
+- audit/reference_domain_summary.md
+- audit/task3_section2_4f_report.md
+- audit/task3_section2_4f_20261204_082947_974674.log

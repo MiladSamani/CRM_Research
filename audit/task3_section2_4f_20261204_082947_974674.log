@@ -1,0 +1,31 @@
+2026-12-04 08:29:47,974 | INFO | TASK 3 section2_4f | 2026-12-04T08:29:47.974674+01:00
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Section 1 PASS, locked and original proposal both match approved hash; amendment and original Work 5 STOP preserved. No SAP or simulation execution.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Raw SHA-256 fixed; use only seven allowed raw columns: ['Agency Acronym', 'Agency Name', 'Complaint Type', 'Descriptor', 'Borough', 'Survey Year', 'Survey Month']. All exact strings, exact empties kept. Assert loaded columns and absence of outcomes. Raw bytes hashed only for integrity.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Scope rules fixed: exact DEP acronym; Core three approved complaint types and Extended seven. Check raw=588662, DEP=41508, Core=23082, Extended=26700. No missing-target filter.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Each exact Agency Acronym including blank is a category. Eligibility: >=5000 responses and >=36 distinct valid months in 2022-10..2026-10, each >=30 rows. Primary volume uses all snapshot rows; also compute window volume and test both interpretations. STOP if eligibility differs. No manual inclusion/exclusion.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Counts by acronym, exact complaint type and exact Borough include empty as a distinct category. Valid months need not be consecutive. All observed months retained in descriptive totals, boundary months separately counted. No source filtering export.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Reference cell count = observed distinct (Agency Acronym, Complaint Type, Borough, calendar month) for eligible agencies over full snapshot; additionally report nonboundary and agency-valid-month cell counts to make scope explicit. No simulation cell file at this stage.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Agency-name discrepancies: count exact nonempty names per code and exact nonempty codes per name; blank values flagged separately; report all observed pairs. Do not repair or infer organization identity.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: Reconcile all/DEP monthly rows and validity/boundary flags with Work 5; Core/Extended counts with Work 4D; July-Nov 2023 agency counts with Work 5. All aggregate counts checked; any discrepancy STOP.
+2026-12-04 08:29:47,975 | INFO | PREDECLARED: No target, model, or satisfaction table. No overwrite; append README only.
+2026-12-04 08:29:48,352 | INFO | pandas=3.1.1
+2026-12-04 08:29:48,353 | INFO | READ data/raw/311_resolution_satisfaction_survey.csv usecols=['Agency Acronym', 'Agency Name', 'Complaint Type', 'Descriptor', 'Borough', 'Survey Year', 'Survey Month']
+2026-12-04 08:29:48,763 | INFO | LOADED data/raw/311_resolution_satisfaction_survey.csv columns=['Agency Acronym', 'Agency Name', 'Complaint Type', 'Descriptor', 'Borough', 'Survey Year', 'Survey Month'] rows=588662
+2026-12-04 08:29:48,763 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-04 08:29:49,327 | INFO | READ audit/monthly_counts.csv usecols=['scope', 'calendar_month', 'response_count', 'boundary_month', 'valid_month']
+2026-12-04 08:29:49,328 | INFO | LOADED audit/monthly_counts.csv columns=['scope', 'calendar_month', 'response_count', 'boundary_month', 'valid_month'] rows=102
+2026-12-04 08:29:49,328 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-04 08:29:49,331 | INFO | READ audit/year_month_by_scope_counts.csv usecols=['scope', 'calendar_month', 'count']
+2026-12-04 08:29:49,331 | INFO | LOADED audit/year_month_by_scope_counts.csv columns=['scope', 'calendar_month', 'count'] rows=102
+2026-12-04 08:29:49,332 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-04 08:29:49,337 | INFO | READ audit/anomaly_2023_09.csv usecols=['level', 'agency_acronym', 'calendar_month', 'response_count']
+2026-12-04 08:29:49,337 | INFO | LOADED audit/anomaly_2023_09.csv columns=['level', 'agency_acronym', 'calendar_month', 'response_count'] rows=105
+2026-12-04 08:29:49,338 | INFO | ASSERT PASS: no satisfaction or dissatisfaction fields loaded
+2026-12-04 08:29:51,053 | INFO | All four scope totals: {'all': 588662, 'full DEP': 41508, 'Core': 23082, 'Extended': 26700}.
+2026-12-04 08:29:51,053 | INFO | Monthly counts, validity/boundary flags and July-November 2023 agency counts matched Work 4D/5 exactly.
+2026-12-04 08:29:51,053 | INFO | Exact acronym categories: 20 (nonempty=19, empty rows=1).
+2026-12-04 08:29:51,053 | INFO | Reference eligible agencies=9; acronyms=['DEP', 'DOB', 'DOF', 'DOHMH', 'DOT', 'DPR', 'DSNY', 'HPD', 'NYPD']; all-snapshot rows=573596 (97.440637% of all); observed cells=24722.
+2026-12-04 08:29:51,053 | INFO | Nonboundary reference rows=569296, cells=24148; agency-valid-month rows=569257, cells=24121.
+2026-12-04 08:29:51,053 | INFO | Codes with multiple nonempty names=4; names with multiple nonempty codes=1; missing-name with code rows=100; missing-code with name rows=0; both missing rows=1.
+2026-12-04 08:29:51,053 | INFO | Both interpretations of the 5000-row threshold gave the same membership; no manual agency changes.
+2026-12-04 08:29:51,053 | INFO | TASK 3 section2_4f STATUS: PASS | report=E:\Programming\CRM_Research\audit\task3_section2_4f_report.md

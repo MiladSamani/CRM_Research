@@ -1,0 +1,34 @@
+﻿agency_acronym,agency_display,agency_name,agency_name_display,count,code_has_multiple_nonempty_names,name_has_multiple_nonempty_codes,name_missing_code_present,code_missing_name_present,both_missing
+,(گمشده),,(گمشده),1,False,False,False,False,True
+DCWP,DCWP,Department of Consumer and Worker Protection,Department of Consumer and Worker Protection,3671,False,False,False,False,False
+DEP,DEP,,(گمشده),8,False,False,True,False,False
+DEP,DEP,Department of Environmental Protection,Department of Environmental Protection,41500,False,False,False,False,False
+DFTA,DFTA,Department for the Aging,Department for the Aging,27,False,False,False,False,False
+DHS,DHS,Department of Homeless Services,Department of Homeless Services,4829,False,False,False,False,False
+DOB,DOB,,(گمشده),5,False,False,True,False,False
+DOB,DOB,Department of Buildings,Department of Buildings,12709,False,False,False,False,False
+DOE,DOE,,(گمشده),2,False,False,True,False,False
+DOE,DOE,Department of Education,Department of Education,186,False,False,False,False,False
+DOF,DOF,,(گمشده),14,False,False,True,False,False
+DOF,DOF,Department of Finance,Department of Finance,21806,False,False,False,False,False
+DOHMH,DOHMH,Department of Health and Mental Hygiene,Department of Health and Mental Hygiene,10754,False,False,False,False,False
+DORIS,DORIS,Department of Records and Information Services,Department of Records and Information Services,8,False,False,False,False,False
+DOT,DOT,,(گمشده),5,False,False,True,False,False
+DOT,DOT,Department of Transportation,Department of Transportation,25206,False,False,False,False,False
+DPR,DPR,,(گمشده),15,True,False,True,False,False
+DPR,DPR,Department of Parks and Recreation,Department of Parks and Recreation,30543,True,False,False,False,False
+DPR,DPR,nyc311-prd,nyc311-prd,2,True,True,False,False,False
+DSNY,DSNY,,(گمشده),7,True,False,True,False,False
+DSNY,DSNY,Department of Sanitation,Department of Sanitation,67715,True,False,False,False,False
+DSNY,DSNY,nyc311-prd,nyc311-prd,432,True,True,False,False,False
+EDC,EDC,Economic Development Corporation,Economic Development Corporation,1088,False,False,False,False,False
+HPD,HPD,,(گمشده),28,False,False,True,False,False
+HPD,HPD,Department of Housing Preservation and Development,Department of Housing Preservation and Development,91389,False,False,False,False,False
+NYCEM,NYCEM,NYC Emergency Management,NYC Emergency Management,1,False,False,False,False,False
+NYPD,NYPD,,(گمشده),16,True,False,True,False,False
+NYPD,NYPD,New York City Police Department,New York City Police Department,271425,True,False,False,False,False
+NYPD,NYPD,nyc311-prd,nyc311-prd,17,True,True,False,False,False
+OOS,OOS,Office of the Sheriff,Office of the Sheriff,89,False,False,False,False,False
+OTI,OTI,Office of Technology and Innovation,Office of Technology and Innovation,420,True,False,False,False,False
+OTI,OTI,nyc311-prd,nyc311-prd,1,True,True,False,False,False
+TLC,TLC,Taxi and Limousine Commission,Taxi and Limousine Commission,4743,False,False,False,False,False
